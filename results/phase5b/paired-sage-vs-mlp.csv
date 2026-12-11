@@ -1,0 +1,7 @@
+comparison,descriptive_95pct_t_interval_high,descriptive_95pct_t_interval_low,mean_objective_difference,paired_graphs,qualification,sample_sd_across_graph_differences,sample_sd_across_training_seed_differences,seed,standardized_paired_effect_dz,variation_unit
+GraphSAGE-DQN minus MLP-DQN,,,-0.00857183550454418,180,,0.02597099590248517,,11,-0.3300541703032628,graph_instances_within_training_seed
+GraphSAGE-DQN minus MLP-DQN,,,0.04560120781451583,180,,0.04004523099333688,,22,1.1387425339637423,graph_instances_within_training_seed
+GraphSAGE-DQN minus MLP-DQN,,,0.02538457202380216,180,,0.043187897568084534,,33,0.5877704971348531,graph_instances_within_training_seed
+GraphSAGE-DQN minus MLP-DQN,,,-0.0014969455597977778,180,,0.03200386196776941,,44,-0.04677390376528084,graph_instances_within_training_seed
+GraphSAGE-DQN minus MLP-DQN,,,-0.016714052356643676,180,,0.04593424525619157,,55,-0.36386909730253497,graph_instances_within_training_seed
+GraphSAGE-DQN minus MLP-DQN,0.04102905695263319,-0.023347878385700252,0.00884058928346647,180,Descriptive interval with five seeds; not a claim of significance.,,0.025923653835282057,five-seed summary,0.34102404466743963,training_seed

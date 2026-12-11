@@ -1,0 +1,14 @@
+label,uncertainty,uncertainty_source,value
+Double DQN (exploratory),,not shown,0.02441911875658358
+GraphSAGE-DQN (primary),,not shown,0.029092392889058426
+Label-swap augmentation (exploratory),,not shown,0.02651494488772005
+GraphSAGE imitation,,not shown,0.03709499315607051
+MLP-DQN / no GraphSAGE,,not shown,0.013980688000511792
+No balance reward,,not shown,0.028870563644501898
+No GraphSAGE alias (MLP-DQN),,not shown,0.013980688000511792
+No overload mask,,not shown,0.03885586115454013
+Sensitivity 0.2/0.8 (preference selection),,not shown,0.029174799912143497
+Sensitivity 0.2/0.8 (common-J selection),,not shown,0.029174799912143497
+Sensitivity 0.5/0.5 (GraphSAGE reference),,not shown,0.029092392889058426
+Sensitivity 0.8/0.2 (preference selection),,not shown,0.02946477759986495
+Sensitivity 0.8/0.2 (common-J selection),,not shown,0.02946477759986495

@@ -1,0 +1,857 @@
+{
+  "cohort_group_integrity_recheck": {
+    "exact": {
+      "group_files": 54,
+      "outcome_rows": 4860,
+      "statuses": {
+        "backend_unavailable": 90,
+        "completed_feasible": 4649,
+        "completed_infeasible": 121
+      }
+    },
+    "order-shuffled": {
+      "group_files": 19,
+      "outcome_rows": 4275,
+      "statuses": {
+        "completed_feasible": 4275
+      }
+    },
+    "size_generalization": {
+      "group_files": 53,
+      "outcome_rows": 7950,
+      "statuses": {
+        "backend_unavailable": 150,
+        "completed_feasible": 7498,
+        "completed_infeasible": 302
+      }
+    },
+    "snap": {
+      "group_files": 53,
+      "outcome_rows": 53,
+      "statuses": {
+        "backend_unavailable": 1,
+        "completed_feasible": 51,
+        "completed_infeasible": 1
+      }
+    },
+    "test": {
+      "group_files": 53,
+      "outcome_rows": 11925,
+      "statuses": {
+        "backend_unavailable": 225,
+        "completed_feasible": 11295,
+        "completed_infeasible": 405
+      }
+    }
+  },
+  "graph_level_csv_sha256": "a1598ee7f2840095e40db99a340c6496e5f56d34f5214e4f7b95a8fac0828124",
+  "per_seed_csv_sha256": "1d10de7f83aadc75f7a7850a0b31b8a1a7c700ca2e5bc517a43f8fa7226fbdf7",
+  "protocol_sha256": "8d120a5030b148fb07fafc26d9de08080fe1d1ac98721c3b6b955859497b2e0b",
+  "status": "passed",
+  "summary_protocol_matches": true,
+  "test_per_seed_csv_checks": [
+    {
+      "completed": 225,
+      "matches": true,
+      "mean_j_csv": 0.24922511318105475,
+      "mean_j_per_seed_csv": 0.24922511318105475,
+      "method_key": "graphsage_label_swap",
+      "rows": 225,
+      "seed": "22",
+      "unavailable": 0,
+      "unique_graph_ids": 225
+    },
+    {
+      "completed": 225,
+      "matches": true,
+      "mean_j_csv": 0.2493135953760429,
+      "mean_j_per_seed_csv": 0.2493135953760429,
+      "method_key": "graphsage_double_dqn",
+      "rows": 225,
+      "seed": "11",
+      "unavailable": 0,
+      "unique_graph_ids": 225
+    },
+    {
+      "completed": 225,
+      "matches": true,
+      "mean_j_csv": 0.7825566906517647,
+      "mean_j_per_seed_csv": 0.7825566906517647,
+      "method_key": "no_overload_mask",
+      "rows": 225,
+      "seed": "22",
+      "unavailable": 0,
+      "unique_graph_ids": 225
+    },
+    {
+      "completed": 225,
+      "matches": true,
+      "mean_j_csv": 0.24893032860055586,
+      "mean_j_per_seed_csv": 0.24893032860055586,
+      "method_key": "graphsage_dqn",
+      "rows": 225,
+      "seed": "22",
+      "unavailable": 0,
+      "unique_graph_ids": 225
+    },
+    {
+      "completed": 225,
+      "matches": true,
+      "mean_j_csv": 0.24893032860055586,
+      "mean_j_per_seed_csv": 0.24893032860055586,
+      "method_key": "sensitivity_05",
+      "rows": 225,
+      "seed": "22",
+      "unavailable": 0,
+      "unique_graph_ids": 225
+    },
+    {
+      "completed": 225,
+      "matches": true,
+      "mean_j_csv": 0.22786075047155066,
+      "mean_j_per_seed_csv": 0.22786075047155066,
+      "method_key": "graphsage_double_dqn",
+      "rows": 225,
+      "seed": "55",
+      "unavailable": 0,
+      "unique_graph_ids": 225
+    },
+    {
+      "completed": 225,
+      "matches": true,
+      "mean_j_csv": 0.23311431943177646,
+      "mean_j_per_seed_csv": 0.23311431943177646,
+      "method_key": "mlp_dqn",
+      "rows": 225,
+      "seed": "55",
+      "unavailable": 0,
+      "unique_graph_ids": 225
+    },
+    {
+      "completed": 225,
+      "matches": true,
+      "mean_j_csv": 0.23311431943177646,
+      "mean_j_per_seed_csv": 0.23311431943177646,
+      "method_key": "no_graphsage",
+      "rows": 225,
+      "seed": "55",
+      "unavailable": 0,
+      "unique_graph_ids": 225
+    },
+    {
+      "completed": 225,
+      "matches": true,
+      "mean_j_csv": 0.16085772629472503,
+      "mean_j_per_seed_csv": 0.16085772629472503,
+      "method_key": "imitation",
+      "rows": 225,
+      "seed": "44",
+      "unavailable": 0,
+      "unique_graph_ids": 225
+    },
+    {
+      "completed": 225,
+      "matches": true,
+      "mean_j_csv": 0.16589807345408045,
+      "mean_j_per_seed_csv": 0.16589807345408045,
+      "method_key": "imitation",
+      "rows": 225,
+      "seed": "33",
+      "unavailable": 0,
+      "unique_graph_ids": 225
+    },
+    {
+      "completed": 225,
+      "matches": true,
+      "mean_j_csv": 0.23445382304117102,
+      "mean_j_per_seed_csv": 0.23445382304117102,
+      "method_key": "sensitivity_02_primary",
+      "rows": 225,
+      "seed": "44",
+      "unavailable": 0,
+      "unique_graph_ids": 225
+    },
+    {
+      "completed": 225,
+      "matches": true,
+      "mean_j_csv": 0.23445382304117102,
+      "mean_j_per_seed_csv": 0.23445382304117102,
+      "method_key": "sensitivity_02_preference_specific",
+      "rows": 225,
+      "seed": "44",
+      "unavailable": 0,
+      "unique_graph_ids": 225
+    },
+    {
+      "completed": 225,
+      "matches": true,
+      "mean_j_csv": 0.20412372346384475,
+      "mean_j_per_seed_csv": 0.20412372346384475,
+      "method_key": "graphsage_label_swap",
+      "rows": 225,
+      "seed": "33",
+      "unavailable": 0,
+      "unique_graph_ids": 225
+    },
+    {
+      "completed": 225,
+      "matches": true,
+      "mean_j_csv": 0.2437198798739531,
+      "mean_j_per_seed_csv": 0.2437198798739531,
+      "method_key": "mlp_dqn",
+      "rows": 225,
+      "seed": "44",
+      "unavailable": 0,
+      "unique_graph_ids": 225
+    },
+    {
+      "completed": 225,
+      "matches": true,
+      "mean_j_csv": 0.2437198798739531,
+      "mean_j_per_seed_csv": 0.2437198798739531,
+      "method_key": "no_graphsage",
+      "rows": 225,
+      "seed": "44",
+      "unavailable": 0,
+      "unique_graph_ids": 225
+    },
+    {
+      "completed": 225,
+      "matches": true,
+      "mean_j_csv": 0.19802838370509435,
+      "mean_j_per_seed_csv": 0.19802838370509435,
+      "method_key": "no_balance_reward",
+      "rows": 225,
+      "seed": "44",
+      "unavailable": 0,
+      "unique_graph_ids": 225
+    },
+    {
+      "completed": 225,
+      "matches": true,
+      "mean_j_csv": 0.2421361509568065,
+      "mean_j_per_seed_csv": 0.2421361509568065,
+      "method_key": "sensitivity_08_primary",
+      "rows": 225,
+      "seed": "55",
+      "unavailable": 0,
+      "unique_graph_ids": 225
+    },
+    {
+      "completed": 225,
+      "matches": true,
+      "mean_j_csv": 0.2421361509568065,
+      "mean_j_per_seed_csv": 0.2421361509568065,
+      "method_key": "sensitivity_08_preference_specific",
+      "rows": 225,
+      "seed": "55",
+      "unavailable": 0,
+      "unique_graph_ids": 225
+    },
+    {
+      "completed": 225,
+      "matches": true,
+      "mean_j_csv": 0.24749478301920763,
+      "mean_j_per_seed_csv": 0.24749478301920763,
+      "method_key": "no_balance_reward",
+      "rows": 225,
+      "seed": "22",
+      "unavailable": 0,
+      "unique_graph_ids": 225
+    },
+    {
+      "completed": 225,
+      "matches": true,
+      "mean_j_csv": 0.204038038601311,
+      "mean_j_per_seed_csv": 0.204038038601311,
+      "method_key": "mlp_dqn",
+      "rows": 225,
+      "seed": "22",
+      "unavailable": 0,
+      "unique_graph_ids": 225
+    },
+    {
+      "completed": 225,
+      "matches": true,
+      "mean_j_csv": 0.204038038601311,
+      "mean_j_per_seed_csv": 0.204038038601311,
+      "method_key": "no_graphsage",
+      "rows": 225,
+      "seed": "22",
+      "unavailable": 0,
+      "unique_graph_ids": 225
+    },
+    {
+      "completed": 225,
+      "matches": true,
+      "mean_j_csv": 0.18940279707161195,
+      "mean_j_per_seed_csv": 0.18940279707161195,
+      "method_key": "sensitivity_08_primary",
+      "rows": 225,
+      "seed": "44",
+      "unavailable": 0,
+      "unique_graph_ids": 225
+    },
+    {
+      "completed": 225,
+      "matches": true,
+      "mean_j_csv": 0.18940279707161195,
+      "mean_j_per_seed_csv": 0.18940279707161195,
+      "method_key": "sensitivity_08_preference_specific",
+      "rows": 225,
+      "seed": "44",
+      "unavailable": 0,
+      "unique_graph_ids": 225
+    },
+    {
+      "completed": 225,
+      "matches": true,
+      "mean_j_csv": 0.16853835264683234,
+      "mean_j_per_seed_csv": 0.16853835264683234,
+      "method_key": "graphsage_dqn",
+      "rows": 225,
+      "seed": "11",
+      "unavailable": 0,
+      "unique_graph_ids": 225
+    },
+    {
+      "completed": 225,
+      "matches": true,
+      "mean_j_csv": 0.16853835264683234,
+      "mean_j_per_seed_csv": 0.16853835264683234,
+      "method_key": "sensitivity_05",
+      "rows": 225,
+      "seed": "11",
+      "unavailable": 0,
+      "unique_graph_ids": 225
+    },
+    {
+      "completed": 225,
+      "matches": true,
+      "mean_j_csv": 0.2464328711633338,
+      "mean_j_per_seed_csv": 0.2464328711633338,
+      "method_key": "sensitivity_02_primary",
+      "rows": 225,
+      "seed": "22",
+      "unavailable": 0,
+      "unique_graph_ids": 225
+    },
+    {
+      "completed": 225,
+      "matches": true,
+      "mean_j_csv": 0.2464328711633338,
+      "mean_j_per_seed_csv": 0.2464328711633338,
+      "method_key": "sensitivity_02_preference_specific",
+      "rows": 225,
+      "seed": "22",
+      "unavailable": 0,
+      "unique_graph_ids": 225
+    },
+    {
+      "completed": 225,
+      "matches": true,
+      "mean_j_csv": 0.162454224344256,
+      "mean_j_per_seed_csv": 0.162454224344256,
+      "method_key": "imitation",
+      "rows": 225,
+      "seed": "22",
+      "unavailable": 0,
+      "unique_graph_ids": 225
+    },
+    {
+      "completed": 225,
+      "matches": true,
+      "mean_j_csv": 0.18202492093582703,
+      "mean_j_per_seed_csv": 0.18202492093582703,
+      "method_key": "graphsage_dqn",
+      "rows": 225,
+      "seed": "33",
+      "unavailable": 0,
+      "unique_graph_ids": 225
+    },
+    {
+      "completed": 225,
+      "matches": true,
+      "mean_j_csv": 0.18202492093582703,
+      "mean_j_per_seed_csv": 0.18202492093582703,
+      "method_key": "sensitivity_05",
+      "rows": 225,
+      "seed": "33",
+      "unavailable": 0,
+      "unique_graph_ids": 225
+    },
+    {
+      "completed": 225,
+      "matches": true,
+      "mean_j_csv": 0.24167207774903857,
+      "mean_j_per_seed_csv": 0.24167207774903857,
+      "method_key": "no_balance_reward",
+      "rows": 225,
+      "seed": "55",
+      "unavailable": 0,
+      "unique_graph_ids": 225
+    },
+    {
+      "completed": 225,
+      "matches": true,
+      "mean_j_csv": 0.24076652481363986,
+      "mean_j_per_seed_csv": 0.24076652481363986,
+      "method_key": "graphsage_double_dqn",
+      "rows": 225,
+      "seed": "44",
+      "unavailable": 0,
+      "unique_graph_ids": 225
+    },
+    {
+      "completed": 225,
+      "matches": true,
+      "mean_j_csv": 0.172739100102179,
+      "mean_j_per_seed_csv": 0.172739100102179,
+      "method_key": "graphsage_label_swap",
+      "rows": 225,
+      "seed": "11",
+      "unavailable": 0,
+      "unique_graph_ids": 225
+    },
+    {
+      "completed": 225,
+      "matches": true,
+      "mean_j_csv": 0.16305461513001965,
+      "mean_j_per_seed_csv": 0.16305461513001965,
+      "method_key": "imitation",
+      "rows": 225,
+      "seed": "11",
+      "unavailable": 0,
+      "unique_graph_ids": 225
+    },
+    {
+      "completed": 225,
+      "matches": true,
+      "mean_j_csv": 0.2483695033276988,
+      "mean_j_per_seed_csv": 0.2483695033276988,
+      "method_key": "sensitivity_08_primary",
+      "rows": 225,
+      "seed": "22",
+      "unavailable": 0,
+      "unique_graph_ids": 225
+    },
+    {
+      "completed": 225,
+      "matches": true,
+      "mean_j_csv": 0.2483695033276988,
+      "mean_j_per_seed_csv": 0.2483695033276988,
+      "method_key": "sensitivity_08_preference_specific",
+      "rows": 225,
+      "seed": "22",
+      "unavailable": 0,
+      "unique_graph_ids": 225
+    },
+    {
+      "completed": 225,
+      "matches": true,
+      "mean_j_csv": 0.18477720840118658,
+      "mean_j_per_seed_csv": 0.18477720840118658,
+      "method_key": "sensitivity_02_primary",
+      "rows": 225,
+      "seed": "11",
+      "unavailable": 0,
+      "unique_graph_ids": 225
+    },
+    {
+      "completed": 225,
+      "matches": true,
+      "mean_j_csv": 0.18477720840118658,
+      "mean_j_per_seed_csv": 0.18477720840118658,
+      "method_key": "sensitivity_02_preference_specific",
+      "rows": 225,
+      "seed": "11",
+      "unavailable": 0,
+      "unique_graph_ids": 225
+    },
+    {
+      "completed": 225,
+      "matches": true,
+      "mean_j_csv": 0.2361659867894233,
+      "mean_j_per_seed_csv": 0.2361659867894233,
+      "method_key": "graphsage_dqn",
+      "rows": 225,
+      "seed": "44",
+      "unavailable": 0,
+      "unique_graph_ids": 225
+    },
+    {
+      "completed": 225,
+      "matches": true,
+      "mean_j_csv": 0.2361659867894233,
+      "mean_j_per_seed_csv": 0.2361659867894233,
+      "method_key": "sensitivity_05",
+      "rows": 225,
+      "seed": "44",
+      "unavailable": 0,
+      "unique_graph_ids": 225
+    },
+    {
+      "completed": 225,
+      "matches": true,
+      "mean_j_csv": 0.21524762167715672,
+      "mean_j_per_seed_csv": 0.21524762167715672,
+      "method_key": "graphsage_dqn",
+      "rows": 225,
+      "seed": "55",
+      "unavailable": 0,
+      "unique_graph_ids": 225
+    },
+    {
+      "completed": 225,
+      "matches": true,
+      "mean_j_csv": 0.21524762167715672,
+      "mean_j_per_seed_csv": 0.21524762167715672,
+      "method_key": "sensitivity_05",
+      "rows": 225,
+      "seed": "55",
+      "unavailable": 0,
+      "unique_graph_ids": 225
+    },
+    {
+      "completed": 225,
+      "matches": true,
+      "mean_j_csv": 0.22444449103324124,
+      "mean_j_per_seed_csv": 0.22444449103324124,
+      "method_key": "no_overload_mask",
+      "rows": 225,
+      "seed": "55",
+      "unavailable": 0,
+      "unique_graph_ids": 225
+    },
+    {
+      "completed": 225,
+      "matches": true,
+      "mean_j_csv": 0.17673105524890423,
+      "mean_j_per_seed_csv": 0.17673105524890423,
+      "method_key": "no_balance_reward",
+      "rows": 225,
+      "seed": "11",
+      "unavailable": 0,
+      "unique_graph_ids": 225
+    },
+    {
+      "completed": 225,
+      "matches": true,
+      "mean_j_csv": 0.303676611347911,
+      "mean_j_per_seed_csv": 0.303676611347911,
+      "method_key": "no_overload_mask",
+      "rows": 225,
+      "seed": "11",
+      "unavailable": 0,
+      "unique_graph_ids": 225
+    },
+    {
+      "completed": 225,
+      "matches": true,
+      "mean_j_csv": 0.16601175729485962,
+      "mean_j_per_seed_csv": 0.16601175729485962,
+      "method_key": "imitation",
+      "rows": 225,
+      "seed": "55",
+      "unavailable": 0,
+      "unique_graph_ids": 225
+    },
+    {
+      "completed": 225,
+      "matches": true,
+      "mean_j_csv": 0.18116261053563631,
+      "mean_j_per_seed_csv": 0.18116261053563631,
+      "method_key": "no_balance_reward",
+      "rows": 225,
+      "seed": "33",
+      "unavailable": 0,
+      "unique_graph_ids": 225
+    },
+    {
+      "completed": 225,
+      "matches": true,
+      "mean_j_csv": 0.17773064126934235,
+      "mean_j_per_seed_csv": 0.17773064126934235,
+      "method_key": "mlp_dqn",
+      "rows": 225,
+      "seed": "11",
+      "unavailable": 0,
+      "unique_graph_ids": 225
+    },
+    {
+      "completed": 225,
+      "matches": true,
+      "mean_j_csv": 0.17773064126934235,
+      "mean_j_per_seed_csv": 0.17773064126934235,
+      "method_key": "no_graphsage",
+      "rows": 225,
+      "seed": "11",
+      "unavailable": 0,
+      "unique_graph_ids": 225
+    },
+    {
+      "completed": 225,
+      "matches": true,
+      "mean_j_csv": 0.21126045120038087,
+      "mean_j_per_seed_csv": 0.21126045120038087,
+      "method_key": "graphsage_double_dqn",
+      "rows": 225,
+      "seed": "33",
+      "unavailable": 0,
+      "unique_graph_ids": 225
+    },
+    {
+      "completed": 225,
+      "matches": true,
+      "mean_j_csv": 0.43249696128279497,
+      "mean_j_per_seed_csv": 0.43249696128279497,
+      "method_key": "no_overload_mask",
+      "rows": 225,
+      "seed": "44",
+      "unavailable": 0,
+      "unique_graph_ids": 225
+    },
+    {
+      "completed": 225,
+      "matches": true,
+      "mean_j_csv": 0.1783803625704556,
+      "mean_j_per_seed_csv": 0.1783803625704556,
+      "method_key": "sensitivity_08_primary",
+      "rows": 225,
+      "seed": "11",
+      "unavailable": 0,
+      "unique_graph_ids": 225
+    },
+    {
+      "completed": 225,
+      "matches": true,
+      "mean_j_csv": 0.1783803625704556,
+      "mean_j_per_seed_csv": 0.1783803625704556,
+      "method_key": "sensitivity_08_preference_specific",
+      "rows": 225,
+      "seed": "11",
+      "unavailable": 0,
+      "unique_graph_ids": 225
+    },
+    {
+      "completed": 225,
+      "matches": true,
+      "mean_j_csv": 0.23320393065647715,
+      "mean_j_per_seed_csv": 0.23320393065647715,
+      "method_key": "sensitivity_02_primary",
+      "rows": 225,
+      "seed": "55",
+      "unavailable": 0,
+      "unique_graph_ids": 225
+    },
+    {
+      "completed": 225,
+      "matches": true,
+      "mean_j_csv": 0.23320393065647715,
+      "mean_j_per_seed_csv": 0.23320393065647715,
+      "method_key": "sensitivity_02_preference_specific",
+      "rows": 225,
+      "seed": "55",
+      "unavailable": 0,
+      "unique_graph_ids": 225
+    },
+    {
+      "completed": 225,
+      "matches": true,
+      "mean_j_csv": 0.29310147845472156,
+      "mean_j_per_seed_csv": 0.29310147845472156,
+      "method_key": "no_overload_mask",
+      "rows": 225,
+      "seed": "33",
+      "unavailable": 0,
+      "unique_graph_ids": 225
+    },
+    {
+      "completed": 225,
+      "matches": true,
+      "mean_j_csv": 0.19674824494835444,
+      "mean_j_per_seed_csv": 0.19674824494835444,
+      "method_key": "sensitivity_02_primary",
+      "rows": 225,
+      "seed": "33",
+      "unavailable": 0,
+      "unique_graph_ids": 225
+    },
+    {
+      "completed": 225,
+      "matches": true,
+      "mean_j_csv": 0.19674824494835444,
+      "mean_j_per_seed_csv": 0.19674824494835444,
+      "method_key": "sensitivity_02_preference_specific",
+      "rows": 225,
+      "seed": "33",
+      "unavailable": 0,
+      "unique_graph_ids": 225
+    },
+    {
+      "completed": 225,
+      "matches": true,
+      "mean_j_csv": 0.1619923930210814,
+      "mean_j_per_seed_csv": 0.1619923930210814,
+      "method_key": "mlp_dqn",
+      "rows": 225,
+      "seed": "33",
+      "unavailable": 0,
+      "unique_graph_ids": 225
+    },
+    {
+      "completed": 225,
+      "matches": true,
+      "mean_j_csv": 0.1619923930210814,
+      "mean_j_per_seed_csv": 0.1619923930210814,
+      "method_key": "no_graphsage",
+      "rows": 225,
+      "seed": "33",
+      "unavailable": 0,
+      "unique_graph_ids": 225
+    },
+    {
+      "completed": 225,
+      "matches": true,
+      "mean_j_csv": 0.18657513985528784,
+      "mean_j_per_seed_csv": 0.18657513985528784,
+      "method_key": "sensitivity_08_primary",
+      "rows": 225,
+      "seed": "33",
+      "unavailable": 0,
+      "unique_graph_ids": 225
+    },
+    {
+      "completed": 225,
+      "matches": true,
+      "mean_j_csv": 0.18657513985528784,
+      "mean_j_per_seed_csv": 0.18657513985528784,
+      "method_key": "sensitivity_08_preference_specific",
+      "rows": 225,
+      "seed": "33",
+      "unavailable": 0,
+      "unique_graph_ids": 225
+    },
+    {
+      "completed": 225,
+      "matches": true,
+      "mean_j_csv": 0.247158867203194,
+      "mean_j_per_seed_csv": 0.247158867203194,
+      "method_key": "graphsage_label_swap",
+      "rows": 225,
+      "seed": "55",
+      "unavailable": 0,
+      "unique_graph_ids": 225
+    },
+    {
+      "completed": 225,
+      "matches": true,
+      "mean_j_csv": 0.24546251700623054,
+      "mean_j_per_seed_csv": 0.24546251700623054,
+      "method_key": "graphsage_label_swap",
+      "rows": 225,
+      "seed": "44",
+      "unavailable": 0,
+      "unique_graph_ids": 225
+    },
+    {
+      "completed": 225,
+      "matches": true,
+      "mean_j_csv": 0.23873686869468771,
+      "mean_j_per_seed_csv": 0.23873686869468771,
+      "method_key": "graphsage_double_dqn",
+      "rows": 225,
+      "seed": "22",
+      "unavailable": 0,
+      "unique_graph_ids": 225
+    },
+    {
+      "completed": 225,
+      "matches": true,
+      "mean_j_csv": 0.16505721727678788,
+      "mean_j_per_seed_csv": 0.16505721727678788,
+      "method_key": "greedy",
+      "rows": 225,
+      "seed": "60000",
+      "unavailable": 0,
+      "unique_graph_ids": 225
+    },
+    {
+      "completed": 225,
+      "matches": true,
+      "mean_j_csv": 0.11021405864688592,
+      "mean_j_per_seed_csv": 0.11021405864688592,
+      "method_key": "kernighan_lin",
+      "rows": 225,
+      "seed": "60000",
+      "unavailable": 0,
+      "unique_graph_ids": 225
+    },
+    {
+      "completed": 225,
+      "matches": true,
+      "mean_j_csv": 0.11061445941115407,
+      "mean_j_per_seed_csv": 0.11061445941115407,
+      "method_key": "kernighan_lin",
+      "rows": 225,
+      "seed": "60001",
+      "unavailable": 0,
+      "unique_graph_ids": 225
+    },
+    {
+      "completed": 225,
+      "matches": true,
+      "mean_j_csv": 0.11047195517161215,
+      "mean_j_per_seed_csv": 0.11047195517161215,
+      "method_key": "kernighan_lin",
+      "rows": 225,
+      "seed": "60002",
+      "unavailable": 0,
+      "unique_graph_ids": 225
+    },
+    {
+      "completed": 0,
+      "matches": true,
+      "mean_j_csv": null,
+      "mean_j_per_seed_csv": null,
+      "method_key": "metis",
+      "rows": 225,
+      "seed": "60000",
+      "unavailable": 225,
+      "unique_graph_ids": 225
+    },
+    {
+      "completed": 225,
+      "matches": true,
+      "mean_j_csv": 0.2685757598865548,
+      "mean_j_per_seed_csv": 0.2685757598865548,
+      "method_key": "random_feasible",
+      "rows": 225,
+      "seed": "60000",
+      "unavailable": 0,
+      "unique_graph_ids": 225
+    },
+    {
+      "completed": 225,
+      "matches": true,
+      "mean_j_csv": 0.25840055934201095,
+      "mean_j_per_seed_csv": 0.25840055934201095,
+      "method_key": "random_feasible",
+      "rows": 225,
+      "seed": "60001",
+      "unavailable": 0,
+      "unique_graph_ids": 225
+    },
+    {
+      "completed": 225,
+      "matches": true,
+      "mean_j_csv": 0.27142972768468276,
+      "mean_j_per_seed_csv": 0.27142972768468276,
+      "method_key": "random_feasible",
+      "rows": 225,
+      "seed": "60002",
+      "unavailable": 0,
+      "unique_graph_ids": 225
+    }
+  ]
+}

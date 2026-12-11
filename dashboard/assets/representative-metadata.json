@@ -1,0 +1,12 @@
+{
+  "assignment_source": "frozen selected checkpoint held-out inference",
+  "checkpoint_sha256": "12b6f5f9b5a23176ebeafc60aa0d1c6e9878d4eeaaf31e712fbe71f15dc12494",
+  "cut_edge_count": 94,
+  "edge_count": 291,
+  "graph_id": "test-ba-n100-000",
+  "heldout_visualization_only": true,
+  "method": "Phase 5B GraphSAGE-DQN",
+  "selection_rule": "lexicographically smallest frozen test graph ID; independent of outcomes",
+  "topology_sha256": "aa27073d608d0d9e9863bd4991400fd9a39de86a19cb6d3e953cbf3c1d3084bc",
+  "training_seed": 11
+}

@@ -1,0 +1,9 @@
+error_bar_unit,method,objective_mean,sample_sd_across_training_seeds,training_seeds
+sample SD across seed means,graphsage_double_dqn,0.23225804220896687,0.013189099609491165,5
+sample SD across seed means,graphsage_label_swap,0.22172618284568543,0.03272526545208451,5
+sample SD across seed means,graphsage_dqn,0.21079675429381037,0.03314714600655451,5
+sample SD across seed means,mlp_dqn,0.20195616501034389,0.03347190774083116,5
+sample SD across seed means,imitation,0.16335195756708945,0.002441796302508255,5
+sample SD across seed means,random_feasible,0.26830330367503635,0.0,0
+sample SD across seed means,greedy,0.16376070492461103,0.0,0
+sample SD across seed means,kernighan_lin,0.11257030410052143,0.0,0

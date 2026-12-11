@@ -1,0 +1,233 @@
+attempted,checkpoint_sha256,cohort,errors,evaluation_id,evaluation_seed,expected_graphs,feasible,infeasible,method,selection_ids,status,timeouts,training_seed,unavailable,variant
+225,12b6f5f9b5a23176ebeafc60aa0d1c6e9878d4eeaaf31e712fbe71f15dc12494,test,0,eval-5ebac2cc7bfdbc503584,,225,225,0,graphsage_dqn,"[""phase5b-graphsage_dqn-seed-11""]",complete,0,11,0,full
+90,12b6f5f9b5a23176ebeafc60aa0d1c6e9878d4eeaaf31e712fbe71f15dc12494,exact,0,eval-5ebac2cc7bfdbc503584,,90,90,0,graphsage_dqn,"[""phase5b-graphsage_dqn-seed-11""]",complete,0,11,0,full
+150,12b6f5f9b5a23176ebeafc60aa0d1c6e9878d4eeaaf31e712fbe71f15dc12494,size_generalization,0,eval-5ebac2cc7bfdbc503584,,150,150,0,graphsage_dqn,"[""phase5b-graphsage_dqn-seed-11""]",complete,0,11,0,full
+1,12b6f5f9b5a23176ebeafc60aa0d1c6e9878d4eeaaf31e712fbe71f15dc12494,snap,0,eval-5ebac2cc7bfdbc503584,,1,1,0,graphsage_dqn,"[""phase5b-graphsage_dqn-seed-11""]",complete,0,11,0,full
+225,0474b1182ea54df683bfbbef069bb1e868b7e96cc76718313fb216c423508c8e,test,0,eval-818589e274b32d0509a2,,225,225,0,imitation,"[""phase5b-imitation-seed-11""]",complete,0,11,0,full
+90,0474b1182ea54df683bfbbef069bb1e868b7e96cc76718313fb216c423508c8e,exact,0,eval-818589e274b32d0509a2,,90,90,0,imitation,"[""phase5b-imitation-seed-11""]",complete,0,11,0,full
+150,0474b1182ea54df683bfbbef069bb1e868b7e96cc76718313fb216c423508c8e,size_generalization,0,eval-818589e274b32d0509a2,,150,150,0,imitation,"[""phase5b-imitation-seed-11""]",complete,0,11,0,full
+1,0474b1182ea54df683bfbbef069bb1e868b7e96cc76718313fb216c423508c8e,snap,0,eval-818589e274b32d0509a2,,1,1,0,imitation,"[""phase5b-imitation-seed-11""]",complete,0,11,0,full
+225,0f35918543a0b41168d29bb0abc141f7560d0eee3fdedb1671a76e32c1123db9,test,0,eval-ab6b548f14ef281d1961,,225,225,0,mlp_dqn,"[""phase5b-mlp_dqn-seed-11""]",complete,0,11,0,full
+90,0f35918543a0b41168d29bb0abc141f7560d0eee3fdedb1671a76e32c1123db9,exact,0,eval-ab6b548f14ef281d1961,,90,90,0,mlp_dqn,"[""phase5b-mlp_dqn-seed-11""]",complete,0,11,0,full
+150,0f35918543a0b41168d29bb0abc141f7560d0eee3fdedb1671a76e32c1123db9,size_generalization,0,eval-ab6b548f14ef281d1961,,150,150,0,mlp_dqn,"[""phase5b-mlp_dqn-seed-11""]",complete,0,11,0,full
+1,0f35918543a0b41168d29bb0abc141f7560d0eee3fdedb1671a76e32c1123db9,snap,0,eval-ab6b548f14ef281d1961,,1,1,0,mlp_dqn,"[""phase5b-mlp_dqn-seed-11""]",complete,0,11,0,full
+225,efc9ceb29b5634bf47bfc71473591640a731bd9a64d3947696c22ce4666d73a2,test,0,eval-15c7898646608210b4eb,,225,225,0,graphsage_dqn,"[""phase5b-graphsage_dqn-seed-22""]",complete,0,22,0,full
+90,efc9ceb29b5634bf47bfc71473591640a731bd9a64d3947696c22ce4666d73a2,exact,0,eval-15c7898646608210b4eb,,90,90,0,graphsage_dqn,"[""phase5b-graphsage_dqn-seed-22""]",complete,0,22,0,full
+150,efc9ceb29b5634bf47bfc71473591640a731bd9a64d3947696c22ce4666d73a2,size_generalization,0,eval-15c7898646608210b4eb,,150,150,0,graphsage_dqn,"[""phase5b-graphsage_dqn-seed-22""]",complete,0,22,0,full
+1,efc9ceb29b5634bf47bfc71473591640a731bd9a64d3947696c22ce4666d73a2,snap,0,eval-15c7898646608210b4eb,,1,1,0,graphsage_dqn,"[""phase5b-graphsage_dqn-seed-22""]",complete,0,22,0,full
+225,02966ad1b139e0b13bf2a66aac72e8aa4e53f25ac321ad5a3cdbdf584c953d8b,test,0,eval-54a445664df60cf6e96d,,225,225,0,mlp_dqn,"[""phase5b-mlp_dqn-seed-22""]",complete,0,22,0,full
+90,02966ad1b139e0b13bf2a66aac72e8aa4e53f25ac321ad5a3cdbdf584c953d8b,exact,0,eval-54a445664df60cf6e96d,,90,90,0,mlp_dqn,"[""phase5b-mlp_dqn-seed-22""]",complete,0,22,0,full
+150,02966ad1b139e0b13bf2a66aac72e8aa4e53f25ac321ad5a3cdbdf584c953d8b,size_generalization,0,eval-54a445664df60cf6e96d,,150,150,0,mlp_dqn,"[""phase5b-mlp_dqn-seed-22""]",complete,0,22,0,full
+1,02966ad1b139e0b13bf2a66aac72e8aa4e53f25ac321ad5a3cdbdf584c953d8b,snap,0,eval-54a445664df60cf6e96d,,1,1,0,mlp_dqn,"[""phase5b-mlp_dqn-seed-22""]",complete,0,22,0,full
+225,4640b28251f7ec8e2b1ceeb2ef609c7669965f94fcf33fd6e6f39838b1530c4f,test,0,eval-68943b464ebfd5b695aa,,225,225,0,imitation,"[""phase5b-imitation-seed-22""]",complete,0,22,0,full
+90,4640b28251f7ec8e2b1ceeb2ef609c7669965f94fcf33fd6e6f39838b1530c4f,exact,0,eval-68943b464ebfd5b695aa,,90,90,0,imitation,"[""phase5b-imitation-seed-22""]",complete,0,22,0,full
+150,4640b28251f7ec8e2b1ceeb2ef609c7669965f94fcf33fd6e6f39838b1530c4f,size_generalization,0,eval-68943b464ebfd5b695aa,,150,150,0,imitation,"[""phase5b-imitation-seed-22""]",complete,0,22,0,full
+1,4640b28251f7ec8e2b1ceeb2ef609c7669965f94fcf33fd6e6f39838b1530c4f,snap,0,eval-68943b464ebfd5b695aa,,1,1,0,imitation,"[""phase5b-imitation-seed-22""]",complete,0,22,0,full
+225,38c824bab888541063857c4c8508b392e3ec18e66f3bac9b78cfd2433a808e49,test,0,eval-29465ac33c68f3b660e7,,225,225,0,imitation,"[""phase5b-imitation-seed-33""]",complete,0,33,0,full
+90,38c824bab888541063857c4c8508b392e3ec18e66f3bac9b78cfd2433a808e49,exact,0,eval-29465ac33c68f3b660e7,,90,90,0,imitation,"[""phase5b-imitation-seed-33""]",complete,0,33,0,full
+150,38c824bab888541063857c4c8508b392e3ec18e66f3bac9b78cfd2433a808e49,size_generalization,0,eval-29465ac33c68f3b660e7,,150,150,0,imitation,"[""phase5b-imitation-seed-33""]",complete,0,33,0,full
+1,38c824bab888541063857c4c8508b392e3ec18e66f3bac9b78cfd2433a808e49,snap,0,eval-29465ac33c68f3b660e7,,1,1,0,imitation,"[""phase5b-imitation-seed-33""]",complete,0,33,0,full
+225,84fc526ccc2e80a7882f273c668945477afae73dd17ff3e9fe504a64ecb1fcf2,test,0,eval-6af41534ddb2653f0487,,225,225,0,graphsage_dqn,"[""phase5b-graphsage_dqn-seed-33""]",complete,0,33,0,full
+90,84fc526ccc2e80a7882f273c668945477afae73dd17ff3e9fe504a64ecb1fcf2,exact,0,eval-6af41534ddb2653f0487,,90,90,0,graphsage_dqn,"[""phase5b-graphsage_dqn-seed-33""]",complete,0,33,0,full
+150,84fc526ccc2e80a7882f273c668945477afae73dd17ff3e9fe504a64ecb1fcf2,size_generalization,0,eval-6af41534ddb2653f0487,,150,150,0,graphsage_dqn,"[""phase5b-graphsage_dqn-seed-33""]",complete,0,33,0,full
+1,84fc526ccc2e80a7882f273c668945477afae73dd17ff3e9fe504a64ecb1fcf2,snap,0,eval-6af41534ddb2653f0487,,1,1,0,graphsage_dqn,"[""phase5b-graphsage_dqn-seed-33""]",complete,0,33,0,full
+225,951c3b53bff660c0574f804f3164352563730e075bf378eaca28701dc4f26488,test,0,eval-e4460ae37ba710580886,,225,225,0,mlp_dqn,"[""phase5b-mlp_dqn-seed-33""]",complete,0,33,0,full
+90,951c3b53bff660c0574f804f3164352563730e075bf378eaca28701dc4f26488,exact,0,eval-e4460ae37ba710580886,,90,90,0,mlp_dqn,"[""phase5b-mlp_dqn-seed-33""]",complete,0,33,0,full
+150,951c3b53bff660c0574f804f3164352563730e075bf378eaca28701dc4f26488,size_generalization,0,eval-e4460ae37ba710580886,,150,150,0,mlp_dqn,"[""phase5b-mlp_dqn-seed-33""]",complete,0,33,0,full
+1,951c3b53bff660c0574f804f3164352563730e075bf378eaca28701dc4f26488,snap,0,eval-e4460ae37ba710580886,,1,1,0,mlp_dqn,"[""phase5b-mlp_dqn-seed-33""]",complete,0,33,0,full
+225,77a89bffca9cb78d5de24d654f15400a5de85f8fd425c421714a63350ae0ecc0,test,0,eval-2054e8bf8cf2fde157f5,,225,225,0,imitation,"[""phase5b-imitation-seed-44""]",complete,0,44,0,full
+90,77a89bffca9cb78d5de24d654f15400a5de85f8fd425c421714a63350ae0ecc0,exact,0,eval-2054e8bf8cf2fde157f5,,90,90,0,imitation,"[""phase5b-imitation-seed-44""]",complete,0,44,0,full
+150,77a89bffca9cb78d5de24d654f15400a5de85f8fd425c421714a63350ae0ecc0,size_generalization,0,eval-2054e8bf8cf2fde157f5,,150,150,0,imitation,"[""phase5b-imitation-seed-44""]",complete,0,44,0,full
+1,77a89bffca9cb78d5de24d654f15400a5de85f8fd425c421714a63350ae0ecc0,snap,0,eval-2054e8bf8cf2fde157f5,,1,1,0,imitation,"[""phase5b-imitation-seed-44""]",complete,0,44,0,full
+225,ae2e55d53be6a2e46c37c012afa52fac98397535f97a32ce9ca1b64b14972555,test,0,eval-38860315632a85306cd2,,225,225,0,mlp_dqn,"[""phase5b-mlp_dqn-seed-44""]",complete,0,44,0,full
+90,ae2e55d53be6a2e46c37c012afa52fac98397535f97a32ce9ca1b64b14972555,exact,0,eval-38860315632a85306cd2,,90,90,0,mlp_dqn,"[""phase5b-mlp_dqn-seed-44""]",complete,0,44,0,full
+150,ae2e55d53be6a2e46c37c012afa52fac98397535f97a32ce9ca1b64b14972555,size_generalization,0,eval-38860315632a85306cd2,,150,150,0,mlp_dqn,"[""phase5b-mlp_dqn-seed-44""]",complete,0,44,0,full
+1,ae2e55d53be6a2e46c37c012afa52fac98397535f97a32ce9ca1b64b14972555,snap,0,eval-38860315632a85306cd2,,1,1,0,mlp_dqn,"[""phase5b-mlp_dqn-seed-44""]",complete,0,44,0,full
+225,bb375c7bb6222a624db712883a4fc813634416370725bef66d1c7c336f6b611a,test,0,eval-86a1622a500377491ed5,,225,225,0,graphsage_dqn,"[""phase5b-graphsage_dqn-seed-44""]",complete,0,44,0,full
+90,bb375c7bb6222a624db712883a4fc813634416370725bef66d1c7c336f6b611a,exact,0,eval-86a1622a500377491ed5,,90,90,0,graphsage_dqn,"[""phase5b-graphsage_dqn-seed-44""]",complete,0,44,0,full
+150,bb375c7bb6222a624db712883a4fc813634416370725bef66d1c7c336f6b611a,size_generalization,0,eval-86a1622a500377491ed5,,150,150,0,graphsage_dqn,"[""phase5b-graphsage_dqn-seed-44""]",complete,0,44,0,full
+1,bb375c7bb6222a624db712883a4fc813634416370725bef66d1c7c336f6b611a,snap,0,eval-86a1622a500377491ed5,,1,1,0,graphsage_dqn,"[""phase5b-graphsage_dqn-seed-44""]",complete,0,44,0,full
+225,c08cc6247296c0e4832b4a112cf8dab03b26c4be63e938677905423463a70fb0,test,0,eval-1f5749ac723c55d2d776,,225,225,0,mlp_dqn,"[""phase5b-mlp_dqn-seed-55""]",complete,0,55,0,full
+90,c08cc6247296c0e4832b4a112cf8dab03b26c4be63e938677905423463a70fb0,exact,0,eval-1f5749ac723c55d2d776,,90,90,0,mlp_dqn,"[""phase5b-mlp_dqn-seed-55""]",complete,0,55,0,full
+150,c08cc6247296c0e4832b4a112cf8dab03b26c4be63e938677905423463a70fb0,size_generalization,0,eval-1f5749ac723c55d2d776,,150,150,0,mlp_dqn,"[""phase5b-mlp_dqn-seed-55""]",complete,0,55,0,full
+1,c08cc6247296c0e4832b4a112cf8dab03b26c4be63e938677905423463a70fb0,snap,0,eval-1f5749ac723c55d2d776,,1,1,0,mlp_dqn,"[""phase5b-mlp_dqn-seed-55""]",complete,0,55,0,full
+225,d37606c60b7939cd8ad7355e93898767238dc3c3e3f265bd6139cc77237cc113,test,0,eval-8d084cec8945fda5e313,,225,225,0,graphsage_dqn,"[""phase5b-graphsage_dqn-seed-55""]",complete,0,55,0,full
+90,d37606c60b7939cd8ad7355e93898767238dc3c3e3f265bd6139cc77237cc113,exact,0,eval-8d084cec8945fda5e313,,90,90,0,graphsage_dqn,"[""phase5b-graphsage_dqn-seed-55""]",complete,0,55,0,full
+150,d37606c60b7939cd8ad7355e93898767238dc3c3e3f265bd6139cc77237cc113,size_generalization,0,eval-8d084cec8945fda5e313,,150,150,0,graphsage_dqn,"[""phase5b-graphsage_dqn-seed-55""]",complete,0,55,0,full
+1,d37606c60b7939cd8ad7355e93898767238dc3c3e3f265bd6139cc77237cc113,snap,0,eval-8d084cec8945fda5e313,,1,1,0,graphsage_dqn,"[""phase5b-graphsage_dqn-seed-55""]",complete,0,55,0,full
+225,e482b10f47c4af07d6eb87558b474ac8df674ff332ad2c04b54be3977a1dd045,test,0,eval-a2993936550469483531,,225,225,0,imitation,"[""phase5b-imitation-seed-55""]",complete,0,55,0,full
+90,e482b10f47c4af07d6eb87558b474ac8df674ff332ad2c04b54be3977a1dd045,exact,0,eval-a2993936550469483531,,90,90,0,imitation,"[""phase5b-imitation-seed-55""]",complete,0,55,0,full
+150,e482b10f47c4af07d6eb87558b474ac8df674ff332ad2c04b54be3977a1dd045,size_generalization,0,eval-a2993936550469483531,,150,150,0,imitation,"[""phase5b-imitation-seed-55""]",complete,0,55,0,full
+1,e482b10f47c4af07d6eb87558b474ac8df674ff332ad2c04b54be3977a1dd045,snap,0,eval-a2993936550469483531,,1,1,0,imitation,"[""phase5b-imitation-seed-55""]",complete,0,55,0,full
+225,b24fd85f381c89ed98cd18cd88aa2c295afa9527db0dd5539d34cc938e09b65c,test,0,eval-0bceda1e67f47cd50fab,,225,225,0,graphsage_dqn,"[""phase5c-graphsage_double_dqn-seed-11""]",complete,0,11,0,graphsage_double_dqn
+90,b24fd85f381c89ed98cd18cd88aa2c295afa9527db0dd5539d34cc938e09b65c,exact,0,eval-0bceda1e67f47cd50fab,,90,90,0,graphsage_dqn,"[""phase5c-graphsage_double_dqn-seed-11""]",complete,0,11,0,graphsage_double_dqn
+150,b24fd85f381c89ed98cd18cd88aa2c295afa9527db0dd5539d34cc938e09b65c,size_generalization,0,eval-0bceda1e67f47cd50fab,,150,150,0,graphsage_dqn,"[""phase5c-graphsage_double_dqn-seed-11""]",complete,0,11,0,graphsage_double_dqn
+1,b24fd85f381c89ed98cd18cd88aa2c295afa9527db0dd5539d34cc938e09b65c,snap,0,eval-0bceda1e67f47cd50fab,,1,1,0,graphsage_dqn,"[""phase5c-graphsage_double_dqn-seed-11""]",complete,0,11,0,graphsage_double_dqn
+225,5acd25b9dbd9d49727047f36f234152f6d13f1d9eb4b60388fa6bc93a9bbf879,test,0,eval-f824820805c5624c355a,,225,225,0,graphsage_dqn,"[""phase5c-graphsage_double_dqn-seed-22""]",complete,0,22,0,graphsage_double_dqn
+90,5acd25b9dbd9d49727047f36f234152f6d13f1d9eb4b60388fa6bc93a9bbf879,exact,0,eval-f824820805c5624c355a,,90,90,0,graphsage_dqn,"[""phase5c-graphsage_double_dqn-seed-22""]",complete,0,22,0,graphsage_double_dqn
+150,5acd25b9dbd9d49727047f36f234152f6d13f1d9eb4b60388fa6bc93a9bbf879,size_generalization,0,eval-f824820805c5624c355a,,150,150,0,graphsage_dqn,"[""phase5c-graphsage_double_dqn-seed-22""]",complete,0,22,0,graphsage_double_dqn
+1,5acd25b9dbd9d49727047f36f234152f6d13f1d9eb4b60388fa6bc93a9bbf879,snap,0,eval-f824820805c5624c355a,,1,1,0,graphsage_dqn,"[""phase5c-graphsage_double_dqn-seed-22""]",complete,0,22,0,graphsage_double_dqn
+225,e651a8fb9515c2d594bfaff9b02ea5a7589e830ff29c915d282c170d84395e91,test,0,eval-b8b5cc71f2082c1f5e1b,,225,225,0,graphsage_dqn,"[""phase5c-graphsage_double_dqn-seed-33""]",complete,0,33,0,graphsage_double_dqn
+90,e651a8fb9515c2d594bfaff9b02ea5a7589e830ff29c915d282c170d84395e91,exact,0,eval-b8b5cc71f2082c1f5e1b,,90,90,0,graphsage_dqn,"[""phase5c-graphsage_double_dqn-seed-33""]",complete,0,33,0,graphsage_double_dqn
+150,e651a8fb9515c2d594bfaff9b02ea5a7589e830ff29c915d282c170d84395e91,size_generalization,0,eval-b8b5cc71f2082c1f5e1b,,150,150,0,graphsage_dqn,"[""phase5c-graphsage_double_dqn-seed-33""]",complete,0,33,0,graphsage_double_dqn
+1,e651a8fb9515c2d594bfaff9b02ea5a7589e830ff29c915d282c170d84395e91,snap,0,eval-b8b5cc71f2082c1f5e1b,,1,1,0,graphsage_dqn,"[""phase5c-graphsage_double_dqn-seed-33""]",complete,0,33,0,graphsage_double_dqn
+225,52322a9b3ed560fc596cd09976863ac86b137b11fd2e1ad9c7c348799f23d0fb,test,0,eval-70f696abcb4175881ef3,,225,225,0,graphsage_dqn,"[""phase5c-graphsage_double_dqn-seed-44""]",complete,0,44,0,graphsage_double_dqn
+90,52322a9b3ed560fc596cd09976863ac86b137b11fd2e1ad9c7c348799f23d0fb,exact,0,eval-70f696abcb4175881ef3,,90,90,0,graphsage_dqn,"[""phase5c-graphsage_double_dqn-seed-44""]",complete,0,44,0,graphsage_double_dqn
+150,52322a9b3ed560fc596cd09976863ac86b137b11fd2e1ad9c7c348799f23d0fb,size_generalization,0,eval-70f696abcb4175881ef3,,150,150,0,graphsage_dqn,"[""phase5c-graphsage_double_dqn-seed-44""]",complete,0,44,0,graphsage_double_dqn
+1,52322a9b3ed560fc596cd09976863ac86b137b11fd2e1ad9c7c348799f23d0fb,snap,0,eval-70f696abcb4175881ef3,,1,1,0,graphsage_dqn,"[""phase5c-graphsage_double_dqn-seed-44""]",complete,0,44,0,graphsage_double_dqn
+225,d044abd1b03bf9ea818a670829d781ac7f17a07febae5086810ddf6a71544891,test,0,eval-1995406b0a2ffb488852,,225,225,0,graphsage_dqn,"[""phase5c-graphsage_double_dqn-seed-55""]",complete,0,55,0,graphsage_double_dqn
+90,d044abd1b03bf9ea818a670829d781ac7f17a07febae5086810ddf6a71544891,exact,0,eval-1995406b0a2ffb488852,,90,90,0,graphsage_dqn,"[""phase5c-graphsage_double_dqn-seed-55""]",complete,0,55,0,graphsage_double_dqn
+150,d044abd1b03bf9ea818a670829d781ac7f17a07febae5086810ddf6a71544891,size_generalization,0,eval-1995406b0a2ffb488852,,150,150,0,graphsage_dqn,"[""phase5c-graphsage_double_dqn-seed-55""]",complete,0,55,0,graphsage_double_dqn
+1,d044abd1b03bf9ea818a670829d781ac7f17a07febae5086810ddf6a71544891,snap,0,eval-1995406b0a2ffb488852,,1,1,0,graphsage_dqn,"[""phase5c-graphsage_double_dqn-seed-55""]",complete,0,55,0,graphsage_double_dqn
+225,19bac03217a35055513ac3c6f9ab05f483fd632f4fdd8972a4794c2d716a7bb5,test,0,eval-79257b4e10ca958499ef,,225,225,0,graphsage_dqn,"[""phase5c-graphsage_label_swap-seed-11""]",complete,0,11,0,graphsage_label_swap
+90,19bac03217a35055513ac3c6f9ab05f483fd632f4fdd8972a4794c2d716a7bb5,exact,0,eval-79257b4e10ca958499ef,,90,90,0,graphsage_dqn,"[""phase5c-graphsage_label_swap-seed-11""]",complete,0,11,0,graphsage_label_swap
+150,19bac03217a35055513ac3c6f9ab05f483fd632f4fdd8972a4794c2d716a7bb5,size_generalization,0,eval-79257b4e10ca958499ef,,150,150,0,graphsage_dqn,"[""phase5c-graphsage_label_swap-seed-11""]",complete,0,11,0,graphsage_label_swap
+1,19bac03217a35055513ac3c6f9ab05f483fd632f4fdd8972a4794c2d716a7bb5,snap,0,eval-79257b4e10ca958499ef,,1,1,0,graphsage_dqn,"[""phase5c-graphsage_label_swap-seed-11""]",complete,0,11,0,graphsage_label_swap
+225,3dfe394c41b856cfd07f3a495374e6e2460d1c7775f858103a3a53d641536127,test,0,eval-0a30c8ed8874b548cc33,,225,225,0,graphsage_dqn,"[""phase5c-graphsage_label_swap-seed-22""]",complete,0,22,0,graphsage_label_swap
+90,3dfe394c41b856cfd07f3a495374e6e2460d1c7775f858103a3a53d641536127,exact,0,eval-0a30c8ed8874b548cc33,,90,90,0,graphsage_dqn,"[""phase5c-graphsage_label_swap-seed-22""]",complete,0,22,0,graphsage_label_swap
+150,3dfe394c41b856cfd07f3a495374e6e2460d1c7775f858103a3a53d641536127,size_generalization,0,eval-0a30c8ed8874b548cc33,,150,150,0,graphsage_dqn,"[""phase5c-graphsage_label_swap-seed-22""]",complete,0,22,0,graphsage_label_swap
+1,3dfe394c41b856cfd07f3a495374e6e2460d1c7775f858103a3a53d641536127,snap,0,eval-0a30c8ed8874b548cc33,,1,1,0,graphsage_dqn,"[""phase5c-graphsage_label_swap-seed-22""]",complete,0,22,0,graphsage_label_swap
+225,4d1525541e732299de4f21a39beae70c825a394405c4b78546a4b143b0066fae,test,0,eval-35030abcd1407184e183,,225,225,0,graphsage_dqn,"[""phase5c-graphsage_label_swap-seed-33""]",complete,0,33,0,graphsage_label_swap
+90,4d1525541e732299de4f21a39beae70c825a394405c4b78546a4b143b0066fae,exact,0,eval-35030abcd1407184e183,,90,90,0,graphsage_dqn,"[""phase5c-graphsage_label_swap-seed-33""]",complete,0,33,0,graphsage_label_swap
+150,4d1525541e732299de4f21a39beae70c825a394405c4b78546a4b143b0066fae,size_generalization,0,eval-35030abcd1407184e183,,150,150,0,graphsage_dqn,"[""phase5c-graphsage_label_swap-seed-33""]",complete,0,33,0,graphsage_label_swap
+1,4d1525541e732299de4f21a39beae70c825a394405c4b78546a4b143b0066fae,snap,0,eval-35030abcd1407184e183,,1,1,0,graphsage_dqn,"[""phase5c-graphsage_label_swap-seed-33""]",complete,0,33,0,graphsage_label_swap
+225,bf1acd38cc0024eb266d2254b3b7631deddd3c2f80917fcc0c809af5930e4ecb,test,0,eval-f5b6333b00a2653fe3fb,,225,225,0,graphsage_dqn,"[""phase5c-graphsage_label_swap-seed-44""]",complete,0,44,0,graphsage_label_swap
+90,bf1acd38cc0024eb266d2254b3b7631deddd3c2f80917fcc0c809af5930e4ecb,exact,0,eval-f5b6333b00a2653fe3fb,,90,90,0,graphsage_dqn,"[""phase5c-graphsage_label_swap-seed-44""]",complete,0,44,0,graphsage_label_swap
+150,bf1acd38cc0024eb266d2254b3b7631deddd3c2f80917fcc0c809af5930e4ecb,size_generalization,0,eval-f5b6333b00a2653fe3fb,,150,150,0,graphsage_dqn,"[""phase5c-graphsage_label_swap-seed-44""]",complete,0,44,0,graphsage_label_swap
+1,bf1acd38cc0024eb266d2254b3b7631deddd3c2f80917fcc0c809af5930e4ecb,snap,0,eval-f5b6333b00a2653fe3fb,,1,1,0,graphsage_dqn,"[""phase5c-graphsage_label_swap-seed-44""]",complete,0,44,0,graphsage_label_swap
+225,fff13109c3f224f5f21d5ba2d68d82ca853793e518aa90a0c4754560ff7286c8,test,0,eval-f470201e8ebefe5df4ff,,225,225,0,graphsage_dqn,"[""phase5c-graphsage_label_swap-seed-55""]",complete,0,55,0,graphsage_label_swap
+90,fff13109c3f224f5f21d5ba2d68d82ca853793e518aa90a0c4754560ff7286c8,exact,0,eval-f470201e8ebefe5df4ff,,90,90,0,graphsage_dqn,"[""phase5c-graphsage_label_swap-seed-55""]",complete,0,55,0,graphsage_label_swap
+150,fff13109c3f224f5f21d5ba2d68d82ca853793e518aa90a0c4754560ff7286c8,size_generalization,0,eval-f470201e8ebefe5df4ff,,150,150,0,graphsage_dqn,"[""phase5c-graphsage_label_swap-seed-55""]",complete,0,55,0,graphsage_label_swap
+1,fff13109c3f224f5f21d5ba2d68d82ca853793e518aa90a0c4754560ff7286c8,snap,0,eval-f470201e8ebefe5df4ff,,1,1,0,graphsage_dqn,"[""phase5c-graphsage_label_swap-seed-55""]",complete,0,55,0,graphsage_label_swap
+225,ba7f87c79d806f6025e653128ace1fd8f474706bf2ca25723927af13e98ececc,test,0,eval-9e22de5bebfcc02e66c7,,225,225,0,graphsage_dqn,"[""phase5d-no_balance_reward-seed-11""]",complete,0,11,0,no_balance_reward
+90,ba7f87c79d806f6025e653128ace1fd8f474706bf2ca25723927af13e98ececc,exact,0,eval-9e22de5bebfcc02e66c7,,90,90,0,graphsage_dqn,"[""phase5d-no_balance_reward-seed-11""]",complete,0,11,0,no_balance_reward
+150,ba7f87c79d806f6025e653128ace1fd8f474706bf2ca25723927af13e98ececc,size_generalization,0,eval-9e22de5bebfcc02e66c7,,150,150,0,graphsage_dqn,"[""phase5d-no_balance_reward-seed-11""]",complete,0,11,0,no_balance_reward
+1,ba7f87c79d806f6025e653128ace1fd8f474706bf2ca25723927af13e98ececc,snap,0,eval-9e22de5bebfcc02e66c7,,1,1,0,graphsage_dqn,"[""phase5d-no_balance_reward-seed-11""]",complete,0,11,0,no_balance_reward
+225,0ad3b5ba77e249fc73c3e3ab270e598e684a2220e3187d0566e757c33e486837,test,0,eval-51b942674d46bf420e6c,,225,225,0,graphsage_dqn,"[""phase5d-no_balance_reward-seed-22""]",complete,0,22,0,no_balance_reward
+90,0ad3b5ba77e249fc73c3e3ab270e598e684a2220e3187d0566e757c33e486837,exact,0,eval-51b942674d46bf420e6c,,90,90,0,graphsage_dqn,"[""phase5d-no_balance_reward-seed-22""]",complete,0,22,0,no_balance_reward
+150,0ad3b5ba77e249fc73c3e3ab270e598e684a2220e3187d0566e757c33e486837,size_generalization,0,eval-51b942674d46bf420e6c,,150,150,0,graphsage_dqn,"[""phase5d-no_balance_reward-seed-22""]",complete,0,22,0,no_balance_reward
+1,0ad3b5ba77e249fc73c3e3ab270e598e684a2220e3187d0566e757c33e486837,snap,0,eval-51b942674d46bf420e6c,,1,1,0,graphsage_dqn,"[""phase5d-no_balance_reward-seed-22""]",complete,0,22,0,no_balance_reward
+225,67c41ef3ac01bbfbc990305d7ad66ad4c689b06ac1e3a3777c35ee550869f102,test,0,eval-a8587b7c996f2eeb5415,,225,225,0,graphsage_dqn,"[""phase5d-no_balance_reward-seed-33""]",complete,0,33,0,no_balance_reward
+90,67c41ef3ac01bbfbc990305d7ad66ad4c689b06ac1e3a3777c35ee550869f102,exact,0,eval-a8587b7c996f2eeb5415,,90,90,0,graphsage_dqn,"[""phase5d-no_balance_reward-seed-33""]",complete,0,33,0,no_balance_reward
+150,67c41ef3ac01bbfbc990305d7ad66ad4c689b06ac1e3a3777c35ee550869f102,size_generalization,0,eval-a8587b7c996f2eeb5415,,150,150,0,graphsage_dqn,"[""phase5d-no_balance_reward-seed-33""]",complete,0,33,0,no_balance_reward
+1,67c41ef3ac01bbfbc990305d7ad66ad4c689b06ac1e3a3777c35ee550869f102,snap,0,eval-a8587b7c996f2eeb5415,,1,1,0,graphsage_dqn,"[""phase5d-no_balance_reward-seed-33""]",complete,0,33,0,no_balance_reward
+225,0644a6133caf04399a9af12561f5069bd24c3d78a36a6d574a464a9b3790c742,test,0,eval-44368be7510b8bfab42d,,225,225,0,graphsage_dqn,"[""phase5d-no_balance_reward-seed-44""]",complete,0,44,0,no_balance_reward
+90,0644a6133caf04399a9af12561f5069bd24c3d78a36a6d574a464a9b3790c742,exact,0,eval-44368be7510b8bfab42d,,90,90,0,graphsage_dqn,"[""phase5d-no_balance_reward-seed-44""]",complete,0,44,0,no_balance_reward
+150,0644a6133caf04399a9af12561f5069bd24c3d78a36a6d574a464a9b3790c742,size_generalization,0,eval-44368be7510b8bfab42d,,150,150,0,graphsage_dqn,"[""phase5d-no_balance_reward-seed-44""]",complete,0,44,0,no_balance_reward
+1,0644a6133caf04399a9af12561f5069bd24c3d78a36a6d574a464a9b3790c742,snap,0,eval-44368be7510b8bfab42d,,1,1,0,graphsage_dqn,"[""phase5d-no_balance_reward-seed-44""]",complete,0,44,0,no_balance_reward
+225,07c26ec9d1ec07c32256a59cfc894e80c40520091281f22de6c1904531cbc7e8,test,0,eval-6c6db2b880739334c158,,225,225,0,graphsage_dqn,"[""phase5d-no_balance_reward-seed-55""]",complete,0,55,0,no_balance_reward
+90,07c26ec9d1ec07c32256a59cfc894e80c40520091281f22de6c1904531cbc7e8,exact,0,eval-6c6db2b880739334c158,,90,90,0,graphsage_dqn,"[""phase5d-no_balance_reward-seed-55""]",complete,0,55,0,no_balance_reward
+150,07c26ec9d1ec07c32256a59cfc894e80c40520091281f22de6c1904531cbc7e8,size_generalization,0,eval-6c6db2b880739334c158,,150,150,0,graphsage_dqn,"[""phase5d-no_balance_reward-seed-55""]",complete,0,55,0,no_balance_reward
+1,07c26ec9d1ec07c32256a59cfc894e80c40520091281f22de6c1904531cbc7e8,snap,0,eval-6c6db2b880739334c158,,1,1,0,graphsage_dqn,"[""phase5d-no_balance_reward-seed-55""]",complete,0,55,0,no_balance_reward
+225,51797cb9fd60c82fa40f50e71882ce48b4c5bb437f1022850f4ff803e40659d4,test,0,eval-a1f2660279f69a1c341f,,225,168,57,graphsage_dqn,"[""phase5d-no_overload_mask-seed-11""]",complete,0,11,0,no_overload_mask
+90,51797cb9fd60c82fa40f50e71882ce48b4c5bb437f1022850f4ff803e40659d4,exact,0,eval-a1f2660279f69a1c341f,,90,85,5,graphsage_dqn,"[""phase5d-no_overload_mask-seed-11""]",complete,0,11,0,no_overload_mask
+150,51797cb9fd60c82fa40f50e71882ce48b4c5bb437f1022850f4ff803e40659d4,size_generalization,0,eval-a1f2660279f69a1c341f,,150,120,30,graphsage_dqn,"[""phase5d-no_overload_mask-seed-11""]",complete,0,11,0,no_overload_mask
+1,51797cb9fd60c82fa40f50e71882ce48b4c5bb437f1022850f4ff803e40659d4,snap,0,eval-a1f2660279f69a1c341f,,1,1,0,graphsage_dqn,"[""phase5d-no_overload_mask-seed-11""]",complete,0,11,0,no_overload_mask
+225,fcd6894bbf8972832e0e4a152907b662f84ee6bbe575ab2cd4b0ba124451163f,test,0,eval-13b29c6fa3e7aae2dd9f,,225,48,177,graphsage_dqn,"[""phase5d-no_overload_mask-seed-22""]",complete,0,22,0,no_overload_mask
+90,fcd6894bbf8972832e0e4a152907b662f84ee6bbe575ab2cd4b0ba124451163f,exact,0,eval-13b29c6fa3e7aae2dd9f,,90,27,63,graphsage_dqn,"[""phase5d-no_overload_mask-seed-22""]",complete,0,22,0,no_overload_mask
+150,fcd6894bbf8972832e0e4a152907b662f84ee6bbe575ab2cd4b0ba124451163f,size_generalization,0,eval-13b29c6fa3e7aae2dd9f,,150,7,143,graphsage_dqn,"[""phase5d-no_overload_mask-seed-22""]",complete,0,22,0,no_overload_mask
+1,fcd6894bbf8972832e0e4a152907b662f84ee6bbe575ab2cd4b0ba124451163f,snap,0,eval-13b29c6fa3e7aae2dd9f,,1,0,1,graphsage_dqn,"[""phase5d-no_overload_mask-seed-22""]",complete,0,22,0,no_overload_mask
+225,399171b0a865bbbab01d232304634addf25369f1cb383d249123caf4e63d2352,test,0,eval-df50a94056475a53d261,,225,183,42,graphsage_dqn,"[""phase5d-no_overload_mask-seed-33""]",complete,0,33,0,no_overload_mask
+90,399171b0a865bbbab01d232304634addf25369f1cb383d249123caf4e63d2352,exact,0,eval-df50a94056475a53d261,,90,73,17,graphsage_dqn,"[""phase5d-no_overload_mask-seed-33""]",complete,0,33,0,no_overload_mask
+150,399171b0a865bbbab01d232304634addf25369f1cb383d249123caf4e63d2352,size_generalization,0,eval-df50a94056475a53d261,,150,118,32,graphsage_dqn,"[""phase5d-no_overload_mask-seed-33""]",complete,0,33,0,no_overload_mask
+1,399171b0a865bbbab01d232304634addf25369f1cb383d249123caf4e63d2352,snap,0,eval-df50a94056475a53d261,,1,1,0,graphsage_dqn,"[""phase5d-no_overload_mask-seed-33""]",complete,0,33,0,no_overload_mask
+225,64c1be7cd8327fefed5c7278e794392bad8bf533c893749deb506b0a8defcc68,test,0,eval-c0a8eb414349bce753ed,,225,112,113,graphsage_dqn,"[""phase5d-no_overload_mask-seed-44""]",complete,0,44,0,no_overload_mask
+90,64c1be7cd8327fefed5c7278e794392bad8bf533c893749deb506b0a8defcc68,exact,0,eval-c0a8eb414349bce753ed,,90,60,30,graphsage_dqn,"[""phase5d-no_overload_mask-seed-44""]",complete,0,44,0,no_overload_mask
+150,64c1be7cd8327fefed5c7278e794392bad8bf533c893749deb506b0a8defcc68,size_generalization,0,eval-c0a8eb414349bce753ed,,150,67,83,graphsage_dqn,"[""phase5d-no_overload_mask-seed-44""]",complete,0,44,0,no_overload_mask
+1,64c1be7cd8327fefed5c7278e794392bad8bf533c893749deb506b0a8defcc68,snap,0,eval-c0a8eb414349bce753ed,,1,1,0,graphsage_dqn,"[""phase5d-no_overload_mask-seed-44""]",complete,0,44,0,no_overload_mask
+225,cc8b71e83804f07c7b2347f68fef3fa1031840ab6e24188a25251e71a4ae3676,test,0,eval-9a6669477e1cc2d18217,,225,209,16,graphsage_dqn,"[""phase5d-no_overload_mask-seed-55""]",complete,0,55,0,no_overload_mask
+90,cc8b71e83804f07c7b2347f68fef3fa1031840ab6e24188a25251e71a4ae3676,exact,0,eval-9a6669477e1cc2d18217,,90,84,6,graphsage_dqn,"[""phase5d-no_overload_mask-seed-55""]",complete,0,55,0,no_overload_mask
+150,cc8b71e83804f07c7b2347f68fef3fa1031840ab6e24188a25251e71a4ae3676,size_generalization,0,eval-9a6669477e1cc2d18217,,150,136,14,graphsage_dqn,"[""phase5d-no_overload_mask-seed-55""]",complete,0,55,0,no_overload_mask
+1,cc8b71e83804f07c7b2347f68fef3fa1031840ab6e24188a25251e71a4ae3676,snap,0,eval-9a6669477e1cc2d18217,,1,1,0,graphsage_dqn,"[""phase5d-no_overload_mask-seed-55""]",complete,0,55,0,no_overload_mask
+225,9460a02b0ea1e667b063914bc16053f922fc21396c30d502cf5c5ee9cd9214ec,test,0,eval-86853b2db0ff6b7b270d,,225,225,0,graphsage_dqn,"[""phase5d-sensitivity_02_primary-seed-11"", ""phase5d-sensitivity_02_preference_specific-seed-11""]",complete,0,11,0,sensitivity_02
+90,9460a02b0ea1e667b063914bc16053f922fc21396c30d502cf5c5ee9cd9214ec,exact,0,eval-86853b2db0ff6b7b270d,,90,90,0,graphsage_dqn,"[""phase5d-sensitivity_02_primary-seed-11"", ""phase5d-sensitivity_02_preference_specific-seed-11""]",complete,0,11,0,sensitivity_02
+150,9460a02b0ea1e667b063914bc16053f922fc21396c30d502cf5c5ee9cd9214ec,size_generalization,0,eval-86853b2db0ff6b7b270d,,150,150,0,graphsage_dqn,"[""phase5d-sensitivity_02_primary-seed-11"", ""phase5d-sensitivity_02_preference_specific-seed-11""]",complete,0,11,0,sensitivity_02
+1,9460a02b0ea1e667b063914bc16053f922fc21396c30d502cf5c5ee9cd9214ec,snap,0,eval-86853b2db0ff6b7b270d,,1,1,0,graphsage_dqn,"[""phase5d-sensitivity_02_primary-seed-11"", ""phase5d-sensitivity_02_preference_specific-seed-11""]",complete,0,11,0,sensitivity_02
+225,1fbd378d6523492fef4e4422b4a8cda331361b8337363c362a2476d21296b884,test,0,eval-61435e976362e4e5f65e,,225,225,0,graphsage_dqn,"[""phase5d-sensitivity_02_primary-seed-22"", ""phase5d-sensitivity_02_preference_specific-seed-22""]",complete,0,22,0,sensitivity_02
+90,1fbd378d6523492fef4e4422b4a8cda331361b8337363c362a2476d21296b884,exact,0,eval-61435e976362e4e5f65e,,90,90,0,graphsage_dqn,"[""phase5d-sensitivity_02_primary-seed-22"", ""phase5d-sensitivity_02_preference_specific-seed-22""]",complete,0,22,0,sensitivity_02
+150,1fbd378d6523492fef4e4422b4a8cda331361b8337363c362a2476d21296b884,size_generalization,0,eval-61435e976362e4e5f65e,,150,150,0,graphsage_dqn,"[""phase5d-sensitivity_02_primary-seed-22"", ""phase5d-sensitivity_02_preference_specific-seed-22""]",complete,0,22,0,sensitivity_02
+1,1fbd378d6523492fef4e4422b4a8cda331361b8337363c362a2476d21296b884,snap,0,eval-61435e976362e4e5f65e,,1,1,0,graphsage_dqn,"[""phase5d-sensitivity_02_primary-seed-22"", ""phase5d-sensitivity_02_preference_specific-seed-22""]",complete,0,22,0,sensitivity_02
+225,64764687ea3fc360c2d628893cca01514fffa2bf187e0b4f6d4c586b437b0a8d,test,0,eval-e4086e37b5ebc5963064,,225,225,0,graphsage_dqn,"[""phase5d-sensitivity_02_primary-seed-33"", ""phase5d-sensitivity_02_preference_specific-seed-33""]",complete,0,33,0,sensitivity_02
+90,64764687ea3fc360c2d628893cca01514fffa2bf187e0b4f6d4c586b437b0a8d,exact,0,eval-e4086e37b5ebc5963064,,90,90,0,graphsage_dqn,"[""phase5d-sensitivity_02_primary-seed-33"", ""phase5d-sensitivity_02_preference_specific-seed-33""]",complete,0,33,0,sensitivity_02
+150,64764687ea3fc360c2d628893cca01514fffa2bf187e0b4f6d4c586b437b0a8d,size_generalization,0,eval-e4086e37b5ebc5963064,,150,150,0,graphsage_dqn,"[""phase5d-sensitivity_02_primary-seed-33"", ""phase5d-sensitivity_02_preference_specific-seed-33""]",complete,0,33,0,sensitivity_02
+1,64764687ea3fc360c2d628893cca01514fffa2bf187e0b4f6d4c586b437b0a8d,snap,0,eval-e4086e37b5ebc5963064,,1,1,0,graphsage_dqn,"[""phase5d-sensitivity_02_primary-seed-33"", ""phase5d-sensitivity_02_preference_specific-seed-33""]",complete,0,33,0,sensitivity_02
+225,e19aa9ca5a277e243311dbc429c33f8d9fc0d96d1d26828930c256f1f70d6fd2,test,0,eval-2b82b336da5331a44701,,225,225,0,graphsage_dqn,"[""phase5d-sensitivity_02_primary-seed-44"", ""phase5d-sensitivity_02_preference_specific-seed-44""]",complete,0,44,0,sensitivity_02
+90,e19aa9ca5a277e243311dbc429c33f8d9fc0d96d1d26828930c256f1f70d6fd2,exact,0,eval-2b82b336da5331a44701,,90,90,0,graphsage_dqn,"[""phase5d-sensitivity_02_primary-seed-44"", ""phase5d-sensitivity_02_preference_specific-seed-44""]",complete,0,44,0,sensitivity_02
+150,e19aa9ca5a277e243311dbc429c33f8d9fc0d96d1d26828930c256f1f70d6fd2,size_generalization,0,eval-2b82b336da5331a44701,,150,150,0,graphsage_dqn,"[""phase5d-sensitivity_02_primary-seed-44"", ""phase5d-sensitivity_02_preference_specific-seed-44""]",complete,0,44,0,sensitivity_02
+1,e19aa9ca5a277e243311dbc429c33f8d9fc0d96d1d26828930c256f1f70d6fd2,snap,0,eval-2b82b336da5331a44701,,1,1,0,graphsage_dqn,"[""phase5d-sensitivity_02_primary-seed-44"", ""phase5d-sensitivity_02_preference_specific-seed-44""]",complete,0,44,0,sensitivity_02
+225,ab2e8c8e4a0e4fcf5990ffcc57c51400a9d3d84afdcb841aa6ea1f027c7f76dc,test,0,eval-d1aed51b03968e434941,,225,225,0,graphsage_dqn,"[""phase5d-sensitivity_02_primary-seed-55"", ""phase5d-sensitivity_02_preference_specific-seed-55""]",complete,0,55,0,sensitivity_02
+90,ab2e8c8e4a0e4fcf5990ffcc57c51400a9d3d84afdcb841aa6ea1f027c7f76dc,exact,0,eval-d1aed51b03968e434941,,90,90,0,graphsage_dqn,"[""phase5d-sensitivity_02_primary-seed-55"", ""phase5d-sensitivity_02_preference_specific-seed-55""]",complete,0,55,0,sensitivity_02
+150,ab2e8c8e4a0e4fcf5990ffcc57c51400a9d3d84afdcb841aa6ea1f027c7f76dc,size_generalization,0,eval-d1aed51b03968e434941,,150,150,0,graphsage_dqn,"[""phase5d-sensitivity_02_primary-seed-55"", ""phase5d-sensitivity_02_preference_specific-seed-55""]",complete,0,55,0,sensitivity_02
+1,ab2e8c8e4a0e4fcf5990ffcc57c51400a9d3d84afdcb841aa6ea1f027c7f76dc,snap,0,eval-d1aed51b03968e434941,,1,1,0,graphsage_dqn,"[""phase5d-sensitivity_02_primary-seed-55"", ""phase5d-sensitivity_02_preference_specific-seed-55""]",complete,0,55,0,sensitivity_02
+225,43a431cd0c45d12a10565f7e2664426de3c02da49b24b9546824faeb79bd9c2d,test,0,eval-ca637f355e1cf339bb11,,225,225,0,graphsage_dqn,"[""phase5d-sensitivity_08_primary-seed-11"", ""phase5d-sensitivity_08_preference_specific-seed-11""]",complete,0,11,0,sensitivity_08
+90,43a431cd0c45d12a10565f7e2664426de3c02da49b24b9546824faeb79bd9c2d,exact,0,eval-ca637f355e1cf339bb11,,90,90,0,graphsage_dqn,"[""phase5d-sensitivity_08_primary-seed-11"", ""phase5d-sensitivity_08_preference_specific-seed-11""]",complete,0,11,0,sensitivity_08
+150,43a431cd0c45d12a10565f7e2664426de3c02da49b24b9546824faeb79bd9c2d,size_generalization,0,eval-ca637f355e1cf339bb11,,150,150,0,graphsage_dqn,"[""phase5d-sensitivity_08_primary-seed-11"", ""phase5d-sensitivity_08_preference_specific-seed-11""]",complete,0,11,0,sensitivity_08
+1,43a431cd0c45d12a10565f7e2664426de3c02da49b24b9546824faeb79bd9c2d,snap,0,eval-ca637f355e1cf339bb11,,1,1,0,graphsage_dqn,"[""phase5d-sensitivity_08_primary-seed-11"", ""phase5d-sensitivity_08_preference_specific-seed-11""]",complete,0,11,0,sensitivity_08
+225,d50e205d5b1531836cd72e4d1f76ceae3e0e6c57491e4bdace26426a9a536b36,test,0,eval-8470985feea7cb238201,,225,225,0,graphsage_dqn,"[""phase5d-sensitivity_08_primary-seed-22"", ""phase5d-sensitivity_08_preference_specific-seed-22""]",complete,0,22,0,sensitivity_08
+90,d50e205d5b1531836cd72e4d1f76ceae3e0e6c57491e4bdace26426a9a536b36,exact,0,eval-8470985feea7cb238201,,90,90,0,graphsage_dqn,"[""phase5d-sensitivity_08_primary-seed-22"", ""phase5d-sensitivity_08_preference_specific-seed-22""]",complete,0,22,0,sensitivity_08
+150,d50e205d5b1531836cd72e4d1f76ceae3e0e6c57491e4bdace26426a9a536b36,size_generalization,0,eval-8470985feea7cb238201,,150,150,0,graphsage_dqn,"[""phase5d-sensitivity_08_primary-seed-22"", ""phase5d-sensitivity_08_preference_specific-seed-22""]",complete,0,22,0,sensitivity_08
+1,d50e205d5b1531836cd72e4d1f76ceae3e0e6c57491e4bdace26426a9a536b36,snap,0,eval-8470985feea7cb238201,,1,1,0,graphsage_dqn,"[""phase5d-sensitivity_08_primary-seed-22"", ""phase5d-sensitivity_08_preference_specific-seed-22""]",complete,0,22,0,sensitivity_08
+225,a323c01f0d0fd7060ca46f5022a06620100c8b723d7d42ebc5db3e8debc3c640,test,0,eval-e99f2fd82cd0fe50b8d8,,225,225,0,graphsage_dqn,"[""phase5d-sensitivity_08_primary-seed-33"", ""phase5d-sensitivity_08_preference_specific-seed-33""]",complete,0,33,0,sensitivity_08
+90,a323c01f0d0fd7060ca46f5022a06620100c8b723d7d42ebc5db3e8debc3c640,exact,0,eval-e99f2fd82cd0fe50b8d8,,90,90,0,graphsage_dqn,"[""phase5d-sensitivity_08_primary-seed-33"", ""phase5d-sensitivity_08_preference_specific-seed-33""]",complete,0,33,0,sensitivity_08
+150,a323c01f0d0fd7060ca46f5022a06620100c8b723d7d42ebc5db3e8debc3c640,size_generalization,0,eval-e99f2fd82cd0fe50b8d8,,150,150,0,graphsage_dqn,"[""phase5d-sensitivity_08_primary-seed-33"", ""phase5d-sensitivity_08_preference_specific-seed-33""]",complete,0,33,0,sensitivity_08
+1,a323c01f0d0fd7060ca46f5022a06620100c8b723d7d42ebc5db3e8debc3c640,snap,0,eval-e99f2fd82cd0fe50b8d8,,1,1,0,graphsage_dqn,"[""phase5d-sensitivity_08_primary-seed-33"", ""phase5d-sensitivity_08_preference_specific-seed-33""]",complete,0,33,0,sensitivity_08
+225,00c7fa99cfc4bb7523bf8ecd2bb412c768428cb1f0e3c58c5e1feb8205f02e8e,test,0,eval-5c6c0da9d6acfad73cfb,,225,225,0,graphsage_dqn,"[""phase5d-sensitivity_08_primary-seed-44"", ""phase5d-sensitivity_08_preference_specific-seed-44""]",complete,0,44,0,sensitivity_08
+90,00c7fa99cfc4bb7523bf8ecd2bb412c768428cb1f0e3c58c5e1feb8205f02e8e,exact,0,eval-5c6c0da9d6acfad73cfb,,90,90,0,graphsage_dqn,"[""phase5d-sensitivity_08_primary-seed-44"", ""phase5d-sensitivity_08_preference_specific-seed-44""]",complete,0,44,0,sensitivity_08
+150,00c7fa99cfc4bb7523bf8ecd2bb412c768428cb1f0e3c58c5e1feb8205f02e8e,size_generalization,0,eval-5c6c0da9d6acfad73cfb,,150,150,0,graphsage_dqn,"[""phase5d-sensitivity_08_primary-seed-44"", ""phase5d-sensitivity_08_preference_specific-seed-44""]",complete,0,44,0,sensitivity_08
+1,00c7fa99cfc4bb7523bf8ecd2bb412c768428cb1f0e3c58c5e1feb8205f02e8e,snap,0,eval-5c6c0da9d6acfad73cfb,,1,1,0,graphsage_dqn,"[""phase5d-sensitivity_08_primary-seed-44"", ""phase5d-sensitivity_08_preference_specific-seed-44""]",complete,0,44,0,sensitivity_08
+225,f53563b365cf2b1b4adf75b39def6aa29ad9d63617f3ddcaded1c9de8fdadcdf,test,0,eval-515aaaf5d157ef700019,,225,225,0,graphsage_dqn,"[""phase5d-sensitivity_08_primary-seed-55"", ""phase5d-sensitivity_08_preference_specific-seed-55""]",complete,0,55,0,sensitivity_08
+90,f53563b365cf2b1b4adf75b39def6aa29ad9d63617f3ddcaded1c9de8fdadcdf,exact,0,eval-515aaaf5d157ef700019,,90,90,0,graphsage_dqn,"[""phase5d-sensitivity_08_primary-seed-55"", ""phase5d-sensitivity_08_preference_specific-seed-55""]",complete,0,55,0,sensitivity_08
+150,f53563b365cf2b1b4adf75b39def6aa29ad9d63617f3ddcaded1c9de8fdadcdf,size_generalization,0,eval-515aaaf5d157ef700019,,150,150,0,graphsage_dqn,"[""phase5d-sensitivity_08_primary-seed-55"", ""phase5d-sensitivity_08_preference_specific-seed-55""]",complete,0,55,0,sensitivity_08
+1,f53563b365cf2b1b4adf75b39def6aa29ad9d63617f3ddcaded1c9de8fdadcdf,snap,0,eval-515aaaf5d157ef700019,,1,1,0,graphsage_dqn,"[""phase5d-sensitivity_08_primary-seed-55"", ""phase5d-sensitivity_08_preference_specific-seed-55""]",complete,0,55,0,sensitivity_08
+225,,test,0,random_feasible-seed-60000-test,60000,225,225,0,random_feasible,[],complete,0,,0,classical
+225,,test,0,random_feasible-seed-60001-test,60001,225,225,0,random_feasible,[],complete,0,,0,classical
+225,,test,0,random_feasible-seed-60002-test,60002,225,225,0,random_feasible,[],complete,0,,0,classical
+225,,test,0,greedy-seed-60000-test,60000,225,225,0,greedy,[],complete,0,,0,classical
+225,,test,0,kernighan_lin-seed-60000-test,60000,225,225,0,kernighan_lin,[],complete,0,,0,classical
+225,,test,0,kernighan_lin-seed-60001-test,60001,225,225,0,kernighan_lin,[],complete,0,,0,classical
+225,,test,0,kernighan_lin-seed-60002-test,60002,225,225,0,kernighan_lin,[],complete,0,,0,classical
+225,,test,0,metis-seed-60000-test,60000,225,0,0,metis,[],complete,0,,225,classical
+90,,exact,0,random_feasible-seed-60000-exact,60000,90,90,0,random_feasible,[],complete,0,,0,classical
+90,,exact,0,random_feasible-seed-60001-exact,60001,90,90,0,random_feasible,[],complete,0,,0,classical
+90,,exact,0,random_feasible-seed-60002-exact,60002,90,90,0,random_feasible,[],complete,0,,0,classical
+90,,exact,0,greedy-seed-60000-exact,60000,90,90,0,greedy,[],complete,0,,0,classical
+90,,exact,0,kernighan_lin-seed-60000-exact,60000,90,90,0,kernighan_lin,[],complete,0,,0,classical
+90,,exact,0,kernighan_lin-seed-60001-exact,60001,90,90,0,kernighan_lin,[],complete,0,,0,classical
+90,,exact,0,kernighan_lin-seed-60002-exact,60002,90,90,0,kernighan_lin,[],complete,0,,0,classical
+90,,exact,0,metis-seed-60000-exact,60000,90,0,0,metis,[],complete,0,,90,classical
+150,,size_generalization,0,random_feasible-seed-60000-size_generalization,60000,150,150,0,random_feasible,[],complete,0,,0,classical
+150,,size_generalization,0,random_feasible-seed-60001-size_generalization,60001,150,150,0,random_feasible,[],complete,0,,0,classical
+150,,size_generalization,0,random_feasible-seed-60002-size_generalization,60002,150,150,0,random_feasible,[],complete,0,,0,classical
+150,,size_generalization,0,greedy-seed-60000-size_generalization,60000,150,150,0,greedy,[],complete,0,,0,classical
+150,,size_generalization,0,kernighan_lin-seed-60000-size_generalization,60000,150,150,0,kernighan_lin,[],complete,0,,0,classical
+150,,size_generalization,0,kernighan_lin-seed-60001-size_generalization,60001,150,150,0,kernighan_lin,[],complete,0,,0,classical
+150,,size_generalization,0,kernighan_lin-seed-60002-size_generalization,60002,150,150,0,kernighan_lin,[],complete,0,,0,classical
+150,,size_generalization,0,metis-seed-60000-size_generalization,60000,150,0,0,metis,[],complete,0,,150,classical
+1,,snap,0,random_feasible-seed-60000-snap,60000,1,1,0,random_feasible,[],complete,0,,0,classical
+1,,snap,0,random_feasible-seed-60001-snap,60001,1,1,0,random_feasible,[],complete,0,,0,classical
+1,,snap,0,random_feasible-seed-60002-snap,60002,1,1,0,random_feasible,[],complete,0,,0,classical
+1,,snap,0,greedy-seed-60000-snap,60000,1,1,0,greedy,[],complete,0,,0,classical
+1,,snap,0,kernighan_lin-seed-60000-snap,60000,1,1,0,kernighan_lin,[],complete,0,,0,classical
+1,,snap,0,kernighan_lin-seed-60001-snap,60001,1,1,0,kernighan_lin,[],complete,0,,0,classical
+1,,snap,0,kernighan_lin-seed-60002-snap,60002,1,1,0,kernighan_lin,[],complete,0,,0,classical
+1,,snap,0,metis-seed-60000-snap,60000,1,0,0,metis,[],complete,0,,1,classical
+90,,exact,0,exact-exact,60000,90,90,0,exact,[],complete,0,,0,exact_solver
+225,12b6f5f9b5a23176ebeafc60aa0d1c6e9878d4eeaaf31e712fbe71f15dc12494,order-shuffled,0,eval-5ebac2cc7bfdbc503584-shuffled,,225,225,0,graphsage_dqn,"[""phase5b-graphsage_dqn-seed-11""]",complete,0,11,0,shuffled_node_order
+225,0474b1182ea54df683bfbbef069bb1e868b7e96cc76718313fb216c423508c8e,order-shuffled,0,eval-818589e274b32d0509a2-shuffled,,225,225,0,imitation,"[""phase5b-imitation-seed-11""]",complete,0,11,0,shuffled_node_order
+225,0f35918543a0b41168d29bb0abc141f7560d0eee3fdedb1671a76e32c1123db9,order-shuffled,0,eval-ab6b548f14ef281d1961-shuffled,,225,225,0,mlp_dqn,"[""phase5b-mlp_dqn-seed-11""]",complete,0,11,0,shuffled_node_order
+225,efc9ceb29b5634bf47bfc71473591640a731bd9a64d3947696c22ce4666d73a2,order-shuffled,0,eval-15c7898646608210b4eb-shuffled,,225,225,0,graphsage_dqn,"[""phase5b-graphsage_dqn-seed-22""]",complete,0,22,0,shuffled_node_order
+225,02966ad1b139e0b13bf2a66aac72e8aa4e53f25ac321ad5a3cdbdf584c953d8b,order-shuffled,0,eval-54a445664df60cf6e96d-shuffled,,225,225,0,mlp_dqn,"[""phase5b-mlp_dqn-seed-22""]",complete,0,22,0,shuffled_node_order
+225,4640b28251f7ec8e2b1ceeb2ef609c7669965f94fcf33fd6e6f39838b1530c4f,order-shuffled,0,eval-68943b464ebfd5b695aa-shuffled,,225,225,0,imitation,"[""phase5b-imitation-seed-22""]",complete,0,22,0,shuffled_node_order
+225,38c824bab888541063857c4c8508b392e3ec18e66f3bac9b78cfd2433a808e49,order-shuffled,0,eval-29465ac33c68f3b660e7-shuffled,,225,225,0,imitation,"[""phase5b-imitation-seed-33""]",complete,0,33,0,shuffled_node_order
+225,84fc526ccc2e80a7882f273c668945477afae73dd17ff3e9fe504a64ecb1fcf2,order-shuffled,0,eval-6af41534ddb2653f0487-shuffled,,225,225,0,graphsage_dqn,"[""phase5b-graphsage_dqn-seed-33""]",complete,0,33,0,shuffled_node_order
+225,951c3b53bff660c0574f804f3164352563730e075bf378eaca28701dc4f26488,order-shuffled,0,eval-e4460ae37ba710580886-shuffled,,225,225,0,mlp_dqn,"[""phase5b-mlp_dqn-seed-33""]",complete,0,33,0,shuffled_node_order
+225,77a89bffca9cb78d5de24d654f15400a5de85f8fd425c421714a63350ae0ecc0,order-shuffled,0,eval-2054e8bf8cf2fde157f5-shuffled,,225,225,0,imitation,"[""phase5b-imitation-seed-44""]",complete,0,44,0,shuffled_node_order
+225,ae2e55d53be6a2e46c37c012afa52fac98397535f97a32ce9ca1b64b14972555,order-shuffled,0,eval-38860315632a85306cd2-shuffled,,225,225,0,mlp_dqn,"[""phase5b-mlp_dqn-seed-44""]",complete,0,44,0,shuffled_node_order
+225,bb375c7bb6222a624db712883a4fc813634416370725bef66d1c7c336f6b611a,order-shuffled,0,eval-86a1622a500377491ed5-shuffled,,225,225,0,graphsage_dqn,"[""phase5b-graphsage_dqn-seed-44""]",complete,0,44,0,shuffled_node_order
+225,c08cc6247296c0e4832b4a112cf8dab03b26c4be63e938677905423463a70fb0,order-shuffled,0,eval-1f5749ac723c55d2d776-shuffled,,225,225,0,mlp_dqn,"[""phase5b-mlp_dqn-seed-55""]",complete,0,55,0,shuffled_node_order
+225,d37606c60b7939cd8ad7355e93898767238dc3c3e3f265bd6139cc77237cc113,order-shuffled,0,eval-8d084cec8945fda5e313-shuffled,,225,225,0,graphsage_dqn,"[""phase5b-graphsage_dqn-seed-55""]",complete,0,55,0,shuffled_node_order
+225,e482b10f47c4af07d6eb87558b474ac8df674ff332ad2c04b54be3977a1dd045,order-shuffled,0,eval-a2993936550469483531-shuffled,,225,225,0,imitation,"[""phase5b-imitation-seed-55""]",complete,0,55,0,shuffled_node_order
+225,,order-shuffled,0,greedy-seed-60000-order-shuffled,60000,225,225,0,greedy,[],complete,0,,0,shuffled_node_order
+225,,order-shuffled,0,random_feasible-seed-60000-order-shuffled,60000,225,225,0,random_feasible,[],complete,0,,0,shuffled_node_order
+225,,order-shuffled,0,random_feasible-seed-60001-order-shuffled,60001,225,225,0,random_feasible,[],complete,0,,0,shuffled_node_order
+225,,order-shuffled,0,random_feasible-seed-60002-order-shuffled,60002,225,225,0,random_feasible,[],complete,0,,0,shuffled_node_order

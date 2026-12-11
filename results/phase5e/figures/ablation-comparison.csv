@@ -1,0 +1,5 @@
+label,uncertainty,uncertainty_source,value
+GraphSAGE-DQN (primary),0.03438486413573071,provided sample SD,0.21018144212995904
+MLP-DQN / no GraphSAGE,0.034928359833126386,provided sample SD,0.20411905443949285
+No balance reward,0.0334884040183721,provided sample SD,0.20901778205157623
+No overload mask,0.22286077878397983,provided sample SD,0.4072552465540867

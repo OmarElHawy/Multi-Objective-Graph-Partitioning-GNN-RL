@@ -1,0 +1,7 @@
+mean,method,metric,sample_sd,seed_count
+0.3982601752542874,graphsage_dqn,cut_ratio,0.06226959928655967,5
+0.3803567744651323,mlp_dqn,cut_ratio,0.06565040446805581,5
+0.3084816929119567,imitation,cut_ratio,0.0034899898663116134,5
+0.509939940683406,random_feasible,cut_ratio,,0
+0.3121880765158887,greedy,cut_ratio,,0
+0.22514060820104287,kernighan_lin,cut_ratio,,0

@@ -1,0 +1,33 @@
+{
+  "torch": "2.5.1+cu121",
+  "cuda": "12.1",
+  "pyg": "2.7.0",
+  "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU",
+  "matrix_max_abs_error": 1.33514404296875e-05,
+  "qx_max_abs_error": 1.4901161193847656e-08,
+  "max_abs_gradient_error": 1.4901161193847656e-08,
+  "changed_online_encoder_tensors": 6,
+  "target_unchanged": true,
+  "checkpoint_roundtrip": true,
+  "batch_sizes": [
+    4,
+    7
+  ],
+  "cross_stack_cpu_checkpoint": true,
+  "device_free_bytes": 5266997248,
+  "device_total_bytes": 6441992192,
+  "peak_allocated_bytes": 64827392,
+  "dqn_update": {
+    "loss": 0.0007750593940727413,
+    "gradient_norm_before_clip": 0.07436349987983704,
+    "learner_updates": 1
+  },
+  "stress_update": {
+    "loss": 0.0007225277950055897,
+    "gradient_norm_before_clip": 0.035217929631471634,
+    "learner_updates": 2
+  },
+  "stress_batch_size": 64,
+  "stress_graph_nodes": 100,
+  "stress_graph_edges": 918
+}

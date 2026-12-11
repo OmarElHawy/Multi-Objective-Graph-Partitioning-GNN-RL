@@ -1,0 +1,57 @@
+{
+  "analysis_attempts": [
+    "experiments/phase5e/analysis.log (failed before summary due to duplicate SNAP aggregation)",
+    "experiments/phase5e/analysis-final.log (completed with reporting correction)"
+  ],
+  "changed_paths": [
+    {
+      "frozen_sha256": "712abc7ff5f8a3439eb7299c9a247431ca53959dc61777ed3f16fd1c782c872a",
+      "path": "scripts/phase5e_analyze.py",
+      "post_freeze_sha256": "0fcdbfc513dc7f3839479b694f7a69753c6af02594e0fdc3e3b2165e24307223",
+      "reason": "post-inference SNAP reporting correction; no evaluation outcomes changed"
+    },
+    {
+      "frozen_sha256": "87caa1c8cfcd830a8c1325a54e9aa737377491d4182d7b823bf48d29f3464da5",
+      "path": "tests/test_phase5e_contracts.py",
+      "post_freeze_sha256": "78b606681060cc7f842193417441b8075bb02a5a2b79cb3d4ef42b35f706d468",
+      "reason": "focused regression coverage for alias expansion and separate baseline evaluation seeds"
+    }
+  ],
+  "classification": "Transparent post-freeze reporting-only correction. The frozen protocol and inference identity remain intact; final analysis source differs only at the listed reporting paths.",
+  "corrected_analysis_log": "experiments/phase5e/analysis-final.log",
+  "corrections": [
+    {
+      "change": "Use the already-expanded rows and group by method_key, training_seed, and evaluation_seed; include the evaluation seed in baseline plot labels.",
+      "issue": "SNAP rows were expanded with registry labels a second time, duplicating aliases; baseline rows with distinct evaluation seeds were grouped together because evaluation_seed was omitted.",
+      "path": "scripts/phase5e_analyze.py",
+      "scope": "Reporting aggregation and figure labels only."
+    }
+  ],
+  "evaluation_impact": {
+    "attempted_outcomes": 29063,
+    "checkpoint_or_dataset_changed": false,
+    "completed_groups": 232,
+    "graph_level_outcomes_changed": false,
+    "inference_repeated": false,
+    "protocol_changed": false
+  },
+  "frozen_source_snapshot": {
+    "archive_copy_sha256": "712abc7ff5f8a3439eb7299c9a247431ca53959dc61777ed3f16fd1c782c872a",
+    "archive_path": "results/phase5e/frozen-source-snapshot/scripts/phase5e_analyze.py.txt",
+    "matches_protocol_frozen_sha256": true,
+    "path": "results/phase5e/frozen-source-snapshot/scripts/phase5e_analyze.py",
+    "sha256": "712abc7ff5f8a3439eb7299c9a247431ca53959dc61777ed3f16fd1c782c872a"
+  },
+  "independent_graph_csv_verification": "results/phase5e/final-independent-verification.json",
+  "phase": "phase5e",
+  "post_correction_regression_tests": {
+    "command": "$env:PYTHONPATH=src; .\\.venv-cuda312\\Scripts\\python.exe -m pytest -q",
+    "result": "195 passed, 1 skipped, 1 warning in 16.22s",
+    "skip_reason": "PyMETIS unavailable: No module named pymetis",
+    "warning": "upstream PyTorch Geometric distributed deprecation warning"
+  },
+  "protocol_sha256": "8d120a5030b148fb07fafc26d9de08080fe1d1ac98721c3b6b955859497b2e0b",
+  "recorded_at_local": "2026-12-04 Africa/Cairo",
+  "schema_version": 1,
+  "trigger": "Initial final analysis exposed duplicate SNAP graph rows in the figure aggregation."
+}

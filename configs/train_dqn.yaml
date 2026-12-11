@@ -1,0 +1,30 @@
+graphsage:
+  aggregation: mean
+  layers: 2
+  hidden_channels: 64
+  activation: relu
+  dropout: 0.1
+
+dqn:
+  optimizer: adam
+  learning_rate: 0.001
+  loss: huber
+  discount: 1.0
+  replay_capacity: 50000
+  batch_size: 64
+  warmup_transitions: 1000
+  target_update_learner_steps: 500
+  update_every_environment_steps: 4
+  gradient_clip: 1.0
+  epsilon_start: 1.0
+  epsilon_end: 0.05
+  epsilon_decay_fraction: 0.6
+
+phase4:
+  cpu_threads: 2
+  validation_per_family_size: 1
+  validation_interval_steps: 2500
+  imitation:
+    training_graphs_per_family_size: 2
+    optimizer_updates: 64
+    validation_interval_updates: 32

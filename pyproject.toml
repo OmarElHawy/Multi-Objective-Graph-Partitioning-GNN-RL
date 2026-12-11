@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools==80.9.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "graph-partitioning-gnn-rl"
+version = "0.1.0"
+description = "Multi-objective graph partitioning with GraphSAGE and DQN"
+readme = "README.md"
+requires-python = ">=3.11,<3.12"
+dependencies = [
+    "torch==2.10.0",
+    "torch-geometric==2.7.0",
+    "gymnasium==1.2.2",
+    "networkx==3.5",
+    "numpy==2.3.5",
+    "pandas==2.3.3",
+    "matplotlib==3.10.8",
+    "streamlit==1.52.2",
+    "PyYAML==6.0.3",
+]
+
+[project.optional-dependencies]
+dev = ["pytest==9.0.2"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+markers = ["cuda: requires a working CUDA device and CUDA-enabled PyTorch"]

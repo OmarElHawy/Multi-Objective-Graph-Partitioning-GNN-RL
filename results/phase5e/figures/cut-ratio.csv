@@ -1,0 +1,17 @@
+label,uncertainty,uncertainty_source,value
+GraphSAGE-DQN (primary) (n=5 seeds),0.06447172257141479,provided sample SD,0.3971095509265848
+GraphSAGE imitation (n=5 seeds),0.0036623561302105345,provided sample SD,0.3088038919405096
+MLP-DQN / no GraphSAGE (n=5 seeds),0.06841408199291929,provided sample SD,0.38464699776787464
+Double DQN (exploratory) (n=5 seeds),0.029215842706896096,provided sample SD,0.44061527622252084
+Label-swap augmentation (exploratory) (n=5 seeds),0.0676511474149284,provided sample SD,0.4213148394937123
+Greedy (α=0.05) (graph SD),0.10033958022807639,provided sample SD,0.3145588789980202
+Kernighan–Lin (graph SD),0.07427119030326547,provided sample SD,0.22086698215310144
+No balance reward (n=5 seeds),0.06489230232652914,provided sample SD,0.3933777863253747
+No GraphSAGE alias (MLP-DQN) (n=5 seeds),0.06841408199291929,provided sample SD,0.38464699776787464
+No overload mask (n=5 seeds),0.049740959377231365,provided sample SD,0.4269904931081734
+Random Feasible (graph SD),0.02593962104876928,provided sample SD,0.5122706979421656
+Sensitivity 0.2/0.8 (preference selection) (n=5 seeds),0.05124819791942725,provided sample SD,0.41310865350643144
+Sensitivity 0.2/0.8 (common-J selection) (n=5 seeds),0.05124819791942725,provided sample SD,0.41310865350643144
+Sensitivity 0.5/0.5 (GraphSAGE reference) (n=5 seeds),0.06447172257141479,provided sample SD,0.3971095509265848
+Sensitivity 0.8/0.2 (preference selection) (n=5 seeds),0.06470550385854011,provided sample SD,0.39355447040163316
+Sensitivity 0.8/0.2 (common-J selection) (n=5 seeds),0.06470550385854011,provided sample SD,0.39355447040163316

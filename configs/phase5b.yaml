@@ -1,0 +1,63 @@
+schema_version: 1
+phase: phase5b
+
+training_seeds: [11, 22, 33, 44, 55]
+methods: [graphsage_dqn, mlp_dqn, imitation]
+device: cpu
+cpu_threads: 2
+
+training_pool:
+  split: train
+  expected_graphs: 900
+  policy: uniform_episode_start_with_replacement
+  sequence_rng: random.Random(training_seed)
+  matched_dqn_methods_share_sequence: true
+
+validation:
+  split: validation
+  expected_graphs: 180
+  monitor_graphs_per_family_size: 1
+  evaluation_seed: 60000
+  checkpoint_device: cpu
+
+dqn:
+  environment_steps_per_seed: 30000
+  max_seconds_per_run: 7200
+  aggregate_compute_cap_seconds: 86400
+  checkpoint_steps: [0, 5000, 10000, 15000, 20000, 25000, 30000]
+
+imitation:
+  batch_size_from: configs/train_dqn.yaml
+  phase5a_unique_decisions_per_seed: 10200
+  phase5a_sampled_examples_per_seed: 40960
+  expected_unique_teacher_decisions: 51000
+  sampled_examples: 204800
+  optimizer_updates: 3200
+  effective_dataset_passes: 4.015686274509804
+  checkpoint_updates: [0, 533, 1067, 1600, 2133, 2667, 3200]
+  max_seconds_per_run: 7200
+
+sampling:
+  episode_graphs_sampled_with_replacement: true
+  graph_sampling_rng: independent_python_random_instance
+  model_initialization_rng: seeded_torch_cpu
+  exploration_rng: independent_seeded_python_random_instance
+  replay_sampling_rng: independent_seeded_python_random_instance
+  evaluation_rng: independent_environment_seed
+
+checkpoint_selection:
+  ranking: [feasibility_rate_desc, mean_common_objective_asc, earliest_checkpoint]
+
+diagnostics:
+  fixed_observations_from: results/phase5a/diagnostics/fixed_states.jsonl
+  representation_states: all_verified_training_only_fixed_observations
+  q_calibration_progress_fractions: [0.75, 0.5, 0.25]
+  q_calibration_states_per_family_size_progress_bin: 1
+  rollout_policy: deterministic_frozen_checkpoint_after_forced_valid_first_action
+  graph_sampling_rng_isolated: true
+
+reserved_evaluation_splits:
+  - test
+  - exact_benchmark
+  - size_generalization
+  - snap_email_eu_core

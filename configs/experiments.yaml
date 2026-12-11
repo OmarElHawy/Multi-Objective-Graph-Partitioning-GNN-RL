@@ -1,0 +1,87 @@
+defaults: default.yaml
+training_config: train_dqn.yaml
+
+synthetic:
+  family_order: [er, ba, sbm]
+  node_sizes: [20, 50, 100]
+  families:
+    er:
+      target_mean_degrees: [4, 6, 8]
+    ba:
+      attachment_counts: [2, 3, 4]
+    sbm:
+      blocks: 4
+      within_block_probabilities: [0.30, 0.45, 0.60]
+      between_block_probability: 0.05
+  splits:
+    train: {graphs_per_family_size: 100, first_graph_seed: 10000}
+    validation: {graphs_per_family_size: 20, first_graph_seed: 20000}
+    test: {graphs_per_family_size: 25, first_graph_seed: 30000}
+
+exact_benchmark:
+  node_sizes: [8, 12, 16]
+  graphs_per_family_size: 10
+  first_graph_seed: 40000
+  maximum_nodes: 16
+  er_target_mean_degrees_by_size:
+    8: [4, 6]
+    12: [4, 6, 8]
+    16: [4, 6, 8]
+
+size_generalization:
+  node_sizes: [150, 200]
+  graphs_per_family_size: 25
+  first_graph_seed: 50000
+
+snap:
+  raw_path: data/raw/email-Eu-core.txt.gz
+  provenance_path: data/manifests/email-Eu-core.raw.yaml
+  usage: external_evaluation_only
+
+phase1:
+  dataset_path: data/processed/phase1
+  figures_path: results/phase1
+  visualization_seed: 63000
+
+seeds:
+  training: [11, 22, 33, 44, 55]
+  evaluation: 60000
+  shuffled_order: 61000
+  variable_load: 62000
+
+reward_sensitivity:
+  lambda_cut: [0.2, 0.5, 0.8]
+
+evaluation:
+  common_objective_config: default.yaml
+
+ablations:
+  no_graphsage: {encoder: mlp}
+  no_overload_mask: {mask_overload: false}
+  no_balance_reward: {lambda_cut: 1.0, lambda_balance: 0.0, lambda_violation: 10.0}
+
+checkpoint_selection:
+  split: validation
+  ranking: [feasible_rate_desc, mean_objective_asc]
+
+robustness:
+  shuffles_per_test_graph: 1
+  variable_node_load_range: [1, 5]
+
+budgets:
+  debug: {environment_steps_per_seed: 1000, seed_count: 1, seconds_per_seed: 600}
+  smoke: {environment_steps_per_seed: 5000, seed_count: 1, seconds_per_seed: 1800}
+  pilot:
+    environment_steps_per_seed: 10000
+    seed_count: 2
+    graphs_per_family_size: 20
+    seconds_per_seed: 1800
+    total_seconds: 10800
+  main:
+    environment_steps_per_seed: 30000
+    seed_count: 5
+    seconds_per_seed: 7200
+    total_seconds: 86400
+  inference_seconds:
+    synthetic_per_graph: 60
+    snap_full_graph: 600

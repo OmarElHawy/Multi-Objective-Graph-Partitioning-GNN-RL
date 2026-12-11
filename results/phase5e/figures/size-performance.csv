@@ -1,0 +1,79 @@
+label,uncertainty,uncertainty_source,value
+"Double DQN (exploratory)
+n=100",0.012028368377554605,provided sample SD,0.23977193962584797
+"Double DQN (exploratory)
+n=20",0.014292727184925353,provided sample SD,0.22107177534548847
+"Double DQN (exploratory)
+n=50",0.018190491504394626,provided sample SD,0.2399191993624447
+"GraphSAGE-DQN (primary)
+n=100",0.03589517926317878,provided sample SD,0.21360457671699795
+"GraphSAGE-DQN (primary)
+n=20",0.03197570078252725,provided sample SD,0.20253916369303876
+"GraphSAGE-DQN (primary)
+n=50",0.03617049693256956,provided sample SD,0.21440058597984046
+"Label-swap augmentation (exploratory)
+n=100",0.03353349807268807,provided sample SD,0.22771171132824314
+"Label-swap augmentation (exploratory)
+n=20",0.03181575605209696,provided sample SD,0.2151940710043961
+"Label-swap augmentation (exploratory)
+n=50",0.037447758896803476,provided sample SD,0.22831981024126258
+"GraphSAGE imitation
+n=100",0.0028049438451279328,provided sample SD,0.1563723011890715
+"GraphSAGE imitation
+n=20",0.0027394333981477594,provided sample SD,0.17126969101437217
+"GraphSAGE imitation
+n=50",0.0026818465727431328,provided sample SD,0.16332384570732075
+"MLP-DQN / no GraphSAGE
+n=100",0.03508189218492186,provided sample SD,0.2091840582146436
+"MLP-DQN / no GraphSAGE
+n=20",0.03270115030161712,provided sample SD,0.19589037725845448
+"MLP-DQN / no GraphSAGE
+n=50",0.03724467201709455,provided sample SD,0.20728272784538054
+"No balance reward
+n=100",0.03177031111724627,provided sample SD,0.21614561014320086
+"No balance reward
+n=20",0.032363130394765495,provided sample SD,0.19902841235238886
+"No balance reward
+n=50",0.037271465564563615,provided sample SD,0.21187932365913895
+"No GraphSAGE alias (MLP-DQN)
+n=100",0.03508189218492186,provided sample SD,0.2091840582146436
+"No GraphSAGE alias (MLP-DQN)
+n=20",0.03270115030161712,provided sample SD,0.19589037725845448
+"No GraphSAGE alias (MLP-DQN)
+n=50",0.03724467201709455,provided sample SD,0.20728272784538054
+"No overload mask
+n=100",0.2604938567596981,provided sample SD,0.3820639768765381
+"No overload mask
+n=20",0.23279134606276808,provided sample SD,0.5015581126152139
+"No overload mask
+n=50",0.17706950329243534,provided sample SD,0.3381436501705082
+"Sensitivity 0.2/0.8 (preference selection)
+n=100",0.027417431160433832,provided sample SD,0.222535604708726
+"Sensitivity 0.2/0.8 (preference selection)
+n=20",0.025726309322490107,provided sample SD,0.21284538831227237
+"Sensitivity 0.2/0.8 (preference selection)
+n=50",0.02799494124627113,provided sample SD,0.22198865390531544
+"Sensitivity 0.2/0.8 (common-J selection)
+n=100",0.027417431160433832,provided sample SD,0.222535604708726
+"Sensitivity 0.2/0.8 (common-J selection)
+n=20",0.025726309322490107,provided sample SD,0.21284538831227237
+"Sensitivity 0.2/0.8 (common-J selection)
+n=50",0.02799494124627113,provided sample SD,0.22198865390531544
+"Sensitivity 0.5/0.5 (GraphSAGE reference)
+n=100",0.03589517926317878,provided sample SD,0.21360457671699795
+"Sensitivity 0.5/0.5 (GraphSAGE reference)
+n=20",0.03197570078252725,provided sample SD,0.20253916369303876
+"Sensitivity 0.5/0.5 (GraphSAGE reference)
+n=50",0.03617049693256956,provided sample SD,0.21440058597984046
+"Sensitivity 0.8/0.2 (preference selection)
+n=100",0.0317220795448997,provided sample SD,0.21654001176290552
+"Sensitivity 0.8/0.2 (preference selection)
+n=20",0.03360475728722922,provided sample SD,0.19625138572776618
+"Sensitivity 0.8/0.2 (preference selection)
+n=50",0.03555732101748489,provided sample SD,0.21412697477844472
+"Sensitivity 0.8/0.2 (common-J selection)
+n=100",0.0317220795448997,provided sample SD,0.21654001176290552
+"Sensitivity 0.8/0.2 (common-J selection)
+n=20",0.03360475728722922,provided sample SD,0.19625138572776618
+"Sensitivity 0.8/0.2 (common-J selection)
+n=50",0.03555732101748489,provided sample SD,0.21412697477844472

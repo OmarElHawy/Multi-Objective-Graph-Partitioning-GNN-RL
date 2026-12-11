@@ -1,0 +1,6 @@
+# Lightweight saved-results dashboard; no PyTorch, CUDA, or PyG runtime is needed.
+streamlit==1.52.2
+altair==6.3.0
+pandas==2.3.3
+numpy==2.3.5
+networkx==3.5

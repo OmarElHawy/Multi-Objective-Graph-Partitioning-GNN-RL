@@ -1,0 +1,131 @@
+cohort,mean_common_objective,method_key,selection_rule,training_seed
+"validation (selection cohort, 180 graphs)",0.16913390195543415,graphsage_dqn,"[""feasibility_rate_desc"", ""mean_common_objective_asc"", ""earliest_checkpoint""]",11
+"validation (selection cohort, 180 graphs)",0.24685740547446428,graphsage_dqn,"[""feasibility_rate_desc"", ""mean_common_objective_asc"", ""earliest_checkpoint""]",22
+"validation (selection cohort, 180 graphs)",0.18642009382464084,graphsage_dqn,"[""feasibility_rate_desc"", ""mean_common_objective_asc"", ""earliest_checkpoint""]",33
+"validation (selection cohort, 180 graphs)",0.23833970407856261,graphsage_dqn,"[""feasibility_rate_desc"", ""mean_common_objective_asc"", ""earliest_checkpoint""]",44
+"validation (selection cohort, 180 graphs)",0.21323266613594996,graphsage_dqn,"[""feasibility_rate_desc"", ""mean_common_objective_asc"", ""earliest_checkpoint""]",55
+"validation (selection cohort, 180 graphs)",0.1777057374599783,mlp_dqn,"[""feasibility_rate_desc"", ""mean_common_objective_asc"", ""earliest_checkpoint""]",11
+"validation (selection cohort, 180 graphs)",0.20125619765994843,mlp_dqn,"[""feasibility_rate_desc"", ""mean_common_objective_asc"", ""earliest_checkpoint""]",22
+"validation (selection cohort, 180 graphs)",0.1610355218008387,mlp_dqn,"[""feasibility_rate_desc"", ""mean_common_objective_asc"", ""earliest_checkpoint""]",33
+"validation (selection cohort, 180 graphs)",0.2398366496383604,mlp_dqn,"[""feasibility_rate_desc"", ""mean_common_objective_asc"", ""earliest_checkpoint""]",44
+"validation (selection cohort, 180 graphs)",0.22994671849259365,mlp_dqn,"[""feasibility_rate_desc"", ""mean_common_objective_asc"", ""earliest_checkpoint""]",55
+"validation (selection cohort, 180 graphs)",0.16270162888803175,imitation,"[""feasibility_rate_desc"", ""mean_common_objective_asc"", ""earliest_checkpoint""]",11
+"validation (selection cohort, 180 graphs)",0.16340908317941283,imitation,"[""feasibility_rate_desc"", ""mean_common_objective_asc"", ""earliest_checkpoint""]",22
+"validation (selection cohort, 180 graphs)",0.16511411115091004,imitation,"[""feasibility_rate_desc"", ""mean_common_objective_asc"", ""earliest_checkpoint""]",33
+"validation (selection cohort, 180 graphs)",0.15963420302824638,imitation,"[""feasibility_rate_desc"", ""mean_common_objective_asc"", ""earliest_checkpoint""]",44
+"validation (selection cohort, 180 graphs)",0.16590076158884626,imitation,"[""feasibility_rate_desc"", ""mean_common_objective_asc"", ""earliest_checkpoint""]",55
+"validation (selection cohort, 180 graphs)",0.2467522412404859,graphsage_double_dqn,"[""feasibility_rate_desc"", ""mean_common_objective_asc"", ""earliest_checkpoint""]",11
+"validation (selection cohort, 180 graphs)",0.23638631026193854,graphsage_double_dqn,"[""feasibility_rate_desc"", ""mean_common_objective_asc"", ""earliest_checkpoint""]",22
+"validation (selection cohort, 180 graphs)",0.21353947728924752,graphsage_double_dqn,"[""feasibility_rate_desc"", ""mean_common_objective_asc"", ""earliest_checkpoint""]",33
+"validation (selection cohort, 180 graphs)",0.23999685511018942,graphsage_double_dqn,"[""feasibility_rate_desc"", ""mean_common_objective_asc"", ""earliest_checkpoint""]",44
+"validation (selection cohort, 180 graphs)",0.22461532714297297,graphsage_double_dqn,"[""feasibility_rate_desc"", ""mean_common_objective_asc"", ""earliest_checkpoint""]",55
+"validation (selection cohort, 180 graphs)",0.17147474241714725,graphsage_label_swap,"[""feasibility_rate_desc"", ""mean_common_objective_asc"", ""earliest_checkpoint""]",11
+"validation (selection cohort, 180 graphs)",0.2471125075152806,graphsage_label_swap,"[""feasibility_rate_desc"", ""mean_common_objective_asc"", ""earliest_checkpoint""]",22
+"validation (selection cohort, 180 graphs)",0.2054745976390451,graphsage_label_swap,"[""feasibility_rate_desc"", ""mean_common_objective_asc"", ""earliest_checkpoint""]",33
+"validation (selection cohort, 180 graphs)",0.24381647317541524,graphsage_label_swap,"[""feasibility_rate_desc"", ""mean_common_objective_asc"", ""earliest_checkpoint""]",44
+"validation (selection cohort, 180 graphs)",0.24075259348153896,graphsage_label_swap,"[""feasibility_rate_desc"", ""mean_common_objective_asc"", ""earliest_checkpoint""]",55
+"validation (selection cohort, 180 graphs)",0.2908034428011121,no_overload_mask,common_objective,11
+"validation (selection cohort, 180 graphs)",0.7550473778600565,no_overload_mask,common_objective,22
+"validation (selection cohort, 180 graphs)",0.29773752966587563,no_overload_mask,common_objective,33
+"validation (selection cohort, 180 graphs)",0.4272182037693548,no_overload_mask,common_objective,44
+"validation (selection cohort, 180 graphs)",0.20891839586297023,no_overload_mask,common_objective,55
+"validation (selection cohort, 180 graphs)",0.17793941434769991,no_balance_reward,common_objective,11
+"validation (selection cohort, 180 graphs)",0.2440515137717203,no_balance_reward,common_objective,22
+"validation (selection cohort, 180 graphs)",0.18174418191706473,no_balance_reward,common_objective,33
+"validation (selection cohort, 180 graphs)",0.19649739030252342,no_balance_reward,common_objective,44
+"validation (selection cohort, 180 graphs)",0.23911462332183875,no_balance_reward,common_objective,55
+"validation (selection cohort, 180 graphs)",0.18621548483094708,sensitivity_02_primary,common_objective,11
+"validation (selection cohort, 180 graphs)",0.24422138234605606,sensitivity_02_primary,common_objective,22
+"validation (selection cohort, 180 graphs)",0.19790595210064219,sensitivity_02_primary,common_objective,33
+"validation (selection cohort, 180 graphs)",0.23286043433400397,sensitivity_02_primary,common_objective,44
+"validation (selection cohort, 180 graphs)",0.23084530447304927,sensitivity_02_primary,common_objective,55
+"validation (selection cohort, 180 graphs)",0.17807861653139181,sensitivity_08_primary,common_objective,11
+"validation (selection cohort, 180 graphs)",0.24637005994711839,sensitivity_08_primary,common_objective,22
+"validation (selection cohort, 180 graphs)",0.18318657035185842,sensitivity_08_primary,common_objective,33
+"validation (selection cohort, 180 graphs)",0.1897433760128595,sensitivity_08_primary,common_objective,44
+"validation (selection cohort, 180 graphs)",0.24067076034486276,sensitivity_08_primary,common_objective,55
+"validation (selection cohort, 180 graphs)",0.18621548483094708,sensitivity_02_preference_specific,variant_specific_objective,11
+"validation (selection cohort, 180 graphs)",0.24422138234605606,sensitivity_02_preference_specific,variant_specific_objective,22
+"validation (selection cohort, 180 graphs)",0.19790595210064219,sensitivity_02_preference_specific,variant_specific_objective,33
+"validation (selection cohort, 180 graphs)",0.23286043433400397,sensitivity_02_preference_specific,variant_specific_objective,44
+"validation (selection cohort, 180 graphs)",0.23084530447304927,sensitivity_02_preference_specific,variant_specific_objective,55
+"validation (selection cohort, 180 graphs)",0.17807861653139181,sensitivity_08_preference_specific,variant_specific_objective,11
+"validation (selection cohort, 180 graphs)",0.24637005994711839,sensitivity_08_preference_specific,variant_specific_objective,22
+"validation (selection cohort, 180 graphs)",0.18318657035185842,sensitivity_08_preference_specific,variant_specific_objective,33
+"validation (selection cohort, 180 graphs)",0.1897433760128595,sensitivity_08_preference_specific,variant_specific_objective,44
+"validation (selection cohort, 180 graphs)",0.24067076034486276,sensitivity_08_preference_specific,variant_specific_objective,55
+"validation (selection cohort, 180 graphs)",0.16913390195543415,sensitivity_05,reuses_validation_selected_reference,11
+"validation (selection cohort, 180 graphs)",0.24685740547446428,sensitivity_05,reuses_validation_selected_reference,22
+"validation (selection cohort, 180 graphs)",0.18642009382464084,sensitivity_05,reuses_validation_selected_reference,33
+"validation (selection cohort, 180 graphs)",0.23833970407856261,sensitivity_05,reuses_validation_selected_reference,44
+"validation (selection cohort, 180 graphs)",0.21323266613594996,sensitivity_05,reuses_validation_selected_reference,55
+"validation (selection cohort, 180 graphs)",0.1777057374599783,no_graphsage,reuses_validation_selected_reference,11
+"validation (selection cohort, 180 graphs)",0.20125619765994843,no_graphsage,reuses_validation_selected_reference,22
+"validation (selection cohort, 180 graphs)",0.1610355218008387,no_graphsage,reuses_validation_selected_reference,33
+"validation (selection cohort, 180 graphs)",0.2398366496383604,no_graphsage,reuses_validation_selected_reference,44
+"validation (selection cohort, 180 graphs)",0.22994671849259365,no_graphsage,reuses_validation_selected_reference,55
+"test (held-out, 225 graphs)",0.24922511318105475,graphsage_label_swap,,22
+"test (held-out, 225 graphs)",0.2493135953760429,graphsage_double_dqn,,11
+"test (held-out, 225 graphs)",0.7825566906517647,no_overload_mask,,22
+"test (held-out, 225 graphs)",0.24893032860055586,graphsage_dqn,,22
+"test (held-out, 225 graphs)",0.24893032860055586,sensitivity_05,,22
+"test (held-out, 225 graphs)",0.22786075047155066,graphsage_double_dqn,,55
+"test (held-out, 225 graphs)",0.23311431943177646,mlp_dqn,,55
+"test (held-out, 225 graphs)",0.23311431943177646,no_graphsage,,55
+"test (held-out, 225 graphs)",0.16085772629472503,imitation,,44
+"test (held-out, 225 graphs)",0.16589807345408045,imitation,,33
+"test (held-out, 225 graphs)",0.23445382304117102,sensitivity_02_primary,,44
+"test (held-out, 225 graphs)",0.23445382304117102,sensitivity_02_preference_specific,,44
+"test (held-out, 225 graphs)",0.20412372346384475,graphsage_label_swap,,33
+"test (held-out, 225 graphs)",0.2437198798739531,mlp_dqn,,44
+"test (held-out, 225 graphs)",0.2437198798739531,no_graphsage,,44
+"test (held-out, 225 graphs)",0.19802838370509435,no_balance_reward,,44
+"test (held-out, 225 graphs)",0.2421361509568065,sensitivity_08_primary,,55
+"test (held-out, 225 graphs)",0.2421361509568065,sensitivity_08_preference_specific,,55
+"test (held-out, 225 graphs)",0.24749478301920763,no_balance_reward,,22
+"test (held-out, 225 graphs)",0.204038038601311,mlp_dqn,,22
+"test (held-out, 225 graphs)",0.204038038601311,no_graphsage,,22
+"test (held-out, 225 graphs)",0.18940279707161195,sensitivity_08_primary,,44
+"test (held-out, 225 graphs)",0.18940279707161195,sensitivity_08_preference_specific,,44
+"test (held-out, 225 graphs)",0.16853835264683234,graphsage_dqn,,11
+"test (held-out, 225 graphs)",0.16853835264683234,sensitivity_05,,11
+"test (held-out, 225 graphs)",0.2464328711633338,sensitivity_02_primary,,22
+"test (held-out, 225 graphs)",0.2464328711633338,sensitivity_02_preference_specific,,22
+"test (held-out, 225 graphs)",0.162454224344256,imitation,,22
+"test (held-out, 225 graphs)",0.18202492093582703,graphsage_dqn,,33
+"test (held-out, 225 graphs)",0.18202492093582703,sensitivity_05,,33
+"test (held-out, 225 graphs)",0.24167207774903857,no_balance_reward,,55
+"test (held-out, 225 graphs)",0.24076652481363986,graphsage_double_dqn,,44
+"test (held-out, 225 graphs)",0.172739100102179,graphsage_label_swap,,11
+"test (held-out, 225 graphs)",0.16305461513001965,imitation,,11
+"test (held-out, 225 graphs)",0.2483695033276988,sensitivity_08_primary,,22
+"test (held-out, 225 graphs)",0.2483695033276988,sensitivity_08_preference_specific,,22
+"test (held-out, 225 graphs)",0.18477720840118658,sensitivity_02_primary,,11
+"test (held-out, 225 graphs)",0.18477720840118658,sensitivity_02_preference_specific,,11
+"test (held-out, 225 graphs)",0.2361659867894233,graphsage_dqn,,44
+"test (held-out, 225 graphs)",0.2361659867894233,sensitivity_05,,44
+"test (held-out, 225 graphs)",0.21524762167715672,graphsage_dqn,,55
+"test (held-out, 225 graphs)",0.21524762167715672,sensitivity_05,,55
+"test (held-out, 225 graphs)",0.22444449103324124,no_overload_mask,,55
+"test (held-out, 225 graphs)",0.17673105524890423,no_balance_reward,,11
+"test (held-out, 225 graphs)",0.303676611347911,no_overload_mask,,11
+"test (held-out, 225 graphs)",0.16601175729485962,imitation,,55
+"test (held-out, 225 graphs)",0.18116261053563631,no_balance_reward,,33
+"test (held-out, 225 graphs)",0.17773064126934235,mlp_dqn,,11
+"test (held-out, 225 graphs)",0.17773064126934235,no_graphsage,,11
+"test (held-out, 225 graphs)",0.21126045120038087,graphsage_double_dqn,,33
+"test (held-out, 225 graphs)",0.43249696128279497,no_overload_mask,,44
+"test (held-out, 225 graphs)",0.1783803625704556,sensitivity_08_primary,,11
+"test (held-out, 225 graphs)",0.1783803625704556,sensitivity_08_preference_specific,,11
+"test (held-out, 225 graphs)",0.23320393065647715,sensitivity_02_primary,,55
+"test (held-out, 225 graphs)",0.23320393065647715,sensitivity_02_preference_specific,,55
+"test (held-out, 225 graphs)",0.29310147845472156,no_overload_mask,,33
+"test (held-out, 225 graphs)",0.19674824494835444,sensitivity_02_primary,,33
+"test (held-out, 225 graphs)",0.19674824494835444,sensitivity_02_preference_specific,,33
+"test (held-out, 225 graphs)",0.1619923930210814,mlp_dqn,,33
+"test (held-out, 225 graphs)",0.1619923930210814,no_graphsage,,33
+"test (held-out, 225 graphs)",0.18657513985528784,sensitivity_08_primary,,33
+"test (held-out, 225 graphs)",0.18657513985528784,sensitivity_08_preference_specific,,33
+"test (held-out, 225 graphs)",0.247158867203194,graphsage_label_swap,,55
+"test (held-out, 225 graphs)",0.24546251700623054,graphsage_label_swap,,44
+"test (held-out, 225 graphs)",0.23873686869468771,graphsage_double_dqn,,22

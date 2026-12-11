@@ -1,0 +1,78 @@
+schema_version: 1
+phase: phase5c
+
+training_seeds: [11, 22, 33, 44, 55]
+variants:
+  graphsage_double_dqn:
+    model_method: graphsage_dqn
+    target_algorithm: double
+    label_swap_augmentation: false
+  graphsage_label_swap:
+    model_method: graphsage_dqn
+    target_algorithm: standard
+    label_swap_augmentation: true
+
+device: cpu
+cpu_threads: 2
+profile_mode: normal
+software_stack_from_phase5b: true
+
+training_pool:
+  split: train
+  expected_graphs: 900
+  policy: uniform_episode_start_with_replacement
+  sequence_rng: random.Random(training_seed)
+  matched_variant_graph_sequence: true
+
+validation:
+  split: validation
+  expected_graphs: 180
+  monitor_graphs_per_family_size: 1
+  evaluation_seed: 60000
+  checkpoint_device: cpu
+
+dqn:
+  environment_steps_per_seed: 30000
+  expected_learner_updates: 7250
+  max_seconds_per_run: 7200
+  aggregate_compute_cap_seconds: 86400
+  checkpoint_steps: [0, 5000, 10000, 15000, 20000, 25000, 30000]
+  target_sync_updates: [500, 1000, 1500, 2000, 2500, 3000, 3500, 4000, 4500, 5000, 5500, 6000, 6500, 7000]
+
+label_swap_augmentation:
+  probability_per_sampled_transition: 0.5
+  seed_stream: independent_random.Random(training_seed + 2_000_003)
+  applied_to: sampled_replay_transitions_only
+  minibatch_size_multiplier: 1
+
+smoke:
+  environment_steps_per_variant: 1200
+  learner_updates_expected: 50
+  max_seconds_per_variant: 600
+  training_graph_source: training_split_only
+  weights_reused_for_full_runs: false
+
+sampling:
+  episode_graphs_sampled_with_replacement: true
+  graph_sampling_rng: independent_python_random_instance
+  model_initialization_rng: seeded_torch_cpu
+  exploration_rng: independent_seeded_python_random_instance
+  replay_sampling_rng: independent_seeded_python_random_instance
+  evaluation_rng: independent_environment_seed
+
+checkpoint_selection:
+  ranking: [feasibility_rate_desc, mean_common_objective_asc, earliest_checkpoint]
+  evaluate_candidate_checkpoints_on_all_validation_graphs: true
+
+diagnostics:
+  fixed_observations_from: results/phase5a/diagnostics/fixed_states.jsonl
+  representation_states: results/phase5b/diagnostics/fixed_state_scores.csv
+  q_calibration_protocol_from: results/phase5b/diagnostics/q_calibration.csv
+  partition_symmetry_near_tie: 0.001
+  graph_sampling_rng_isolated: true
+
+reserved_evaluation_splits:
+  - test
+  - exact_benchmark
+  - size_generalization
+  - snap_email_eu_core

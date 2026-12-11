@@ -1,0 +1,5 @@
+method,seed,forced,genuine,genuine_action_0,genuine_action_1
+graphsage_dqn,11,3274,6726,2663,4063
+graphsage_dqn,22,3326,6674,2143,4531
+mlp_dqn,11,2768,7232,3424,3808
+mlp_dqn,22,3074,6926,4658,2268

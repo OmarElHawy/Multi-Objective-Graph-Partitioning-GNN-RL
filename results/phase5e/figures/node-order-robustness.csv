@@ -1,0 +1,20 @@
+label,uncertainty,uncertainty_source,value
+graphsage_dqn seed=22,,not shown,0.013446775376565832
+mlp_dqn seed=55,,not shown,-0.005544228136373574
+imitation seed=44,,not shown,0.006889450957917834
+imitation seed=33,,not shown,0.0013909997985075482
+mlp_dqn seed=44,,not shown,-0.003786945632898742
+mlp_dqn seed=22,,not shown,-0.012772934665274146
+graphsage_dqn seed=11,,not shown,0.009372314030291927
+imitation seed=22,,not shown,0.00576436881658051
+graphsage_dqn seed=33,,not shown,0.057372436111479165
+imitation seed=11,,not shown,0.004992964567979424
+graphsage_dqn seed=44,,not shown,0.00622892333749978
+graphsage_dqn seed=55,,not shown,-0.0016170668838951046
+imitation seed=55,,not shown,0.004979327269240032
+mlp_dqn seed=11,,not shown,0.017610490075963547
+mlp_dqn seed=33,,not shown,0.01875221445087301
+greedy seed=60000,,not shown,-0.002724186239794738
+random_feasible seed=60000,,not shown,0.0030315643207331905
+random_feasible seed=60001,,not shown,0.0011713607366157974
+random_feasible seed=60002,,not shown,-0.0024950371284613248

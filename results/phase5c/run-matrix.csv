@@ -1,0 +1,11 @@
+variant,seed,status,attempt,run_id,environment_steps,learner_updates,training_seconds
+graphsage_double_dqn,11,completed,01,graphsage_dqn-phase5c-full-s11-cpu-235c26d1aa,30000,7250,263.99131209999905
+graphsage_double_dqn,22,completed,00,graphsage_dqn-phase5c-full-s22-cpu-07b3a5c3c0,30000,7250,262.0197807000077
+graphsage_double_dqn,33,completed,00,graphsage_dqn-phase5c-full-s33-cpu-7705f60a94,30000,7250,280.4755211000156
+graphsage_double_dqn,44,completed,00,graphsage_dqn-phase5c-full-s44-cpu-c54005bcf6,30000,7250,265.35772860000725
+graphsage_double_dqn,55,completed,00,graphsage_dqn-phase5c-full-s55-cpu-36b049a232,30000,7250,269.6296389999916
+graphsage_label_swap,11,completed,00,graphsage_dqn-phase5c-full-s11-cpu-d3169cf98a,30000,7250,250.34968839999055
+graphsage_label_swap,22,completed,00,graphsage_dqn-phase5c-full-s22-cpu-0808f92a29,30000,7250,249.1979158000031
+graphsage_label_swap,33,completed,00,graphsage_dqn-phase5c-full-s33-cpu-f753e5c77f,30000,7250,256.70156059999135
+graphsage_label_swap,44,completed,00,graphsage_dqn-phase5c-full-s44-cpu-fce8f5c9f4,30000,7250,239.78138780000154
+graphsage_label_swap,55,completed,00,graphsage_dqn-phase5c-full-s55-cpu-dc24f7210c,30000,7250,249.4746465999924

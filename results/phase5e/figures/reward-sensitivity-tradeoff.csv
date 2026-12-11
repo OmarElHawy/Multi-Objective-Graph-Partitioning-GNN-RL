@@ -1,0 +1,16 @@
+aggregation_level,mean_cut_ratio_feasible,mean_imbalance_feasible,method_key,training_seed
+feasible graph mean within training seed,0.4711939905344451,0.02666666666666667,sensitivity_05,22
+feasible graph mean within training seed,0.3197433719603313,0.017333333333333333,sensitivity_05,11
+feasible graph mean within training seed,0.3448498418716541,0.019200000000000002,sensitivity_05,33
+feasible graph mean within training seed,0.4458430846899577,0.026488888888888888,sensitivity_05,44
+feasible graph mean within training seed,0.4039174655765357,0.02657777777777778,sensitivity_05,55
+feasible graph mean within training seed,0.44224097941567536,0.02666666666666667,sensitivity_02_primary,44
+feasible graph mean within training seed,0.4661990756600009,0.02666666666666667,sensitivity_02_primary,22
+feasible graph mean within training seed,0.3485766390245954,0.02097777777777778,sensitivity_02_primary,11
+feasible graph mean within training seed,0.4397411946462877,0.02666666666666667,sensitivity_02_primary,55
+feasible graph mean within training seed,0.36878537878559775,0.02471111111111111,sensitivity_02_primary,33
+feasible graph mean within training seed,0.4576056352469463,0.02666666666666667,sensitivity_08_primary,55
+feasible graph mean within training seed,0.35293892747655725,0.025866666666666666,sensitivity_08_primary,44
+feasible graph mean within training seed,0.47007233998873094,0.02666666666666667,sensitivity_08_primary,22
+feasible graph mean within training seed,0.3350718362520223,0.02168888888888889,sensitivity_08_primary,11
+feasible graph mean within training seed,0.352083613043909,0.021066666666666668,sensitivity_08_primary,33

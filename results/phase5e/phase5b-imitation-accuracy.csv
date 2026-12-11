@@ -1,0 +1,16 @@
+checkpoint_sha256,decision_count,decision_type,scope,teacher_coefficient,teacher_forced_accuracy,training_seed
+0474b1182ea54df683bfbbef069bb1e868b7e96cc76718313fb216c423508c8e,10200,overall,Phase 5B validation; separate from Phase 5E autonomous held-out partition quality,0.05,0.9311764705882353,11
+0474b1182ea54df683bfbbef069bb1e868b7e96cc76718313fb216c423508c8e,9696,genuine,Phase 5B validation; separate from Phase 5E autonomous held-out partition quality,0.05,0.9275990099009901,11
+0474b1182ea54df683bfbbef069bb1e868b7e96cc76718313fb216c423508c8e,504,forced,Phase 5B validation; separate from Phase 5E autonomous held-out partition quality,0.05,1.0,11
+4640b28251f7ec8e2b1ceeb2ef609c7669965f94fcf33fd6e6f39838b1530c4f,10200,overall,Phase 5B validation; separate from Phase 5E autonomous held-out partition quality,0.05,0.9267647058823529,22
+4640b28251f7ec8e2b1ceeb2ef609c7669965f94fcf33fd6e6f39838b1530c4f,9696,genuine,Phase 5B validation; separate from Phase 5E autonomous held-out partition quality,0.05,0.9229579207920792,22
+4640b28251f7ec8e2b1ceeb2ef609c7669965f94fcf33fd6e6f39838b1530c4f,504,forced,Phase 5B validation; separate from Phase 5E autonomous held-out partition quality,0.05,1.0,22
+38c824bab888541063857c4c8508b392e3ec18e66f3bac9b78cfd2433a808e49,10200,overall,Phase 5B validation; separate from Phase 5E autonomous held-out partition quality,0.05,0.9279411764705883,33
+38c824bab888541063857c4c8508b392e3ec18e66f3bac9b78cfd2433a808e49,9696,genuine,Phase 5B validation; separate from Phase 5E autonomous held-out partition quality,0.05,0.9241955445544554,33
+38c824bab888541063857c4c8508b392e3ec18e66f3bac9b78cfd2433a808e49,504,forced,Phase 5B validation; separate from Phase 5E autonomous held-out partition quality,0.05,1.0,33
+77a89bffca9cb78d5de24d654f15400a5de85f8fd425c421714a63350ae0ecc0,10200,overall,Phase 5B validation; separate from Phase 5E autonomous held-out partition quality,0.05,0.9430392156862745,44
+77a89bffca9cb78d5de24d654f15400a5de85f8fd425c421714a63350ae0ecc0,9696,genuine,Phase 5B validation; separate from Phase 5E autonomous held-out partition quality,0.05,0.9400783828382838,44
+77a89bffca9cb78d5de24d654f15400a5de85f8fd425c421714a63350ae0ecc0,504,forced,Phase 5B validation; separate from Phase 5E autonomous held-out partition quality,0.05,1.0,44
+e482b10f47c4af07d6eb87558b474ac8df674ff332ad2c04b54be3977a1dd045,10200,overall,Phase 5B validation; separate from Phase 5E autonomous held-out partition quality,0.05,0.9338235294117647,55
+e482b10f47c4af07d6eb87558b474ac8df674ff332ad2c04b54be3977a1dd045,9696,genuine,Phase 5B validation; separate from Phase 5E autonomous held-out partition quality,0.05,0.9303836633663366,55
+e482b10f47c4af07d6eb87558b474ac8df674ff332ad2c04b54be3977a1dd045,504,forced,Phase 5B validation; separate from Phase 5E autonomous held-out partition quality,0.05,1.0,55

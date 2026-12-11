@@ -1,0 +1,43 @@
+comparison,descriptive_95pct_t_interval_high,descriptive_95pct_t_interval_low,mean_objective_difference,paired_graphs,qualification,sample_sd_across_graph_differences,sample_sd_across_training_seed_differences,seed,standardized_paired_effect_dz_across_graphs,standardized_paired_effect_dz_across_seeds,variation_unit
+graphsage_double_dqn minus phase5b_graphsage_dqn,,,0.07761833928505175,180,,0.03387223200027964,,11,2.2915035325812294,,graph_instances_within_training_seed
+graphsage_double_dqn minus phase5b_graphsage_dqn,,,-0.010471095212525735,180,,0.027757293475681944,,22,-0.3772376158251675,,graph_instances_within_training_seed
+graphsage_double_dqn minus phase5b_graphsage_dqn,,,0.027119383464606673,180,,0.044349817747503774,,33,0.6114880475722605,,graph_instances_within_training_seed
+graphsage_double_dqn minus phase5b_graphsage_dqn,,,0.001657151031626796,180,,0.03678341469217524,,44,0.04505158222788146,,graph_instances_within_training_seed
+graphsage_double_dqn minus phase5b_graphsage_dqn,,,0.011382661007023016,180,,0.04826319391163763,,55,0.23584558095891645,,graph_instances_within_training_seed
+graphsage_double_dqn minus phase5b_graphsage_dqn,0.064019256309543,-0.02109668047922999,0.0214612879151565,180,Descriptive interval over five paired training-seed contrasts; not a claim of statistical significance.,,0.034274947534882465,five-seed summary,,0.6261508611593005,training_seed
+graphsage_double_dqn minus phase5b_mlp_dqn,,,0.06904650378050758,180,,0.0332663644737293,,11,2.0755650601686315,,graph_instances_within_training_seed
+graphsage_double_dqn minus phase5b_mlp_dqn,,,0.035130112601990095,180,,0.04415832899892008,,22,0.7955489575443224,,graph_instances_within_training_seed
+graphsage_double_dqn minus phase5b_mlp_dqn,,,0.05250395548840883,180,,0.03498967115053947,,33,1.5005558429662271,,graph_instances_within_training_seed
+graphsage_double_dqn minus phase5b_mlp_dqn,,,0.00016020547182901815,180,,0.02815628722751868,,44,0.005689864950391633,,graph_instances_within_training_seed
+graphsage_double_dqn minus phase5b_mlp_dqn,,,-0.005331391349620659,180,,0.038592163311449164,,55,-0.13814699390119423,,graph_instances_within_training_seed
+graphsage_double_dqn minus phase5b_mlp_dqn,0.07051550223581296,-0.00991174783856701,0.030301877198622974,180,Descriptive interval over five paired training-seed contrasts; not a claim of statistical significance.,,0.03238688171305956,five-seed summary,,0.9356219430783965,training_seed
+graphsage_double_dqn minus phase5b_imitation,,,0.08405061235245415,180,,0.03751479174457272,,11,2.240465918742939,,graph_instances_within_training_seed
+graphsage_double_dqn minus phase5b_imitation,,,0.07297722708252573,180,,0.04325910656369846,,22,1.6869795259194207,,graph_instances_within_training_seed
+graphsage_double_dqn minus phase5b_imitation,,,0.048425366138337464,180,,0.034327000857405386,,33,1.4107077498409135,,graph_instances_within_training_seed
+graphsage_double_dqn minus phase5b_imitation,,,0.08036265208194303,180,,0.04129096337493362,,44,1.9462527757521042,,graph_instances_within_training_seed
+graphsage_double_dqn minus phase5b_imitation,,,0.05871456555412673,180,,0.042271133922718,,55,1.3889990663953171,,graph_instances_within_training_seed
+graphsage_double_dqn minus phase5b_imitation,0.08753632869355851,0.050275840590196325,0.06890608464187742,180,Descriptive interval over five paired training-seed contrasts; not a claim of statistical significance.,,0.01500425564293741,five-seed summary,,4.592436058253374,training_seed
+graphsage_label_swap minus phase5b_graphsage_dqn,,,0.0023408404617131,180,,0.027650977448618233,,11,0.08465669852224612,,graph_instances_within_training_seed
+graphsage_label_swap minus phase5b_graphsage_dqn,,,0.0002551020408163265,180,,0.002545313420235818,,22,0.10022421552811828,,graph_instances_within_training_seed
+graphsage_label_swap minus phase5b_graphsage_dqn,,,0.019054503814404267,180,,0.050837609143787287,,33,0.3748111710074954,,graph_instances_within_training_seed
+graphsage_label_swap minus phase5b_graphsage_dqn,,,0.005476769096852616,180,,0.03308469477899907,,44,0.1655378456242874,,graph_instances_within_training_seed
+graphsage_label_swap minus phase5b_graphsage_dqn,,,0.02751992734558899,180,,0.04243422370192251,,55,0.6485314198016584,,graph_instances_within_training_seed
+graphsage_label_swap minus phase5b_graphsage_dqn,0.02560390734065903,-0.0037450502369089124,0.01092942855187506,180,Descriptive interval over five paired training-seed contrasts; not a claim of statistical significance.,,0.011818397577776737,five-seed summary,,0.9247809172054516,training_seed
+graphsage_label_swap minus phase5b_mlp_dqn,,,-0.006230995042831081,180,,0.0270186559580558,,11,-0.23061824587071167,,graph_instances_within_training_seed
+graphsage_label_swap minus phase5b_mlp_dqn,,,0.04585630985533216,180,,0.039666068481016364,,22,1.1560588586508984,,graph_instances_within_training_seed
+graphsage_label_swap minus phase5b_mlp_dqn,,,0.04443907583820642,180,,0.04236480982854677,,33,1.0489620045045487,,graph_instances_within_training_seed
+graphsage_label_swap minus phase5b_mlp_dqn,,,0.0039798235370548385,180,,0.026394043370759564,,44,0.15078491313929776,,graph_instances_within_training_seed
+graphsage_label_swap minus phase5b_mlp_dqn,,,0.010805874988945315,180,,0.024582687818111636,,55,0.4395725589039916,,graph_instances_within_training_seed
+graphsage_label_swap minus phase5b_mlp_dqn,0.04951037077948477,-0.009970335108801714,0.01977001783534153,180,Descriptive interval over five paired training-seed contrasts; not a claim of statistical significance.,,0.0239520135778815,five-seed summary,,0.8254010783293043,training_seed
+graphsage_label_swap minus phase5b_imitation,,,0.008773113529115483,180,,0.032729359534975355,,11,0.26805026599253584,,graph_instances_within_training_seed
+graphsage_label_swap minus phase5b_imitation,,,0.08370342433586779,180,,0.040001581959617165,,22,2.0925028520214273,,graph_instances_within_training_seed
+graphsage_label_swap minus phase5b_imitation,,,0.04036048648813506,180,,0.04148700930971268,,33,0.9728463719048102,,graph_instances_within_training_seed
+graphsage_label_swap minus phase5b_imitation,,,0.08418227014716885,180,,0.0406850642881299,,44,2.069119752422992,,graph_instances_within_training_seed
+graphsage_label_swap minus phase5b_imitation,,,0.07485183189269269,180,,0.03798103707233651,,55,1.9707685114056834,,graph_instances_within_training_seed
+graphsage_label_swap minus phase5b_imitation,0.0993862766963638,0.017362173860828146,0.058374225278595974,180,Descriptive interval over five paired training-seed contrasts; not a claim of statistical significance.,,0.03302991105250475,five-seed summary,,1.767314031993716,training_seed
+graphsage_double_dqn minus graphsage_label_swap,,,0.07527749882333866,180,,0.03543145907136963,,11,2.124594944614251,,graph_instances_within_training_seed
+graphsage_double_dqn minus graphsage_label_swap,,,-0.010726197253342062,180,,0.027289981129150622,,22,-0.39304524259580925,,graph_instances_within_training_seed
+graphsage_double_dqn minus graphsage_label_swap,,,0.008064879650202406,180,,0.04062611752391052,,33,0.19851465366966994,,graph_instances_within_training_seed
+graphsage_double_dqn minus graphsage_label_swap,,,-0.00381961806522582,180,,0.03421848026684011,,44,-0.11162442152427422,,graph_instances_within_training_seed
+graphsage_double_dqn minus graphsage_label_swap,,,-0.016137266338565975,180,,0.035439968265429285,,55,-0.45534088003987955,,graph_instances_within_training_seed
+graphsage_double_dqn minus graphsage_label_swap,0.05685439749516354,-0.035790678768600655,0.010531859363281442,180,Descriptive interval over five paired training-seed contrasts; not a claim of statistical significance.,,0.03730682229564026,five-seed summary,,0.28230384458427094,training_seed

@@ -1,0 +1,94 @@
+{
+  "checkpoint_count": 140,
+  "diagnostic_elapsed_seconds": 180.19703189999564,
+  "embedding_zeroing_interpretation": "Bypassing the action-head embedding input is not a causal intervention on message passing.",
+  "figures": [
+    "figures/representation_health.png",
+    "figures/representation_health.csv",
+    "figures/q_calibration.png",
+    "figures/q_calibration.csv",
+    "figures/partition_symmetry.png",
+    "figures/partition_symmetry.csv",
+    "figures/encoder_contribution.png",
+    "figures/encoder_contribution.csv",
+    "figures/training_episode_return.png",
+    "figures/training_episode_return.csv",
+    "figures/training_dqn_loss.png",
+    "figures/training_dqn_loss.csv",
+    "figures/training_encoder_gradient.png",
+    "figures/training_encoder_gradient.csv"
+  ],
+  "fixed_graphs": 9,
+  "fixed_observation_split": "training only",
+  "fixed_observations": 27,
+  "fixed_symmetry_action_equivariance_rate_excluding_near_ties": 0.5306184012066365,
+  "fixed_symmetry_eligible_observations": 3315,
+  "fixed_symmetry_near_tie_or_excluded_observations": 465,
+  "measured_figure_pairs": [
+    {
+      "data": "results/phase5d/figures/baseline_comparison.csv",
+      "figure": "results/phase5d/figures/baseline_comparison.png"
+    },
+    {
+      "data": "results/phase5d/figures/cut_imbalance_tradeoff.csv",
+      "figure": "results/phase5d/figures/cut_imbalance_tradeoff.png"
+    },
+    {
+      "data": "results/phase5d/figures/encoder_contribution.csv",
+      "figure": "results/phase5d/figures/encoder_contribution.png"
+    },
+    {
+      "data": "results/phase5d/figures/feasibility_rate_over_expected.csv",
+      "figure": "results/phase5d/figures/feasibility_rate_over_expected.png"
+    },
+    {
+      "data": "results/phase5d/figures/mean_common_objective.csv",
+      "figure": "results/phase5d/figures/mean_common_objective.png"
+    },
+    {
+      "data": "results/phase5d/figures/mean_overload.csv",
+      "figure": "results/phase5d/figures/mean_overload.png"
+    },
+    {
+      "data": "results/phase5d/figures/no_overload_mask_learning_curve.csv",
+      "figure": "results/phase5d/figures/no_overload_mask_learning_curve.png"
+    },
+    {
+      "data": "results/phase5d/figures/partition_symmetry.csv",
+      "figure": "results/phase5d/figures/partition_symmetry.png"
+    },
+    {
+      "data": "results/phase5d/figures/q_calibration.csv",
+      "figure": "results/phase5d/figures/q_calibration.png"
+    },
+    {
+      "data": "results/phase5d/figures/representation_health.csv",
+      "figure": "results/phase5d/figures/representation_health.png"
+    },
+    {
+      "data": "results/phase5d/figures/training_dqn_loss.csv",
+      "figure": "results/phase5d/figures/training_dqn_loss.png"
+    },
+    {
+      "data": "results/phase5d/figures/training_encoder_gradient.csv",
+      "figure": "results/phase5d/figures/training_encoder_gradient.png"
+    },
+    {
+      "data": "results/phase5d/figures/training_episode_return.csv",
+      "figure": "results/phase5d/figures/training_episode_return.png"
+    }
+  ],
+  "partition_symmetry_interpretation": "Objective and feasibility are checked under global label swaps; learned action equivariance is measured and is not guaranteed.",
+  "postrun_source_attestation_sha256": "66312ded45a6be1a05449d4dc0972b1d25d71b61af3d4c2e125feec6451e8964",
+  "protocol_sha256": "4a4e3ff8cc248500a9426e6a33e30e2528d75c805b736c782c9049991beb3ecf",
+  "q_calibration_rows": 7560,
+  "q_continuation_semantics": "Forced valid first action, then deterministic greedy policy of the same checkpoint under its variant-specific mask and reward weights; policy-specific return, not an optimal action value.",
+  "representation_interpretation": "Variance, rank, norms, inactive channels, cosine similarity and diversity are descriptive; no individual statistic proves collapse or oversmoothing.",
+  "reserved_learned_evaluation_splits_used": [],
+  "schema_version": 1,
+  "selected_autonomous_label_symmetry_rollouts": 180,
+  "training_log_diagnostics": {
+    "completed_episodes": 10708,
+    "max_reward_return_identity_abs_error": 8.881784197001252e-16
+  }
+}

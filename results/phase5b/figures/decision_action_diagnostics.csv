@@ -1,0 +1,11 @@
+action_0_frequency,action_1_frequency,forced_decision_transitions,genuine_decision_transitions,method,seed
+15088,14912,2766,27234,graphsage_dqn,11
+14590,15410,10188,19812,graphsage_dqn,22
+15362,14638,7852,22148,graphsage_dqn,33
+14900,15100,9123,20877,graphsage_dqn,44
+15344,14656,9420,20580,graphsage_dqn,55
+15248,14752,5850,24150,mlp_dqn,11
+15420,14580,8500,21500,mlp_dqn,22
+15291,14709,3278,26722,mlp_dqn,33
+15326,14674,9496,20504,mlp_dqn,44
+15306,14694,7943,22057,mlp_dqn,55

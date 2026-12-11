@@ -1,0 +1,13 @@
+{
+  "diagnostics_seconds": 196.91083529999014,
+  "full_validation_evaluation_seconds": 522.5967614999972,
+  "learned_method_training_seconds": 1797.9322279999906,
+  "note": "Measured active stage times; user wait or idle time between resumed work sessions is excluded.",
+  "other_analysis_seconds": 6.233661900012521,
+  "plotting_seconds": 11.344488600007026,
+  "plotting_seconds_total": 17.80798350000987,
+  "protocol_and_teacher_preparation_seconds": 10.991583499999251,
+  "protocol_sha256": "098a205b730b8de726a2415dc58658fda816ef7b81bc43e421b252f1f873c7d7",
+  "supplemental_diagnostic_plotting_seconds": 6.463494900002843,
+  "total_measured_work_seconds": 2552.4730536999996
+}

@@ -1,0 +1,17 @@
+label,uncertainty,uncertainty_source,value
+GraphSAGE-DQN (primary) (n=5 seeds),0.0,provided sample SD,1.0
+GraphSAGE imitation (n=5 seeds),0.0,provided sample SD,1.0
+MLP-DQN / no GraphSAGE (n=5 seeds),0.0,provided sample SD,1.0
+Double DQN (exploratory) (n=5 seeds),0.0,provided sample SD,1.0
+Label-swap augmentation (exploratory) (n=5 seeds),0.0,provided sample SD,1.0
+Greedy (α=0.05) (graph SD),0.0,provided sample SD,1.0
+Kernighan–Lin (graph SD),0.0,provided sample SD,1.0
+No balance reward (n=5 seeds),0.0,provided sample SD,1.0
+No GraphSAGE alias (MLP-DQN) (n=5 seeds),0.0,provided sample SD,1.0
+No overload mask (n=5 seeds),0.2859854092798926,provided sample SD,0.64
+Random Feasible (graph SD),0.0,provided sample SD,1.0
+Sensitivity 0.2/0.8 (preference selection) (n=5 seeds),0.0,provided sample SD,1.0
+Sensitivity 0.2/0.8 (common-J selection) (n=5 seeds),0.0,provided sample SD,1.0
+Sensitivity 0.5/0.5 (GraphSAGE reference) (n=5 seeds),0.0,provided sample SD,1.0
+Sensitivity 0.8/0.2 (preference selection) (n=5 seeds),0.0,provided sample SD,1.0
+Sensitivity 0.8/0.2 (common-J selection) (n=5 seeds),0.0,provided sample SD,1.0

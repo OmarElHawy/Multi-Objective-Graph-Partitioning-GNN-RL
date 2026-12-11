@@ -1,0 +1,11 @@
+variant,seed,status,attempt,run_id,environment_steps,learner_updates,training_seconds
+graphsage_double_dqn,11,pending,0,,0,0,0.0
+graphsage_double_dqn,22,pending,0,,0,0,0.0
+graphsage_double_dqn,33,pending,0,,0,0,0.0
+graphsage_double_dqn,44,pending,0,,0,0,0.0
+graphsage_double_dqn,55,pending,0,,0,0,0.0
+graphsage_label_swap,11,pending,0,,0,0,0.0
+graphsage_label_swap,22,pending,0,,0,0,0.0
+graphsage_label_swap,33,pending,0,,0,0,0.0
+graphsage_label_swap,44,pending,0,,0,0,0.0
+graphsage_label_swap,55,pending,0,,0,0,0.0

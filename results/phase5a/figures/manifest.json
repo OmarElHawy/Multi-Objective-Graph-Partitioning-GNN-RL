@@ -1,0 +1,147 @@
+[
+  {
+    "path": "01_validation_objective.pdf",
+    "bytes": 18222,
+    "type": "figure"
+  },
+  {
+    "path": "01_validation_objective.png",
+    "bytes": 212059,
+    "type": "figure"
+  },
+  {
+    "path": "02_episode_returns.pdf",
+    "bytes": 20641,
+    "type": "figure"
+  },
+  {
+    "path": "02_episode_returns.png",
+    "bytes": 483082,
+    "type": "figure"
+  },
+  {
+    "path": "03_dqn_loss.pdf",
+    "bytes": 93426,
+    "type": "figure"
+  },
+  {
+    "path": "03_dqn_loss.png",
+    "bytes": 242349,
+    "type": "figure"
+  },
+  {
+    "path": "04_cut_and_imbalance.pdf",
+    "bytes": 21185,
+    "type": "figure"
+  },
+  {
+    "path": "04_cut_and_imbalance.png",
+    "bytes": 234483,
+    "type": "figure"
+  },
+  {
+    "path": "05_feasibility.pdf",
+    "bytes": 17366,
+    "type": "figure"
+  },
+  {
+    "path": "05_feasibility.png",
+    "bytes": 101661,
+    "type": "figure"
+  },
+  {
+    "path": "06_q_values_and_action_gaps.pdf",
+    "bytes": 21678,
+    "type": "figure"
+  },
+  {
+    "path": "06_q_values_and_action_gaps.png",
+    "bytes": 353053,
+    "type": "figure"
+  },
+  {
+    "path": "07_forced_and_genuine_decisions.pdf",
+    "bytes": 17332,
+    "type": "figure"
+  },
+  {
+    "path": "07_forced_and_genuine_decisions.png",
+    "bytes": 157921,
+    "type": "figure"
+  },
+  {
+    "path": "08_imitation_accuracy_and_quality.pdf",
+    "bytes": 18714,
+    "type": "figure"
+  },
+  {
+    "path": "08_imitation_accuracy_and_quality.png",
+    "bytes": 210633,
+    "type": "figure"
+  },
+  {
+    "path": "09_classical_and_learned_comparison.pdf",
+    "bytes": 18592,
+    "type": "figure"
+  },
+  {
+    "path": "09_classical_and_learned_comparison.png",
+    "bytes": 160209,
+    "type": "figure"
+  },
+  {
+    "path": "10_validation_family_and_size.pdf",
+    "bytes": 17601,
+    "type": "figure"
+  },
+  {
+    "path": "10_validation_family_and_size.png",
+    "bytes": 97173,
+    "type": "figure"
+  },
+  {
+    "path": "11_cpu_and_gpu_throughput.pdf",
+    "bytes": 19698,
+    "type": "figure"
+  },
+  {
+    "path": "11_cpu_and_gpu_throughput.png",
+    "bytes": 97624,
+    "type": "figure"
+  },
+  {
+    "path": "12_runtime_and_memory.pdf",
+    "bytes": 16395,
+    "type": "figure"
+  },
+  {
+    "path": "12_runtime_and_memory.png",
+    "bytes": 149493,
+    "type": "figure"
+  },
+  {
+    "path": "13_imitation_loss.pdf",
+    "bytes": 40448,
+    "type": "figure"
+  },
+  {
+    "path": "13_imitation_loss.png",
+    "bytes": 382252,
+    "type": "figure"
+  },
+  {
+    "path": "14_fixed_action_values.pdf",
+    "bytes": 23178,
+    "type": "figure"
+  },
+  {
+    "path": "14_fixed_action_values.png",
+    "bytes": 414710,
+    "type": "figure"
+  },
+  {
+    "path": "manifest.json",
+    "bytes": 2848,
+    "type": "data"
+  }
+]

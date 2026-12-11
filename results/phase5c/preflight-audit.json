@@ -1,0 +1,594 @@
+{
+  "audit_process_note": "Initial preflight parser produced false positives by treating run-level registry counters as checkpoint counters and expecting a noncanonical state-dict key. This corrected audit uses trusted checkpoint payloads, file hashes, parameter hashes, and model specs. Phase 5B initial value 0.247566 in the Phase 5C request is a per-seed value, not the five-seed mean; frozen Phase 5B aggregate-results.csv correctly reports 0.2630911034 \u00b1 0.0212635526 across five seed means.",
+  "candidate_file_hashes_verified": 105,
+  "checkpoint_candidates": 105,
+  "checkpoint_identity_verification": {
+    "candidate_files": 105,
+    "file_hash_matches": 105,
+    "initial_checker_false_positives": 105,
+    "model_spec_matches": 105,
+    "note": "The first audit pass looked for a different model-state key; this did not indicate unreadable checkpoints or evaluator misloading.",
+    "parameter_hash_matches": 105,
+    "payload_schema": "online is the checkpoint model-state key"
+  },
+  "checkpoint_load_or_identity_issues": [],
+  "checkpoint_payload_counter_checks": {
+    "checked": 105,
+    "dqn_expected_updates": "max(0, (checkpoint_environment_steps - 1000) // 4)",
+    "imitation_expected_updates": "checkpoint update point",
+    "mismatches": [],
+    "passed": 105
+  },
+  "checkpoint_specific_counter_errors": [],
+  "equivariance_discrepancy": {
+    "authoritative_point_counts": {
+      "0": {
+        "eligible_n": 134,
+        "equivariant_n": 14,
+        "near_tie_original_n": 0,
+        "near_tie_swapped_n": 0,
+        "rate": 0.1044776119402985
+      },
+      "10000": {
+        "eligible_n": 117,
+        "equivariant_n": 80,
+        "near_tie_original_n": 0,
+        "near_tie_swapped_n": 0,
+        "rate": 0.6837606837606838
+      },
+      "15000": {
+        "eligible_n": 123,
+        "equivariant_n": 66,
+        "near_tie_original_n": 0,
+        "near_tie_swapped_n": 0,
+        "rate": 0.5365853658536586
+      },
+      "20000": {
+        "eligible_n": 112,
+        "equivariant_n": 76,
+        "near_tie_original_n": 0,
+        "near_tie_swapped_n": 0,
+        "rate": 0.6785714285714286
+      },
+      "25000": {
+        "eligible_n": 115,
+        "equivariant_n": 60,
+        "near_tie_original_n": 0,
+        "near_tie_swapped_n": 0,
+        "rate": 0.5217391304347826
+      },
+      "30000": {
+        "eligible_n": 115,
+        "equivariant_n": 58,
+        "near_tie_original_n": 0,
+        "near_tie_swapped_n": 0,
+        "rate": 0.5043478260869565
+      },
+      "5000": {
+        "eligible_n": 117,
+        "equivariant_n": 99,
+        "near_tie_original_n": 0,
+        "near_tie_swapped_n": 0,
+        "rate": 0.8461538461538461
+      }
+    },
+    "by_point": {
+      "0": {
+        "eligible_n": 134,
+        "equivariant_n": 14,
+        "near_tie_original_n": 0,
+        "near_tie_swapped_n": 0,
+        "rate": 0.1044776119402985
+      },
+      "10000": {
+        "eligible_n": 117,
+        "equivariant_n": 80,
+        "near_tie_original_n": 0,
+        "near_tie_swapped_n": 0,
+        "rate": 0.6837606837606838
+      },
+      "15000": {
+        "eligible_n": 123,
+        "equivariant_n": 66,
+        "near_tie_original_n": 0,
+        "near_tie_swapped_n": 0,
+        "rate": 0.5365853658536586
+      },
+      "20000": {
+        "eligible_n": 112,
+        "equivariant_n": 76,
+        "near_tie_original_n": 0,
+        "near_tie_swapped_n": 0,
+        "rate": 0.6785714285714286
+      },
+      "25000": {
+        "eligible_n": 115,
+        "equivariant_n": 60,
+        "near_tie_original_n": 0,
+        "near_tie_swapped_n": 0,
+        "rate": 0.5217391304347826
+      },
+      "30000": {
+        "eligible_n": 115,
+        "equivariant_n": 58,
+        "near_tie_original_n": 0,
+        "near_tie_swapped_n": 0,
+        "rate": 0.5043478260869565
+      },
+      "5000": {
+        "eligible_n": 117,
+        "equivariant_n": 99,
+        "near_tie_original_n": 0,
+        "near_tie_swapped_n": 0,
+        "rate": 0.8461538461538461
+      }
+    },
+    "explanation": "Summary averages eligible GraphSAGE-DQN fixed-state rows across all 7 checkpoints (5 seeds); findings value restricts to each seed selected checkpoint. Both use fixed training observations, eligible genuine decisions; selected data has zero near ties.",
+    "interpretation": "The 0.544 summary and 0.696 selected-checkpoint finding use different checkpoint cohorts and denominators; they are both reproducible and not contradictory.",
+    "selected_genuine_n": 115,
+    "selected_graphsage_non_tie_value": 0.6956521739130435,
+    "selected_near_ties_original": 0,
+    "selected_near_ties_swapped": 0,
+    "selected_non_tie_n": 115,
+    "selected_scope": {
+      "cohort": "one selected checkpoint per seed, fixed training observations",
+      "eligible_denominator": 115,
+      "method": "graphsage_dqn",
+      "metric": 0.6956521739130435,
+      "near_ties_excluded": 0
+    },
+    "summary_json_eligible_rows": 833,
+    "summary_json_value": 0.5438175270108043,
+    "summary_scope": {
+      "cohort": "all fixed training observations across 7 checkpoint points and 5 seeds",
+      "eligible_denominator": 833,
+      "method": "graphsage_dqn",
+      "metric": 0.5438175270108043,
+      "near_ties_excluded": 0
+    }
+  },
+  "material_correctness_defect": false,
+  "paired_graphsage_minus_mlp_recomputed": {
+    "mean_across_seed_differences": 0.00884058928346647,
+    "per_seed": [
+      {
+        "mean_difference": -0.00857183550454418,
+        "paired_graphs": 180,
+        "sample_sd_across_graphs": 0.02597099590248517,
+        "seed": 11
+      },
+      {
+        "mean_difference": 0.04560120781451583,
+        "paired_graphs": 180,
+        "sample_sd_across_graphs": 0.04004523099333688,
+        "seed": 22
+      },
+      {
+        "mean_difference": 0.02538457202380216,
+        "paired_graphs": 180,
+        "sample_sd_across_graphs": 0.043187897568084534,
+        "seed": 33
+      },
+      {
+        "mean_difference": -0.0014969455597977778,
+        "paired_graphs": 180,
+        "sample_sd_across_graphs": 0.03200386196776941,
+        "seed": 44
+      },
+      {
+        "mean_difference": -0.016714052356643676,
+        "paired_graphs": 180,
+        "sample_sd_across_graphs": 0.04593424525619157,
+        "seed": 55
+      }
+    ],
+    "sample_sd_across_seed_differences": 0.025923653835282057
+  },
+  "parameter_hash_mismatches": [],
+  "phase": "phase5c",
+  "phase5b_protocol_sha256_expected": "098a205b730b8de726a2415dc58658fda816ef7b81bc43e421b252f1f873c7d7",
+  "phase5b_protocol_sha256_verified": "098a205b730b8de726a2415dc58658fda816ef7b81bc43e421b252f1f873c7d7",
+  "phase5b_reference_provenance": {
+    "classical_baseline_provenance": {
+      "same_eval_seed_device_split": true,
+      "same_objective_weights": true,
+      "source": "results/phase5a/validation/matched_baselines.jsonl",
+      "status_by_method": {
+        "greedy": {
+          "attempted": 180,
+          "config_hashes": [
+            "36cb0a7ff8f17a95ab84bbdaa3e25b6ae1e23e18f05f2d695bc7d5fc1e5678f0"
+          ],
+          "errors": 0,
+          "graph_ids_match_validation": true,
+          "infeasible_completed": 0,
+          "successful": 180,
+          "unavailable": 0
+        },
+        "kernighan_lin": {
+          "attempted": 180,
+          "config_hashes": [
+            "e3e484d3e5de3af7bf1331ec4b1509116a47ccb05dde40d11352b714a423e55e"
+          ],
+          "errors": 0,
+          "graph_ids_match_validation": true,
+          "infeasible_completed": 0,
+          "successful": 180,
+          "unavailable": 0
+        },
+        "metis": {
+          "attempted": 180,
+          "config_hashes": [
+            "c2c65fbe62b64353d345b04d64552467bae18dd99a472212c74ace408ad11c1f"
+          ],
+          "errors": 0,
+          "graph_ids_match_validation": true,
+          "infeasible_completed": 0,
+          "successful": 0,
+          "unavailable": 180
+        },
+        "random_feasible": {
+          "attempted": 180,
+          "config_hashes": [
+            "9ccf287f9cbb4678e79f06790272a26f13947606abd1420630c1b72c8de4dd17"
+          ],
+          "errors": 0,
+          "graph_ids_match_validation": true,
+          "infeasible_completed": 0,
+          "successful": 180,
+          "unavailable": 0
+        }
+      },
+      "validation_manifest_sha256": "115fc91e4a2a0d9de24e2b2249d8c7ad3142884f5da40d5c3d4beea3bb910ab0"
+    },
+    "initial_checkpoint_objectives": {
+      "graphsage_dqn": {
+        "mean_across_seeds": 0.26309110338894814,
+        "sample_sd_across_seeds": 0.02126355261502674,
+        "seed_count": 5
+      },
+      "imitation": {
+        "mean_across_seeds": 0.26309110338894814,
+        "sample_sd_across_seeds": 0.02126355261502674,
+        "seed_count": 5
+      },
+      "mlp_dqn": {
+        "mean_across_seeds": 0.25310984663954733,
+        "sample_sd_across_seeds": 0.012396368180265238,
+        "seed_count": 5
+      }
+    },
+    "initial_objective_value_correction": {
+      "correct_five_seed_graphsage_mean": 0.26309110338894814,
+      "correct_sample_sd_across_seeds": 0.02126355261502674,
+      "recorded_aggregate_recomputed_from_graph_rows": true,
+      "request_value": 0.24756602225450963,
+      "request_value_scope": "GraphSAGE-DQN seed 11 (also seed 22 and 33), not five-seed initial mean"
+    },
+    "initial_partition_structure_by_seed": {
+      "11": {
+        "graphsage_dqn_vs_imitation": {
+          "exact_labeled": 180,
+          "globally_swapped": 0,
+          "graphs": 180,
+          "partition_label_invariant": 180
+        },
+        "graphsage_dqn_vs_mlp_dqn": {
+          "exact_labeled": 180,
+          "globally_swapped": 0,
+          "graphs": 180,
+          "partition_label_invariant": 180
+        },
+        "imitation_vs_mlp_dqn": {
+          "exact_labeled": 180,
+          "globally_swapped": 0,
+          "graphs": 180,
+          "partition_label_invariant": 180
+        }
+      },
+      "22": {
+        "graphsage_dqn_vs_imitation": {
+          "exact_labeled": 180,
+          "globally_swapped": 0,
+          "graphs": 180,
+          "partition_label_invariant": 180
+        },
+        "graphsage_dqn_vs_mlp_dqn": {
+          "exact_labeled": 180,
+          "globally_swapped": 0,
+          "graphs": 180,
+          "partition_label_invariant": 180
+        },
+        "imitation_vs_mlp_dqn": {
+          "exact_labeled": 180,
+          "globally_swapped": 0,
+          "graphs": 180,
+          "partition_label_invariant": 180
+        }
+      },
+      "33": {
+        "graphsage_dqn_vs_imitation": {
+          "exact_labeled": 180,
+          "globally_swapped": 0,
+          "graphs": 180,
+          "partition_label_invariant": 180
+        },
+        "graphsage_dqn_vs_mlp_dqn": {
+          "exact_labeled": 0,
+          "globally_swapped": 74,
+          "graphs": 180,
+          "partition_label_invariant": 74
+        },
+        "imitation_vs_mlp_dqn": {
+          "exact_labeled": 0,
+          "globally_swapped": 74,
+          "graphs": 180,
+          "partition_label_invariant": 74
+        }
+      },
+      "44": {
+        "graphsage_dqn_vs_imitation": {
+          "exact_labeled": 180,
+          "globally_swapped": 0,
+          "graphs": 180,
+          "partition_label_invariant": 180
+        },
+        "graphsage_dqn_vs_mlp_dqn": {
+          "exact_labeled": 27,
+          "globally_swapped": 0,
+          "graphs": 180,
+          "partition_label_invariant": 27
+        },
+        "imitation_vs_mlp_dqn": {
+          "exact_labeled": 27,
+          "globally_swapped": 0,
+          "graphs": 180,
+          "partition_label_invariant": 27
+        }
+      },
+      "55": {
+        "graphsage_dqn_vs_imitation": {
+          "exact_labeled": 180,
+          "globally_swapped": 0,
+          "graphs": 180,
+          "partition_label_invariant": 180
+        },
+        "graphsage_dqn_vs_mlp_dqn": {
+          "exact_labeled": 0,
+          "globally_swapped": 0,
+          "graphs": 180,
+          "partition_label_invariant": 0
+        },
+        "imitation_vs_mlp_dqn": {
+          "exact_labeled": 0,
+          "globally_swapped": 0,
+          "graphs": 180,
+          "partition_label_invariant": 0
+        }
+      }
+    },
+    "interpretation": "GraphSAGE-DQN and imitation initial assignments match exactly within each seed because they share the same seeded GraphSAGE architecture and initialization. Across methods and seeds, several initial assignments are globally swapped or otherwise structurally equivalent, but not all seeds/pairs; identical objective values do not imply all policies are identical.",
+    "selected_checkpoints": {
+      "all_match_recomputed_selection": true,
+      "count": 15,
+      "validation_rows_per_selected_checkpoint": 180
+    },
+    "validation_evaluation": {
+      "all_status_ok": true,
+      "candidate_checkpoint_hash_links": 18900,
+      "common_objective_weights": {
+        "lambda_balance": 0.5,
+        "lambda_cut": 0.5,
+        "lambda_violation": 10.0
+      },
+      "device": "cpu",
+      "evaluation_seed": 60000,
+      "identity_mismatches": [],
+      "manifest_sha256": "115fc91e4a2a0d9de24e2b2249d8c7ad3142884f5da40d5c3d4beea3bb910ab0",
+      "protocol_sha256": "098a205b730b8de726a2415dc58658fda816ef7b81bc43e421b252f1f873c7d7",
+      "rows": 18900,
+      "validation_graph_count": 180
+    }
+  },
+  "phase5b_snapshot_integrity": {
+    "mismatches": [],
+    "phase5b_and_experiment_files_checked": 436,
+    "snapshot_manifest_files": 548
+  },
+  "phase5b_source_inventory_sha256": "f02fe1ad830535fde23bdb5c9e17c8664f7f43ceb6b229dee79bd18dc029d980",
+  "phase5c_training_started": false,
+  "pre_phase5c_tests": {
+    "duration_seconds": 12.65,
+    "failed": 0,
+    "passed": 141,
+    "skipped": 1,
+    "warnings": 1
+  },
+  "protected_phase5b_unchanged": true,
+  "registry_counter_semantics": {
+    "evidence": "scripts/phase5b_evaluate.py populates candidate rows from each completed run summary before checkpoint-specific evaluation.",
+    "fields": [
+      "environment_steps",
+      "training_updates"
+    ],
+    "meaning": "Run-level completed training budget copied into each candidate registry row; these fields do not represent the candidate checkpoint point.",
+    "misread_rows_in_initial_audit": 90,
+    "verification": "All 105 trusted project-generated checkpoint payloads were loaded with weights_only=True; payload counters match their checkpoint points."
+  },
+  "schema_version": 1,
+  "scope": "preflight only; no Phase 5C training started",
+  "selected_checkpoint_recomputation": [
+    {
+      "feasibility": 1.0,
+      "match": true,
+      "method": "graphsage_dqn",
+      "objective": 0.16913390195543415,
+      "recomputed_point": 25000,
+      "registered_point": 25000,
+      "seed": 11
+    },
+    {
+      "feasibility": 1.0,
+      "match": true,
+      "method": "graphsage_dqn",
+      "objective": 0.24685740547446428,
+      "recomputed_point": 30000,
+      "registered_point": 30000,
+      "seed": 22
+    },
+    {
+      "feasibility": 1.0,
+      "match": true,
+      "method": "graphsage_dqn",
+      "objective": 0.18642009382464084,
+      "recomputed_point": 20000,
+      "registered_point": 20000,
+      "seed": 33
+    },
+    {
+      "feasibility": 1.0,
+      "match": true,
+      "method": "graphsage_dqn",
+      "objective": 0.23833970407856261,
+      "recomputed_point": 20000,
+      "registered_point": 20000,
+      "seed": 44
+    },
+    {
+      "feasibility": 1.0,
+      "match": true,
+      "method": "graphsage_dqn",
+      "objective": 0.21323266613594996,
+      "recomputed_point": 20000,
+      "registered_point": 20000,
+      "seed": 55
+    },
+    {
+      "feasibility": 1.0,
+      "match": true,
+      "method": "mlp_dqn",
+      "objective": 0.1777057374599783,
+      "recomputed_point": 10000,
+      "registered_point": 10000,
+      "seed": 11
+    },
+    {
+      "feasibility": 1.0,
+      "match": true,
+      "method": "mlp_dqn",
+      "objective": 0.20125619765994843,
+      "recomputed_point": 30000,
+      "registered_point": 30000,
+      "seed": 22
+    },
+    {
+      "feasibility": 1.0,
+      "match": true,
+      "method": "mlp_dqn",
+      "objective": 0.1610355218008387,
+      "recomputed_point": 15000,
+      "registered_point": 15000,
+      "seed": 33
+    },
+    {
+      "feasibility": 1.0,
+      "match": true,
+      "method": "mlp_dqn",
+      "objective": 0.2398366496383604,
+      "recomputed_point": 10000,
+      "registered_point": 10000,
+      "seed": 44
+    },
+    {
+      "feasibility": 1.0,
+      "match": true,
+      "method": "mlp_dqn",
+      "objective": 0.22994671849259365,
+      "recomputed_point": 30000,
+      "registered_point": 30000,
+      "seed": 55
+    },
+    {
+      "feasibility": 1.0,
+      "match": true,
+      "method": "imitation",
+      "objective": 0.16270162888803175,
+      "recomputed_point": 2667,
+      "registered_point": 2667,
+      "seed": 11
+    },
+    {
+      "feasibility": 1.0,
+      "match": true,
+      "method": "imitation",
+      "objective": 0.16340908317941283,
+      "recomputed_point": 2667,
+      "registered_point": 2667,
+      "seed": 22
+    },
+    {
+      "feasibility": 1.0,
+      "match": true,
+      "method": "imitation",
+      "objective": 0.16511411115091004,
+      "recomputed_point": 2667,
+      "registered_point": 2667,
+      "seed": 33
+    },
+    {
+      "feasibility": 1.0,
+      "match": true,
+      "method": "imitation",
+      "objective": 0.15963420302824638,
+      "recomputed_point": 3200,
+      "registered_point": 3200,
+      "seed": 44
+    },
+    {
+      "feasibility": 1.0,
+      "match": true,
+      "method": "imitation",
+      "objective": 0.16590076158884626,
+      "recomputed_point": 2667,
+      "registered_point": 2667,
+      "seed": 55
+    }
+  ],
+  "selected_checkpoint_rule": "feasibility descending, objective ascending, earliest point",
+  "selected_validation_aggregate_recomputed_from_graph_rows": {
+    "graphsage_dqn": {
+      "mean_across_seeds": 0.21079675429381037,
+      "sample_sd_across_seeds": 0.03314714600655451,
+      "seed_means": [
+        0.16913390195543415,
+        0.24685740547446428,
+        0.18642009382464084,
+        0.23833970407856264,
+        0.21323266613594996
+      ]
+    },
+    "imitation": {
+      "mean_across_seeds": 0.16335195756708945,
+      "sample_sd_across_seeds": 0.002441796302508255,
+      "seed_means": [
+        0.16270162888803175,
+        0.1634090831794128,
+        0.16511411115091004,
+        0.15963420302824638,
+        0.16590076158884626
+      ]
+    },
+    "mlp_dqn": {
+      "mean_across_seeds": 0.20195616501034389,
+      "sample_sd_across_seeds": 0.03347190774083116,
+      "seed_means": [
+        0.1777057374599783,
+        0.20125619765994845,
+        0.1610355218008387,
+        0.2398366496383604,
+        0.22994671849259363
+      ]
+    }
+  },
+  "training_gate": "clear: Phase 5B selected metrics, checkpoint identities, and baseline provenance verified; supplied initial-mean value corrected as a reporting-only scope mix-up"
+}

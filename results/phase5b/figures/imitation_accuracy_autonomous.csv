@@ -1,0 +1,16 @@
+genuine_teacher_accuracy,mean_autonomous_objective,scope,seed,split
+0.9237950320776444,,,11,train
+0.9162279980259911,,,22,train
+0.9155905576575094,,,33,train
+0.9364410264846191,,,44,train
+0.925851291330811,,,55,train
+0.9275990099009901,,,11,validation
+0.9229579207920792,,,22,validation
+0.9241955445544554,,,33,validation
+0.9400783828382838,,,44,validation
+0.9303836633663366,,,55,validation
+,0.16270162888803175,autonomous_validation,11,
+,0.1634090831794128,autonomous_validation,22,
+,0.16511411115091004,autonomous_validation,33,
+,0.15963420302824638,autonomous_validation,44,
+,0.16590076158884626,autonomous_validation,55,

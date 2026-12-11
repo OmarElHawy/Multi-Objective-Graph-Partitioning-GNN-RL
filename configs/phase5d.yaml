@@ -1,0 +1,51 @@
+schema_version: 1
+phase: phase5d
+
+# Ablation definitions and reward values are sourced from configs/experiments.yaml
+# through the existing agents.training.model_config() implementation.
+training_seeds: [11, 22, 33, 44, 55]
+variants: [no_overload_mask, no_balance_reward, sensitivity_02, sensitivity_08]
+reference_variant: full
+
+device: cpu
+cpu_threads: 2
+profile_mode: normal
+training_pool:
+  split: train
+  expected_graphs: 900
+  policy: uniform_episode_start_with_replacement
+  sequence_rng: random.Random(training_seed)
+  matched_variants_per_seed: true
+validation:
+  split: validation
+  expected_graphs: 180
+  monitor_graphs_per_family_size: 1
+  evaluation_seed: 60000
+  inference_device: cpu
+  inference_cap_seconds_per_graph: 60
+dqn:
+  environment_steps_per_seed: 30000
+  expected_learner_updates: 7250
+  replay_capacity: 50000
+  batch_size: 64
+  warmup_transitions: 1000
+  update_every_environment_steps: 4
+  target_update_learner_steps: 500
+  checkpoint_steps: [0, 5000, 10000, 15000, 20000, 25000, 30000]
+  max_seconds_per_run: 7200
+  aggregate_compute_cap_seconds: 86400
+checkpoint_selection:
+  primary: [complete_validation_coverage, feasibility_rate_over_expected_desc,
+            mean_common_objective_asc, earliest_checkpoint]
+  sensitivity_secondary: [complete_validation_coverage, feasibility_rate_over_expected_desc,
+                          mean_variant_objective_asc, earliest_checkpoint]
+  validation_graphs: 180
+sampling:
+  graph_sampling_rng: random.Random(training_seed)
+  paired_graph_sequence_across_variants: true
+  with_replacement: true
+restart_policy: restart_incomplete_attempt_from_original_seed
+historical_protocols:
+  phase5b_sha256: 098a205b730b8de726a2415dc58658fda816ef7b81bc43e421b252f1f873c7d7
+  phase5c_sha256: 77991c1771a24382ae934783ca210f720011d18ce1e0a5d48d8b7a21362e3599
+reserved_splits: [test, exact_benchmark, size_generalization, snap_email_eu_core]

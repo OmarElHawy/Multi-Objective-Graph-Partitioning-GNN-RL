@@ -1,0 +1,66 @@
+label,uncertainty,uncertainty_source,value
+Label-swap augmentation (exploratory) s22,,not shown,0.07777777777777778
+Double DQN (exploratory) s11,,not shown,0.07777777777777778
+No overload mask s22,,not shown,0.011111111111111112
+GraphSAGE-DQN (primary) s22,,not shown,0.07777777777777778
+Sensitivity 0.5/0.5 (GraphSAGE reference) s22,,not shown,0.07777777777777778
+Double DQN (exploratory) s55,,not shown,0.14444444444444443
+MLP-DQN / no GraphSAGE s55,,not shown,0.16666666666666666
+No GraphSAGE alias (MLP-DQN) s55,,not shown,0.16666666666666666
+GraphSAGE imitation s44,,not shown,0.3
+GraphSAGE imitation s33,,not shown,0.3
+Sensitivity 0.2/0.8 (common-J selection) s44,,not shown,0.1111111111111111
+Sensitivity 0.2/0.8 (preference selection) s44,,not shown,0.1111111111111111
+Label-swap augmentation (exploratory) s33,,not shown,0.16666666666666666
+MLP-DQN / no GraphSAGE s44,,not shown,0.16666666666666666
+No GraphSAGE alias (MLP-DQN) s44,,not shown,0.16666666666666666
+No balance reward s44,,not shown,0.2222222222222222
+Sensitivity 0.8/0.2 (common-J selection) s55,,not shown,0.12222222222222222
+Sensitivity 0.8/0.2 (preference selection) s55,,not shown,0.12222222222222222
+No balance reward s22,,not shown,0.07777777777777778
+MLP-DQN / no GraphSAGE s22,,not shown,0.18888888888888888
+No GraphSAGE alias (MLP-DQN) s22,,not shown,0.18888888888888888
+Sensitivity 0.8/0.2 (common-J selection) s44,,not shown,0.3
+Sensitivity 0.8/0.2 (preference selection) s44,,not shown,0.3
+GraphSAGE-DQN (primary) s11,,not shown,0.32222222222222224
+Sensitivity 0.5/0.5 (GraphSAGE reference) s11,,not shown,0.32222222222222224
+Sensitivity 0.2/0.8 (common-J selection) s22,,not shown,0.07777777777777778
+Sensitivity 0.2/0.8 (preference selection) s22,,not shown,0.07777777777777778
+GraphSAGE imitation s22,,not shown,0.28888888888888886
+GraphSAGE-DQN (primary) s33,,not shown,0.15555555555555556
+Sensitivity 0.5/0.5 (GraphSAGE reference) s33,,not shown,0.15555555555555556
+No balance reward s55,,not shown,0.13333333333333333
+Double DQN (exploratory) s44,,not shown,0.13333333333333333
+Label-swap augmentation (exploratory) s11,,not shown,0.4
+GraphSAGE imitation s11,,not shown,0.3
+Sensitivity 0.8/0.2 (common-J selection) s22,,not shown,0.1
+Sensitivity 0.8/0.2 (preference selection) s22,,not shown,0.1
+Sensitivity 0.2/0.8 (common-J selection) s11,,not shown,0.24444444444444444
+Sensitivity 0.2/0.8 (preference selection) s11,,not shown,0.24444444444444444
+GraphSAGE-DQN (primary) s44,,not shown,0.1111111111111111
+Sensitivity 0.5/0.5 (GraphSAGE reference) s44,,not shown,0.1111111111111111
+GraphSAGE-DQN (primary) s55,,not shown,0.1111111111111111
+Sensitivity 0.5/0.5 (GraphSAGE reference) s55,,not shown,0.1111111111111111
+No overload mask s55,,not shown,0.2
+No balance reward s11,,not shown,0.3333333333333333
+No overload mask s11,,not shown,0.1
+GraphSAGE imitation s55,,not shown,0.2777777777777778
+No balance reward s33,,not shown,0.14444444444444443
+MLP-DQN / no GraphSAGE s11,,not shown,0.2777777777777778
+No GraphSAGE alias (MLP-DQN) s11,,not shown,0.2777777777777778
+Double DQN (exploratory) s33,,not shown,0.18888888888888888
+No overload mask s44,,not shown,0.2111111111111111
+Sensitivity 0.8/0.2 (common-J selection) s11,,not shown,0.3
+Sensitivity 0.8/0.2 (preference selection) s11,,not shown,0.3
+Sensitivity 0.2/0.8 (common-J selection) s55,,not shown,0.1
+Sensitivity 0.2/0.8 (preference selection) s55,,not shown,0.1
+No overload mask s33,,not shown,0.1111111111111111
+Sensitivity 0.2/0.8 (common-J selection) s33,,not shown,0.18888888888888888
+Sensitivity 0.2/0.8 (preference selection) s33,,not shown,0.18888888888888888
+MLP-DQN / no GraphSAGE s33,,not shown,0.35555555555555557
+No GraphSAGE alias (MLP-DQN) s33,,not shown,0.35555555555555557
+Sensitivity 0.8/0.2 (common-J selection) s33,,not shown,0.2222222222222222
+Sensitivity 0.8/0.2 (preference selection) s33,,not shown,0.2222222222222222
+Label-swap augmentation (exploratory) s55,,not shown,0.14444444444444443
+Label-swap augmentation (exploratory) s44,,not shown,0.12222222222222222
+Double DQN (exploratory) s22,,not shown,0.1

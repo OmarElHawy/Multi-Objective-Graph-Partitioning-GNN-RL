@@ -1,0 +1,7 @@
+mean,method,metric,sample_sd,seed_count
+0.023333333333333334,graphsage_dqn,imbalance,0.004365973934308556,5
+0.023555555555555555,mlp_dqn,imbalance,0.0019610402883025323,5
+0.018222222222222223,imitation,imbalance,0.0016978563099929022,5
+0.02666666666666667,random_feasible,imbalance,,0
+0.015333333333333334,greedy,imbalance,,0
+0.0,kernighan_lin,imbalance,,0

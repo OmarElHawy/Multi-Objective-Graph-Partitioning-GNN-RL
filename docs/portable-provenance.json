@@ -1,0 +1,2012 @@
+{
+  "results/phase4/validation-last/results.jsonl": {
+    "original_sha256": "2b221a1d452de17267091a72b613a21e6f45373343fdec53e6b5a07eaea2668c",
+    "portable_sha256": "ad74cf66971b9974a782ea8dae8990ca2c11260d34f819030a7887aa97d09190",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase4/validation-last/run.json": {
+    "original_sha256": "cacc687f2b2b1cae1579a6b8b354ecdd3a08797ac82fc953e88be28227a7dac1",
+    "portable_sha256": "f0d36da1ea9cb69bcf2a7ecf6badbb8c3b20cceb3b4f70f6db6a5ad797f29df4",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase4/validation/results.jsonl": {
+    "original_sha256": "b8777034ece81bfa9cae96f4b7009524e16da84355ef641a8a805a050ca68f37",
+    "portable_sha256": "92f69bdd0e7667e4223b6009adc0d69b02ba3ee12c7242a8be0b9c2e647e6b54",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase4/validation/run.json": {
+    "original_sha256": "b8ca69048af5cd4a7ce80a9fcc2f959bade4b3342ac42073bd0a5d105ba486c3",
+    "portable_sha256": "c0f59024c6fdc893d11ccfa420d08d6f7b5dda0ec00489ecd5da65dab7f5c561",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5a/phase5a-summary.json": {
+    "original_sha256": "a6158114cd9fd66c5936ab6a6da56cd58d865aefda673006ecdaaced7d017814",
+    "portable_sha256": "cca08594a348d809376a696aedf744a2bfb1bdbfc3ba344a1215b9c179de4422",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/ablation-results.csv": {
+    "original_sha256": "7522e20cc47ed6ec9b6c6bafd436920aa08d334041ae4b7082399d352118c9de",
+    "portable_sha256": "dc2b98fd76eb485b50cb35d9b3fd943637d8f2d0e7d2c752c3bd1374673d7f75",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/exact/eval-0a30c8ed8874b548cc33.json": {
+    "original_sha256": "23cd79ae68175d85d75b0429efba0e10ee45f8dc96a0b6166909fa57859497ca",
+    "portable_sha256": "7ad6e9751b4b86cec21e21424e36a5cf69fd5f8bd3db17671112a8bb976959e2",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/exact/eval-0bceda1e67f47cd50fab.json": {
+    "original_sha256": "9aaf6971969c977fca387807e3839cdf334ecb33e26085bfd366b1733eb54444",
+    "portable_sha256": "82c2e3c274fa1a311fea3bce0b57c53e1b55fe7ce8d4b65f6c2d59da16459208",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/exact/eval-13b29c6fa3e7aae2dd9f.json": {
+    "original_sha256": "621b9337ab15ed1a6d2af902939176aa0d75cc8dba50fc5812bddbc849d750df",
+    "portable_sha256": "888bfec6b813300633efecb86c858993662e4c35882dd4b1029473ff6262722e",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/exact/eval-15c7898646608210b4eb.json": {
+    "original_sha256": "c6d8788ab84f39b593d980c66fa5e8634650f71f128d6b2e8de9afc3ade2d97b",
+    "portable_sha256": "b9044f335902a0aadba4582dec0f32eaf54e99dad7f869d1d54d360078c490f1",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/exact/eval-1995406b0a2ffb488852.json": {
+    "original_sha256": "1c14f569ad329ce1aa761541ead6f29ba83b5cae40f2830d7a74ad79e66d3e72",
+    "portable_sha256": "ea66036bf05c85a42db52b0cc1fa96276592211cd376c1bd1171f7f4a2a0820c",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/exact/eval-1f5749ac723c55d2d776.json": {
+    "original_sha256": "a6ec0eb390698c665bd73c6463674e0540f4eb073beedf72b3bba6254fd6837f",
+    "portable_sha256": "5522deac8e3be128b4ef26d04ce0a8025b8d8a237d84cbd313c0c245484350f5",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/exact/eval-2054e8bf8cf2fde157f5.json": {
+    "original_sha256": "d8c7b491ebf5f051b2ca8b2ec20478548a5f8cf2206438fa3b6201d82e86b90a",
+    "portable_sha256": "6f7389038ea6176618601665ee2735bd828052516ab1c85a70b88e9831b12861",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/exact/eval-29465ac33c68f3b660e7.json": {
+    "original_sha256": "5c4822a74b52273cc26f37ec19fb4d89a04c2a9dccdd4a5d14e0e9aa917f71ba",
+    "portable_sha256": "8685b9dbedfd522ddfa6a3a1b33d3c24d89fc94ef9af37bf4eaaa29eff0cd5f9",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/exact/eval-2b82b336da5331a44701.json": {
+    "original_sha256": "1e3c7a48a1fabd665292677a26e4c42f57e5609cf2a947eb9330b7e423e41fba",
+    "portable_sha256": "3661b1c925bacc11b67166b8a4fa3ac1476c45367876969e9bfe881ea3f6ee4e",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/exact/eval-35030abcd1407184e183.json": {
+    "original_sha256": "a4e812693c4434a6281c8434d66def64070c057f9455588c84b60e6e4618c0c0",
+    "portable_sha256": "7fc79cd6d184fed176804b440e8099c106745a07b72ca45e3dd545e576dd451c",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/exact/eval-38860315632a85306cd2.json": {
+    "original_sha256": "b0824c5a1d5ea94cff4623edcc13e2838f008c21070778c150c7a8face9922bc",
+    "portable_sha256": "6b082d0879d4cf08d050a209d7d7513cd7bd56c5829d218dc6b9f27e133cbd8b",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/exact/eval-44368be7510b8bfab42d.json": {
+    "original_sha256": "9fe155f480a28ddd758e754427ecccef28777dcf46835ccadade3945f71b5275",
+    "portable_sha256": "f30bb1a685cc374503d6197392103ae3759539bb1b1625d494ec17e6cd7af08d",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/exact/eval-515aaaf5d157ef700019.json": {
+    "original_sha256": "2e8600450eea31fb348197a60e288a1a7bda2d6e310b866bb643eed1ba31f322",
+    "portable_sha256": "dc59abeff81ae2723c45705e2abe0a26c0a8e0e3d99b2141a324ce4f0108797f",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/exact/eval-51b942674d46bf420e6c.json": {
+    "original_sha256": "44f2bd98041bde200b9dc68484cc75a01701f98233e6de4717fb63a5bc440d9c",
+    "portable_sha256": "981193409e2a1b8acdbe30f343936ccb67859380eed27abcc0ea591703e352aa",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/exact/eval-54a445664df60cf6e96d.json": {
+    "original_sha256": "a209a3ba93cb4de98f9e8a5af8fb2168899a15118faef6f622121bbff7e5054a",
+    "portable_sha256": "a4528251d273fa77fc2cf204ff2d6889a725ccbe28f427cec0d4c43674ba191b",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/exact/eval-5c6c0da9d6acfad73cfb.json": {
+    "original_sha256": "ad4fa46e0918f7f0b0ae33fa49d4134584ad45774f2d0dbd4828d318dccd62c3",
+    "portable_sha256": "e126d0d25d64ff8437dc12aa4538b75c19ab534fbeb7e2af0ded4bdd89ab5931",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/exact/eval-5ebac2cc7bfdbc503584.json": {
+    "original_sha256": "cb397d1a819b156600bc7db3946fe36fa7fcc9101a0e08aa5fa09cc8f2f9e8b5",
+    "portable_sha256": "ce75254ba347b21680a6fda24d97b269eea85b53189f3b620dfb57691569abe7",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/exact/eval-61435e976362e4e5f65e.json": {
+    "original_sha256": "a7d990898ebebb955adf0cb692eb007bb403afeadb33df40a02f801dfcefa1f0",
+    "portable_sha256": "019ff86c5c858ee7257dd0d6afe788569d584da9e69b736e3e8f17a61bb3f0d7",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/exact/eval-68943b464ebfd5b695aa.json": {
+    "original_sha256": "db7b7980d49b57141ce0ae192b8293eb91fac5e81daf046bb80bf70ed9b7a2b1",
+    "portable_sha256": "a64f3be600cfb447bf934b5dc64e9e3f06f307d518c9f0d0c9a4db4f9fcd7b84",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/exact/eval-6af41534ddb2653f0487.json": {
+    "original_sha256": "53171df4ff5f37c3425f4273fcc23cb07c5830745920dc50de13ca8319671287",
+    "portable_sha256": "69a63a164894ab995d4fe4a222925fd56013943a81e297d8e04117f85930d92e",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/exact/eval-6c6db2b880739334c158.json": {
+    "original_sha256": "d9b6158fa806f7e8c7e2b35bf6e85dc4ab038135eee71a80f80cece6132e5e44",
+    "portable_sha256": "d48d9e4994f4047926ba603a9661057dfedd6f4c08ae9670471dc18325417659",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/exact/eval-70f696abcb4175881ef3.json": {
+    "original_sha256": "3b0e3e72c3abc1b46b172668d29887ad37f8827dc43a2043169ab93178c66b83",
+    "portable_sha256": "b33f9a7e3c4a18ae159af6ec46fbeeb4b53e8d9ff660f7e3d7ffee6915bbea21",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/exact/eval-79257b4e10ca958499ef.json": {
+    "original_sha256": "5e30793c5e235dbdaa0844eecec7fb0d20637b30e4a379848108ea62d202d96b",
+    "portable_sha256": "76a95d7de3811f4090423ed78bf02111961ff8c155bf3794f40e388840931626",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/exact/eval-818589e274b32d0509a2.json": {
+    "original_sha256": "6605c682c0f3fa67c37460cf3f431165cd247646de907acabf761f1a1c33ff8e",
+    "portable_sha256": "52781beb5fec82b8f45106d7809c3d409347a954ad06d13a9d927fb73b5d53a4",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/exact/eval-8470985feea7cb238201.json": {
+    "original_sha256": "f85c5a84573e7acb5cafe99b47542af6f105ebd6a6e218534175f71161674470",
+    "portable_sha256": "1382262ed0af6466cae16289f4c1641373f72928285e3c1dfc20b79f4f62d980",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/exact/eval-86853b2db0ff6b7b270d.json": {
+    "original_sha256": "2505e581fd6a81167ee10f44f734d969b5171ec6592024d940342f40e8d12e11",
+    "portable_sha256": "34272659c8efd1cb9a06a5714f4cc064856e55cf780427a757190e50d012e7b2",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/exact/eval-86a1622a500377491ed5.json": {
+    "original_sha256": "2a6130ca0f8d6ec3399dc8b7a1f05cfc9b650e62d3104a96c3f248cff23531d5",
+    "portable_sha256": "efe76f9c822c243ab32416377fecc50d4f0eb8c0c94a58138277974a827fa4ab",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/exact/eval-8d084cec8945fda5e313.json": {
+    "original_sha256": "3036ee8e296d4b75d42c87898fab56b8746633d35c9afd0ba1b91b73a68d2b7d",
+    "portable_sha256": "3e32aca218fd1e5431ade177532bf33cf5d086b529cb7831176af5f4535cd3a1",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/exact/eval-9a6669477e1cc2d18217.json": {
+    "original_sha256": "863874828cbb2ee4c22ab207bd4f0bc50eb4551298fe4b83ba52a8ed3114c99c",
+    "portable_sha256": "8ac4e1372b4babc3b67f701ac0ca03ab50fb73f067d26faef337200a9a3d7c94",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/exact/eval-9e22de5bebfcc02e66c7.json": {
+    "original_sha256": "cacbdff6627b8351a88e54a66f8aa00900f9a35375069400aa36ae8611a69128",
+    "portable_sha256": "a903ce1e428d92a9f2b2b2303b59dd85e9dfbc3c6d3e61b5156c9d5e0029335a",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/exact/eval-a1f2660279f69a1c341f.json": {
+    "original_sha256": "d5e7b9a1f22d05becbee5235a4073703157a51ce4cc11e35182d4ff5e7cb9757",
+    "portable_sha256": "ce06d6b2af5d6f92022a4d6129fb470f38091717730b2f324d226a72948b3c16",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/exact/eval-a2993936550469483531.json": {
+    "original_sha256": "0bf675c6c1a010ba4f8b756f7b66baf4edca3c93cfd3cbaf2f9614e7077fb84e",
+    "portable_sha256": "ebd87c35f266a8177c81eccc0f6ba6a1d37af4b532d749b5e2a25e22a624d21f",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/exact/eval-a8587b7c996f2eeb5415.json": {
+    "original_sha256": "1cd2218215e021fd9890a2cd7b85308f5a7434e9a39682f8e48de684ee2262d2",
+    "portable_sha256": "a4fbe4ac3041bfa7a10a98e154d2730e554e8d1cd7f5f1a46d1770b64cce4941",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/exact/eval-ab6b548f14ef281d1961.json": {
+    "original_sha256": "5d73a7bc41c52ea914ee42cca8b5ac0000abf12a115b4a8f4c8c51966390f69a",
+    "portable_sha256": "e09f253fe076727adb6b935e884ce2ba91d3bfa73d3cbf75c20e0e8af5cf2ca8",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/exact/eval-b8b5cc71f2082c1f5e1b.json": {
+    "original_sha256": "fe81762ec9e255cbdc4e9457b92beb0a7d6c30fc4d8dec2a764275c6bdccc0ed",
+    "portable_sha256": "76e699da0ae86f7b1bc588d9b2a47ff2de4e9173475ee9699076c14771ed75ee",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/exact/eval-c0a8eb414349bce753ed.json": {
+    "original_sha256": "467eb0d2660a19c23c96092c870f960f664f81caa1838a36668b9b4982eef159",
+    "portable_sha256": "0941842d3abdbdbadf0dcb7f155ad0fc44c63e9b269608a367e33e17bac09952",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/exact/eval-ca637f355e1cf339bb11.json": {
+    "original_sha256": "5820d778d1af7928604301690ecfe092b22f2c81efc81b0ecd6114d335741993",
+    "portable_sha256": "1917ef07fbedeffd0c1a650fe43bb52a966e1069ea0c902ee0afae6ee97d06a6",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/exact/eval-d1aed51b03968e434941.json": {
+    "original_sha256": "74747f7d71a7d75731b53f0d41fe3154ba6c990dcade8102dcab3f1094a70d5e",
+    "portable_sha256": "a73c3fd90ca5db1fa311f3bdefeb9b6e590d9249a29fcef820f2b522a2862df4",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/exact/eval-df50a94056475a53d261.json": {
+    "original_sha256": "d84e8a63cb70fdf87ee2582fa0dd2a41de1123f884e64bfd521cd95fd3b23f7b",
+    "portable_sha256": "6076dc2d8ced18e82f453aeccf9604e425f09af46975b27ae1241dd5584588fe",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/exact/eval-e4086e37b5ebc5963064.json": {
+    "original_sha256": "d7671a63beaf369afb916b50288a92ba746689152a90348afdc2894d04251277",
+    "portable_sha256": "345cb9418cc99ee9e2add0f3853a6a05d7145cb6696c3bddd771760921acd99c",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/exact/eval-e4460ae37ba710580886.json": {
+    "original_sha256": "8324778f3c680bff2a1bdf40d25a9ee5d2d0a0577cba881f0e8841b739973f86",
+    "portable_sha256": "8c995389a854f65ea49de289d99689024e439de40f976bec221b052fa721e350",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/exact/eval-e99f2fd82cd0fe50b8d8.json": {
+    "original_sha256": "67d99b63d60e32dbd0f65688edf1f2b5ec81bd55786763fbab0c4e05c57f5bad",
+    "portable_sha256": "3624d9673c39cb7c729ea0e9ccb3ae94410f2f524a9e02555630e10ff302bd0c",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/exact/eval-f470201e8ebefe5df4ff.json": {
+    "original_sha256": "9e6b6ea487f82d5d5f1598411cdc446fd0fda63733a220f8c6012c6abedee155",
+    "portable_sha256": "9cf595645dba0cfa7b0232b893d83cbed7e8dd3e336839d2d765f26e1c949db7",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/exact/eval-f5b6333b00a2653fe3fb.json": {
+    "original_sha256": "54e3bbbb491e66e8e3842f8fc3a5bca4e510e83710bc958d86afce3e13f6512a",
+    "portable_sha256": "079f7deebf2f97a968b1935c48f6bef90eaaf440be1cc1bea0b7bc4d1610459a",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/exact/eval-f824820805c5624c355a.json": {
+    "original_sha256": "0ddb880b15ab33c4469a149c3c3b2b84b0d4abfe9b6756e94cbbd38ecbbded9f",
+    "portable_sha256": "c4133a09cbd03bd0693a05763d960c2750d5560ca9c86b9c8190adfad7fc90b4",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/order-shuffled/eval-15c7898646608210b4eb-shuffled.json": {
+    "original_sha256": "a5959e51aaffbb735b9e22a5c08205c6f3e2815a6695f597d697aae2cca53f44",
+    "portable_sha256": "6907e5b502a07ae54909c6315fdbf6b84a44e7e5a5b09b96f41baebd4440ffc7",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/order-shuffled/eval-1f5749ac723c55d2d776-shuffled.json": {
+    "original_sha256": "73c2a2e093a7efdcf7cc6f29f37915f7a052fc2dea2fbf2e3b335f31978ec0a5",
+    "portable_sha256": "b7da02d1d3c4df86c36b6f4d895b6d756badf19b08b25267cdb853eaeef557ed",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/order-shuffled/eval-2054e8bf8cf2fde157f5-shuffled.json": {
+    "original_sha256": "75fbb22bc2ffce74ff870d32ca82802f0c3a10e4c4ab0b6bb3ccd9a523a4ad39",
+    "portable_sha256": "b4da1ec8a07d670bde84e89471616c12f861aef6323b3deefd240b08f0423ae1",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/order-shuffled/eval-29465ac33c68f3b660e7-shuffled.json": {
+    "original_sha256": "112e0dca40ec94990a82903ef45de90a94d64e29555469813966b51b59da0b3f",
+    "portable_sha256": "faa81c9be3e5f65baeb75d810caf1b6cdaf495262828604000ea665ceabbdae8",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/order-shuffled/eval-38860315632a85306cd2-shuffled.json": {
+    "original_sha256": "fe0135e33f808d02420406ce05bea976403e15f6477a71d7331cb672b07746e4",
+    "portable_sha256": "aa41f693c78087d0ab7df2f38c6dbdf11b0b3851d43db22d34223466d273ccd3",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/order-shuffled/eval-54a445664df60cf6e96d-shuffled.json": {
+    "original_sha256": "327600bdc50edaf3091dd7f0b3ecf21272ff21d1d9ab7e8cae1018372b03cc45",
+    "portable_sha256": "8958d853016c394f78dd9ded691924d91b3d6104ca660276569c34dc169a258c",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/order-shuffled/eval-5ebac2cc7bfdbc503584-shuffled.json": {
+    "original_sha256": "ce2abb385a3fe48506ba35501fc76c1b554992cb31e7d1f0036e42173e5fdb61",
+    "portable_sha256": "8f5bb153e83fb6c92f5dc03862871d57c725cfa62c0e7406a7b5c73b121a8489",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/order-shuffled/eval-68943b464ebfd5b695aa-shuffled.json": {
+    "original_sha256": "332f47134da37c9df4d5d7bbe8b4bc80b5af6c3b2a3c7a3246f6eb0f858ff009",
+    "portable_sha256": "6336066aa704107fbf960c8238033627458c1241e6e01f9ee2e3012a23dd0053",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/order-shuffled/eval-6af41534ddb2653f0487-shuffled.json": {
+    "original_sha256": "6e8007b455ea0c547b9fd89651291323780e3b4f64c4bd49fa26f327fb425808",
+    "portable_sha256": "1f5ee9cfae0b4b9890727a05d02d3857519903f4eafab5cb4ba68f02583b8e8c",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/order-shuffled/eval-818589e274b32d0509a2-shuffled.json": {
+    "original_sha256": "69dcaacf78e8d107118ae911c120bc42164ed764ccf4e57f352b42a77cd91ddf",
+    "portable_sha256": "b892131f84982f67c278413035a1790abef35ceddf2df3a20c4e408045bcb2c8",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/order-shuffled/eval-86a1622a500377491ed5-shuffled.json": {
+    "original_sha256": "b9bf49b2a3dc94b2fc7deb60ef8c98a2f8e45a07626c80ec48e6cb64933b3f75",
+    "portable_sha256": "968f663f162cb682a1d28e74cbd0c37e58a53d44182fbfbe7e6f6cfac3d84211",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/order-shuffled/eval-8d084cec8945fda5e313-shuffled.json": {
+    "original_sha256": "c8cfb4be1ba97bfedbaa5f4cca1dc3d6c37c8dba008a981a2f60fc818a931853",
+    "portable_sha256": "bb52b19fee5b26fc47dafa83097c7ebf7631e6f1200fd33ff8c0f934c5968a4c",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/order-shuffled/eval-a2993936550469483531-shuffled.json": {
+    "original_sha256": "267730dccc68c539192abc7c4e080245f468c2dbc752e641f9a3018b9c9a9321",
+    "portable_sha256": "1064b1359e74cd40c51e51b8c85ef15e4d8c3a321d65fe3acdd69a847351314b",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/order-shuffled/eval-ab6b548f14ef281d1961-shuffled.json": {
+    "original_sha256": "475c274c8e2db01ad8c67999d54aaf36f5277bc0ad0a695b2631ce78f7274467",
+    "portable_sha256": "ce0d79968dd913ac21f4cd9d80efc881a53fbaa0a7d1e7b4351c653329f2c87d",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/order-shuffled/eval-e4460ae37ba710580886-shuffled.json": {
+    "original_sha256": "8d8b45b4bb13de4c017076632d34bb9c81425f4d446ed35c51ea892a63f12b84",
+    "portable_sha256": "f423a29f2ecd5231dda92805882cd742a7609c7c1d7d82b2a2589f6668d2a5ae",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/size_generalization/eval-0a30c8ed8874b548cc33.json": {
+    "original_sha256": "417d29d8720744c6da8602f9f81190319ad8c73f6d1df25e0577c366033a8f95",
+    "portable_sha256": "093c2aa531db8120cdc22db6656945d99bf905ebef71494fa38927ef3d27cd93",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/size_generalization/eval-0bceda1e67f47cd50fab.json": {
+    "original_sha256": "ad0262ea191a66fc7046554345edb0c1f5e9a0d0e8aea5b9f2a29a8099cf5fe2",
+    "portable_sha256": "c39ed25c1e4717d916541e58bca405c745750c4d17ac489158547f01d40e43f5",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/size_generalization/eval-13b29c6fa3e7aae2dd9f.json": {
+    "original_sha256": "3b67ebe6d110867645f92dfe163172ce1ed7e4d988c16acd27ab772048055e2b",
+    "portable_sha256": "b7417efcdcf91331df7dba608d1ed860170a47b2d2438fc2ba78a9b0fddcfcf3",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/size_generalization/eval-15c7898646608210b4eb.json": {
+    "original_sha256": "17adce41f95411e472f8bd4b2446189f47a233ee65d3af3acc3ee52c55b65837",
+    "portable_sha256": "fa9480a523e790f5480a36913417bda0251f1fc1487c424c5332b9f9e6b53d41",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/size_generalization/eval-1995406b0a2ffb488852.json": {
+    "original_sha256": "b8f7bce37338f92d8bdf299bff3833cee78af3aa9d1f7932633aeef42e71715d",
+    "portable_sha256": "99306c551b09e966a2abab8c63142dd29912af15c0fa335f00dbee2c6c242628",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/size_generalization/eval-1f5749ac723c55d2d776.json": {
+    "original_sha256": "4a9972d258ae006a52d157e472200dd985929eb403ee1a81622db231b3072838",
+    "portable_sha256": "a9c139a056c29ace688a567a54a17fed5e19de3c2314d3125a634cd513f9e76c",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/size_generalization/eval-2054e8bf8cf2fde157f5.json": {
+    "original_sha256": "40648dc2fd4bf54ae63542863c31cd549ace4bfe7ebc3de11f5ef85d0f1ee5d1",
+    "portable_sha256": "3720bd330f2581c20848da8adf8a2c48c143501df547e0ca7ef0f3d8070d2453",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/size_generalization/eval-29465ac33c68f3b660e7.json": {
+    "original_sha256": "cf89480a8c934b0af272c04adf1adacb33842bb7d80c3847c31d5df63a0d0f8e",
+    "portable_sha256": "423f093ef54cfc77a0661ef2d454674f76d6a6d14c296f23e1802611ce042449",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/size_generalization/eval-2b82b336da5331a44701.json": {
+    "original_sha256": "93c4b0748f72539a7b62a3c9a5d1ba8608edb2e0a99ed7ade3908f8c2dd23c29",
+    "portable_sha256": "3ce604730456ed698e13b5c32ccacbc6f11defe700072087460731451b96a1cf",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/size_generalization/eval-35030abcd1407184e183.json": {
+    "original_sha256": "b23a29a40046f76e4d62fbe8dd3ba000338889a202904428372728539dba4625",
+    "portable_sha256": "39590b515bcf38edd06b65460fa684a05a873bf7ebbeef2b0c443af0d263fea9",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/size_generalization/eval-38860315632a85306cd2.json": {
+    "original_sha256": "b1028287d4929ae614e4408588c34eff9e56e9555a7451271abab8a1f8516f00",
+    "portable_sha256": "2beb1d1d72556651c87d77f490d3c1c4c3a1e55a6e1be05872fc7958b4bf0352",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/size_generalization/eval-44368be7510b8bfab42d.json": {
+    "original_sha256": "f68bb359a9dd6f8f579c556c3fdd9b14d75ff1c679e18dd7493bd147f5e8a5bd",
+    "portable_sha256": "5be7da04250ac2c896ec5b52e405697b296e3d6efdc314b1e6ec96e8aad69ecc",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/size_generalization/eval-515aaaf5d157ef700019.json": {
+    "original_sha256": "e90ca2b6920135b5017688723842dbfa444f0570a87dfff1184510e91c82efd1",
+    "portable_sha256": "4f025d542e48917930c923999f27a4f5ec0ba7137b28e84548f5e00cff60859b",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/size_generalization/eval-51b942674d46bf420e6c.json": {
+    "original_sha256": "3d91406833b43dede7ae44473e3c6dce712ce1954384e89fc8355dec1159c4f3",
+    "portable_sha256": "0c98a232995241af1dab1f5412476fb4b79876230ba044d327a5f704da32ddd7",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/size_generalization/eval-54a445664df60cf6e96d.json": {
+    "original_sha256": "e3b8b0436cc8a7e4bd4031d3eda38fbcb4ec06d8182a8614b26d9028b4d1f16f",
+    "portable_sha256": "91a04afa19ff5d0376b9820351be432aa9dc8d02144441dbed6e851c07e9c1fe",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/size_generalization/eval-5c6c0da9d6acfad73cfb.json": {
+    "original_sha256": "421c80f7ede1476239d38dff418cf80cc089390269692159e7b426dd0fa81426",
+    "portable_sha256": "fb1d8beee9bf466484f9f3d654885cb47b87ff3c8e8b64155dda89cb77309ec4",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/size_generalization/eval-5ebac2cc7bfdbc503584.json": {
+    "original_sha256": "45a6c1f0c037f0c29ca63721d6ddd6d155a12747f1a59c43cd8280f8e3e7d935",
+    "portable_sha256": "d5b7f5988b8ff2eb6e44a4a5fbd889723394b241c20103b0d25a72844d6bb77b",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/size_generalization/eval-61435e976362e4e5f65e.json": {
+    "original_sha256": "909f80a42955037a739361a764e19981b6e90f089ded633a531c936b12416b60",
+    "portable_sha256": "86b6944fc1940d296a33345b43e344098db067a05d05118fa32f1dde3d0d03a6",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/size_generalization/eval-68943b464ebfd5b695aa.json": {
+    "original_sha256": "3c14267e30c32ca6cd22668403a65059499b1adebd3803b325e9ccffb0bb2ecc",
+    "portable_sha256": "7d4ebb33867c48682c4797b24f104b01660a168b5ab40ab70b8748894fb28b51",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/size_generalization/eval-6af41534ddb2653f0487.json": {
+    "original_sha256": "071e4ff78b6f8982fd4ed1a2a06417c39863a0a8e3fded60c93e23f91c58dc1a",
+    "portable_sha256": "0d73470d49efee77392e03a874729be06acffedecce090ece6d8c4cddc8c7186",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/size_generalization/eval-6c6db2b880739334c158.json": {
+    "original_sha256": "74064b712eda0eb504ff3c953ba75c5f628aafaab39ae823618f38b3a91c503a",
+    "portable_sha256": "c197655c6eeac1074ad5bdbd0eb908a447af53869aa95c5a163408c64dd91ca8",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/size_generalization/eval-70f696abcb4175881ef3.json": {
+    "original_sha256": "239fe67a21dc84b89e05ce172f26fd9128131acbcd51f0548e8e7f36749217d6",
+    "portable_sha256": "50588c18d04fa9911d56ca060fca11602ae552d812e2539be6aeba0231615ca8",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/size_generalization/eval-79257b4e10ca958499ef.json": {
+    "original_sha256": "090246be2000d843cff7ca062ec09251350480151caebab527ca1dff2f3cb9c3",
+    "portable_sha256": "e741b05a3d220cc4c0fec76032d2b112fd4b37bfd0aeb7fb7afdef40491b7383",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/size_generalization/eval-818589e274b32d0509a2.json": {
+    "original_sha256": "f1e65aecc99575cd951ac2ca5440fadb7c4fccf2fa4af968e03f3829a8368de6",
+    "portable_sha256": "d96fde607fa51e2956303d6bea01d20ccebbf3e80bcf1496a5cf81d3ae54d65c",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/size_generalization/eval-8470985feea7cb238201.json": {
+    "original_sha256": "23b666ddf1db9284cc95c9c442139afbb0b466fb6272774190413b5b45a0fdef",
+    "portable_sha256": "beeadfc7e41e94ec529d741df7478c4f5138def4896dbb3272bd0a664e43cb22",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/size_generalization/eval-86853b2db0ff6b7b270d.json": {
+    "original_sha256": "cdc3155334af367f01e6021023317ecdc16b17641f41f70f495b4fe483177449",
+    "portable_sha256": "902be2a89ee554171ca3d4e3ad1de96228166774eff264533a1bc00203741486",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/size_generalization/eval-86a1622a500377491ed5.json": {
+    "original_sha256": "6dc490ed99c0177bb58e61d3987f53c7d239d28f3c8574d135277284290463f7",
+    "portable_sha256": "c0a8135231bf1bd87a331860bc84db08b1daeeb88f78f88da72f4f531d138716",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/size_generalization/eval-8d084cec8945fda5e313.json": {
+    "original_sha256": "2b2aa7559efa3a888928563458cda90bf01db94167528405001a219c0e3c851a",
+    "portable_sha256": "f3d5e98b39183121275b55218312f66e6a232e2ba6a2464ee73d2e9db72bf722",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/size_generalization/eval-9a6669477e1cc2d18217.json": {
+    "original_sha256": "c5f8722d248358ca9fdd9bf23f3d6f126948716e36e1af447777695479d1c21c",
+    "portable_sha256": "40c99ffd8fde5a9752019ffc050b219883761b4dac50fadc9ef9f0386569d049",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/size_generalization/eval-9e22de5bebfcc02e66c7.json": {
+    "original_sha256": "52c83b98e4da8bfdcada96a1782c24fcf51b193eaefe16e1e88c33793b807c70",
+    "portable_sha256": "959e29108d153adc07e2a1a424b5896123701469d9689991826e0db35ab18a4a",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/size_generalization/eval-a1f2660279f69a1c341f.json": {
+    "original_sha256": "42bd49b6431932c066216988e02880975ee43a25d0015bad1ca4ad7cf4205418",
+    "portable_sha256": "9cdee31c763b699966ee3bfa20ecd795d490ea692c2a87a5c2eaea400c59f97b",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/size_generalization/eval-a2993936550469483531.json": {
+    "original_sha256": "8c89490b32d6958740cfa03bcc10073a22e4f4d6cf85edbdda8c87064ad58475",
+    "portable_sha256": "9b264765e8b1389f4660a289e918efaaac45185a58baa760d314c5e15bb1cf99",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/size_generalization/eval-a8587b7c996f2eeb5415.json": {
+    "original_sha256": "821f52fc8807c15da5cb9da8f910d526182ca9ff8ec1e7a8eb7d439420ac30b0",
+    "portable_sha256": "c308ec9f20aad71cf36014cf42c2238d7dd889f579a7c6174eabc29dea6a6b34",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/size_generalization/eval-ab6b548f14ef281d1961.json": {
+    "original_sha256": "f74c4f3bb947c1f8916fbf30e5163dd90d198331e9ce0907ec9c8ff8227b004d",
+    "portable_sha256": "df631ee313397e851011462430af88f686e031e8b5bf58ab38719bfa2f1d7ed5",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/size_generalization/eval-b8b5cc71f2082c1f5e1b.json": {
+    "original_sha256": "1f56f369ea4719325c4d008277d7d458ed350ba8384eb42b0e94da39fca37c62",
+    "portable_sha256": "07dc9fa2dc5fca9642fabaf3d4d77bc11ba3d652d6582a854da8e6ae081fa4a1",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/size_generalization/eval-c0a8eb414349bce753ed.json": {
+    "original_sha256": "dcfd87e082309929fc2b792c1314a9a3e123f51f98f9900e066a6fd657cf8fee",
+    "portable_sha256": "9ed32d1884bc2abff1d5ce5fa34dbfb7eab0c30b7505b0a90fd3b709bc3c2bf7",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/size_generalization/eval-ca637f355e1cf339bb11.json": {
+    "original_sha256": "a175b05d0f13217d3943b06d9730270e827d235392ec9bd71b5d57f347d25d94",
+    "portable_sha256": "b26438f0431bb71b090385be928f162265ad3f3ff7744d0c810ddd69eef75c70",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/size_generalization/eval-d1aed51b03968e434941.json": {
+    "original_sha256": "ae5e86856312ab5279da6db18e61299a5172094558c4174e340dcbbfbde1173e",
+    "portable_sha256": "b29425304c8d36c7ebd0153c25cf2fba6833fe29e063926da86ab1244a1bbe2c",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/size_generalization/eval-df50a94056475a53d261.json": {
+    "original_sha256": "d261ad686929a42b24da4951a5f0dd9df54a86262bdac26a9285b7b30318b294",
+    "portable_sha256": "917cc96c5f2451884db5b38d5525aa2f674e70c56c00ba8f1e1fffe1b9978fef",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/size_generalization/eval-e4086e37b5ebc5963064.json": {
+    "original_sha256": "b053820ebe57cae3586338dfcde2cf42df62ea125dc40130fd66e2e3c28b560b",
+    "portable_sha256": "d541a8b9f625278bf10b69b5e6267468026371c344972da1c4d25f4daccad640",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/size_generalization/eval-e4460ae37ba710580886.json": {
+    "original_sha256": "5bc718cba163838aac1066ba6c25378cb354dfec850b961063eab8ce299054d6",
+    "portable_sha256": "17a44fcbd88e5375ba90eecdf23cf446a89f61cfc8c91e5b0ae806d6539e9831",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/size_generalization/eval-e99f2fd82cd0fe50b8d8.json": {
+    "original_sha256": "e31cf555ea0fb94fcbaffe3d44f195816b26523b027f71268e2ec405c3b6288b",
+    "portable_sha256": "56898f939e7bb3b56c0dbc831417aa113389a454073717e4cd31408e308738ec",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/size_generalization/eval-f470201e8ebefe5df4ff.json": {
+    "original_sha256": "0345d4d31c9297fe7bacccdbeab549b2c9d2b825f0c50affa3a9304cf834a846",
+    "portable_sha256": "e1f4bcafec7e13b602eca697ee6e6148e7c605dce8f85f50d0942b2aa852a71d",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/size_generalization/eval-f5b6333b00a2653fe3fb.json": {
+    "original_sha256": "a16e353e84940567f8e5161c8ac37f7066d20b7ebafd75a031a60755ac54cd97",
+    "portable_sha256": "66868782ea639afa0d4a417e2d10b98dcd839872f12f7a04d8e70af824efbabf",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/size_generalization/eval-f824820805c5624c355a.json": {
+    "original_sha256": "a04d5a2ff10f49e78cc95b74221c222190c7dcb4ef548ee36b4ef32d5432e735",
+    "portable_sha256": "647483fc61df83ff65f829763ee701dd8b4b4de048bbb821627f9a4a60de5fe1",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/snap/eval-0a30c8ed8874b548cc33.json": {
+    "original_sha256": "c884f41aabf7a3ee11d0e54c7798e11b164a0950f39e9763af56d08f4d12e557",
+    "portable_sha256": "4ab9d3c806fa93e945facb681ea0e9004ecdd744b686349e82158ca5d5b68fc4",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/snap/eval-0bceda1e67f47cd50fab.json": {
+    "original_sha256": "9f843e83f521f1e3efa0733311438d53e079bfb9e7b3e4dd0321cd57349aefb7",
+    "portable_sha256": "3e9a4d3c8d1a10a2513b75e1d6dc85eb619c469d69143ed0fd26b96dcfef43db",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/snap/eval-13b29c6fa3e7aae2dd9f.json": {
+    "original_sha256": "801e58c721fa9828dc53057797eb4b206af6722e0810e89525c01d3308ba46b9",
+    "portable_sha256": "33d163467a3aba077eff7a11d69039842ffbc65de965c4b3c9817651616bf29d",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/snap/eval-15c7898646608210b4eb.json": {
+    "original_sha256": "049747abf57e5a6e7a846da6f36cd20ca77ac29b6001bf7b5fe46bd3cd358535",
+    "portable_sha256": "3fc5c9c6f05dd63533b0a53c7ec78da5ee1e2367272e37aad0617518457d7da2",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/snap/eval-1995406b0a2ffb488852.json": {
+    "original_sha256": "9d3b32c411dd01dd1564cb60082ccf2c1b944581d7ff7e07e7889fd864d52efe",
+    "portable_sha256": "35647b8e19efe0790f037e14b4e4cffd301aad03ea109db6896325e6f06a1b7e",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/snap/eval-1f5749ac723c55d2d776.json": {
+    "original_sha256": "9620d5db1d887f097d32f7409a8a01ae4c8e84fb4221e585faaf238c7fca541c",
+    "portable_sha256": "1f657126bc8a5244e39340e917be5d79ed4031acc85681e3d14b43d3d8562a73",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/snap/eval-2054e8bf8cf2fde157f5.json": {
+    "original_sha256": "616008cf3adf9603fe7b77b203c281c37f1e1a5edf9bdb7d8fd2d68a119723dd",
+    "portable_sha256": "41c617e1876162f5ab7efd64342cb40686b834e8e0fe13a01ed0c3879e4e35f3",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/snap/eval-29465ac33c68f3b660e7.json": {
+    "original_sha256": "7011489f4320eb840a788f689540ad54fd47116ea962b776646a4666d9504dd6",
+    "portable_sha256": "9beb136a6981444aefea090f1a632269d886ce911275fd133de2fe41ebb2105d",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/snap/eval-2b82b336da5331a44701.json": {
+    "original_sha256": "711c8eb9742fb218ab77112f2f50ed7499794bb480ec5786c86c496daf01cedd",
+    "portable_sha256": "26801139810947d690767dc4b671afd7f894651d5e23558b5ad041db9046e2da",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/snap/eval-35030abcd1407184e183.json": {
+    "original_sha256": "02a39ca18efee9ea4c044c2343735e741f929098fe9885f1db36f77be8037403",
+    "portable_sha256": "4f2bc5452d6f9adb57da448c2671de2a919f9cd6e1b458776c71b1bd652ef577",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/snap/eval-38860315632a85306cd2.json": {
+    "original_sha256": "2594df24957f47334dc9d7dbb8db9b91bf9e26a5767dc068d0d1987f6bea8f83",
+    "portable_sha256": "45a4745d25159958a3ae320f093e0dd8238a9418d9706f74b2de7cedee8d5384",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/snap/eval-44368be7510b8bfab42d.json": {
+    "original_sha256": "42652628da78db5b4837da1ad9e0a7eda8421a3f5ee26b1eb63cfa3526defba2",
+    "portable_sha256": "c02a5053dab6ba0c155dfb43377a7968a0b522fb4b30d6bc10b85bc4ef32ed68",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/snap/eval-515aaaf5d157ef700019.json": {
+    "original_sha256": "8204e7c8f159e18e16da0b50a1655a0929c247b9586ae012109a46c2b69a2e6a",
+    "portable_sha256": "20871959d44841e5d190734817c8af152e9e98a93515ba146ae0434583251af4",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/snap/eval-51b942674d46bf420e6c.json": {
+    "original_sha256": "78d8c674ada0d2667a6fb06e9c917fa52753d8cf72c059e6c515fbbddbe63d09",
+    "portable_sha256": "d5ec4500995f91d17652ddebc923590da56c507b221cc7eae5dfd02b952f5ec1",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/snap/eval-54a445664df60cf6e96d.json": {
+    "original_sha256": "c0689a7fde75de2fa92275ba750d1af2d7447a4d35ae234acb1f310d2d8d2c7d",
+    "portable_sha256": "cef72bc9d284ac6186725f295d4bb01dd9f2fcbe1b149265f379a4df07451437",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/snap/eval-5c6c0da9d6acfad73cfb.json": {
+    "original_sha256": "ee75db3e18c58f1806c7189bd3db0b808540bc08d35258493c0fe43d321f5125",
+    "portable_sha256": "4008c1ba30e6939b3b5bea027d878020f3df6d48eeaf294b5545450a4e9675d4",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/snap/eval-5ebac2cc7bfdbc503584.json": {
+    "original_sha256": "0f209a2cb3c5bdf73902353eeb01933de946035cc24f4e5d97f2a7be341c2026",
+    "portable_sha256": "1f7d44989631cbef6bd33075da6be7c7ff2010b83cad2549f01eb2fc7afd75d7",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/snap/eval-61435e976362e4e5f65e.json": {
+    "original_sha256": "d68d721bd718df031495e25d7abd9af34cdccf009a1c6bec72bc623f7361556a",
+    "portable_sha256": "fcd2ebffbebd337d0dbc94f4b62089867d87e6d8c77457a4e4cf39e646b91b94",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/snap/eval-68943b464ebfd5b695aa.json": {
+    "original_sha256": "adcea4dc6afb2e605272a654a928b2cd1a8a782958e8810acf33993d38c991be",
+    "portable_sha256": "10e9b11708ab9024fa7a43df8a3680f7e73a78f80f004333abc56dae76fcc5c3",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/snap/eval-6af41534ddb2653f0487.json": {
+    "original_sha256": "8a01fa284b6f5e456bcfb3f35359392ba2c77ca194841d31204a901f4d035278",
+    "portable_sha256": "7a317f7813bc21134624e90285fddb6f875d24be390385a1c9ac520665cce858",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/snap/eval-6c6db2b880739334c158.json": {
+    "original_sha256": "1492b4489887cb6ce9ca8f1f93294459bbbe0cc634b7bf681c0485f9b0da4e20",
+    "portable_sha256": "512f4870305c396337e7ef371aaa9f2eb1363ce99469421b7542802a298eff57",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/snap/eval-70f696abcb4175881ef3.json": {
+    "original_sha256": "192f9c37884c4c1ed57c45e794d0b3bbdb51413948b0509889f4d075881360cb",
+    "portable_sha256": "0df1280a0e4fd5953ca68e2558885cf2ce5d9b0272f13ccb77446953eaeaff17",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/snap/eval-79257b4e10ca958499ef.json": {
+    "original_sha256": "1a5b4e7e93fb339716e41fbd357b49e160bd951e1721ffd605497b6baad62c87",
+    "portable_sha256": "3091ee63ba6a1dd140929e5bdc073ec9bbda212cf39bde2865e59558f32a4787",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/snap/eval-818589e274b32d0509a2.json": {
+    "original_sha256": "93e0973390341c4fc72cc3178d38d297e7715390dbcb980828b0d47ca305c368",
+    "portable_sha256": "c449d7f079498fc44f0a406309311ed58e5b46ff9ea56ea67df1e175cd3afd8e",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/snap/eval-8470985feea7cb238201.json": {
+    "original_sha256": "971a33fc653769e763c2aac4e962fd9d200bff3cb86e520cc89e2338e40ef96f",
+    "portable_sha256": "f74f7bf13bbef553c136b2e7abc1a3d2e8fc2769a36a71c25d5bdc4956fee243",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/snap/eval-86853b2db0ff6b7b270d.json": {
+    "original_sha256": "2c5366d92485b3ab5517987a9df56711212b2761ab96967506fca85a19ba3913",
+    "portable_sha256": "ddc80fb2cbd50e824bc7b0f78e131ee6baf5adefee184899788a4702c2a2dddd",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/snap/eval-86a1622a500377491ed5.json": {
+    "original_sha256": "c914e5db241153e3e28b73144ef797da45ccf4df99443d1f76b6a826b3a87a08",
+    "portable_sha256": "8c9a2ca0cf3f0851a86428e60237138fdd91d8a1804885d7e7ebf5d34ecbc1e0",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/snap/eval-8d084cec8945fda5e313.json": {
+    "original_sha256": "8cd8fb5249720c7369d9e0728cd8fa0338d03bbec43e736c6b638c790709219f",
+    "portable_sha256": "cd6b9ea0f7f69c41829b0007bf5f0284112a0eb9b4297e674a37d60ea02fe7d0",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/snap/eval-9a6669477e1cc2d18217.json": {
+    "original_sha256": "17fe5ee7cf7c519f0d384d978cd99f8c2d491e1e4e9ce83c4f2143759cc2c832",
+    "portable_sha256": "1ca199bcb2187942515898124ff1a5c970c6eba8ab4da678b4edac2e8b8bfd12",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/snap/eval-9e22de5bebfcc02e66c7.json": {
+    "original_sha256": "5f392ad3753a9b864d3b3bfed58c1ae7c254581d30785b8f5a65ead5217a0b32",
+    "portable_sha256": "f9297f9837917abc396b41f765f668e69db0341eded2aa7fa992e14bc0eb7116",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/snap/eval-a1f2660279f69a1c341f.json": {
+    "original_sha256": "99c1f3121d9ecfde810c80fceb0df5fafc95a1892cb4686520f6700192f2b6c5",
+    "portable_sha256": "67e7b1b0f3ea1d60dc063ff32020242eea6eff99e218a1a5dc0401f376606602",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/snap/eval-a2993936550469483531.json": {
+    "original_sha256": "1835e35c45a912896d8c9c802ec78256f982d96b678b69b07122521261413b11",
+    "portable_sha256": "e642d5d2f5ca838bcc9b8bef5bc68494554cf19580e8233a5b76a6beabb006a5",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/snap/eval-a8587b7c996f2eeb5415.json": {
+    "original_sha256": "bd8bdcafce99f2b9948b4986b32180105128bddf81b925e992e2a8e49497ec77",
+    "portable_sha256": "b85519edc1efc51df0b26c94306966dd9c4c82467a0fb0dc7461ccc8bb4c15ff",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/snap/eval-ab6b548f14ef281d1961.json": {
+    "original_sha256": "e96e81b97f7a47a9b78a3298d2ba6c94d566f5bf9bb2755c92da0866f44bb657",
+    "portable_sha256": "00df6c6c7316a417d744ca55cb23c11a5557afcc4486ad66dc186777e5a044ae",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/snap/eval-b8b5cc71f2082c1f5e1b.json": {
+    "original_sha256": "24df7d54c0f685f057fea1238e0c8ab8bbf30b38f91d8424f423807c8cb7fb67",
+    "portable_sha256": "d9752a3709cd19c73aea01e5c7367493bdcab9d4e1eceffd37df5911f98c932d",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/snap/eval-c0a8eb414349bce753ed.json": {
+    "original_sha256": "840e845c34c03970955b165b55bb068ae3d4af715cb92dad515f05311e479f35",
+    "portable_sha256": "bb05a901aa0b6642db4a6f8e83ec291584fde9de698184ef4cfcf6e5dcd49fcd",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/snap/eval-ca637f355e1cf339bb11.json": {
+    "original_sha256": "70758ee8839231d75366eb8beddec1d09a392ac748fa3a77e7cbc192e83acc09",
+    "portable_sha256": "9f786debf2cc062056b10a4893eeb996b9fff325cc7c6d2c02f0453e32f06b96",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/snap/eval-d1aed51b03968e434941.json": {
+    "original_sha256": "178da362e4892a7db151ab09e461813c3314bce6ac1da8601750b496510b60a6",
+    "portable_sha256": "9c132878dd0ea1fed80f9f904a1d0477a48a9775e40bfdc73aef30eaa1daef72",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/snap/eval-df50a94056475a53d261.json": {
+    "original_sha256": "1cbb7d1d3c6eea4e2db41874fefba47334dc6ad7ffd5c526e19b2f446bcf6ee9",
+    "portable_sha256": "a9cb89fb5af8f07798f31ff16ebbe97f0583337fd4542a183837b3d079a949ea",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/snap/eval-e4086e37b5ebc5963064.json": {
+    "original_sha256": "c21ef639aa477a941550475da9e34dcae289d58664fac51267d7404425ec8f96",
+    "portable_sha256": "2aa59100a9d41042a643d836ec120a1ca0c99665553f8f5c73b50bbdd53dc86d",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/snap/eval-e4460ae37ba710580886.json": {
+    "original_sha256": "bf332b56ee50346210b32126914bf7ee9db324ac944a1f43cea0336e39cb269a",
+    "portable_sha256": "3db859d37f605c65cd12e90553c63ca8327e81c02d73d704770c9032e52ce7b7",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/snap/eval-e99f2fd82cd0fe50b8d8.json": {
+    "original_sha256": "5a9ee759a4adfc120340c69adb01a93fa877c9b316c7f598e27dd498ed3e3fca",
+    "portable_sha256": "028fd67d7143134e0e9769b17bc8bd2367d126cdf6fa8a2dfa4e0bb10706756a",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/snap/eval-f470201e8ebefe5df4ff.json": {
+    "original_sha256": "a06b25de181c75e366e7249a4393abe91bbd8823fb5d2c000510029b1130c606",
+    "portable_sha256": "103cb12ea7715d6f2380329b31c29025de04181e3313e2bc691ec0fde767a684",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/snap/eval-f5b6333b00a2653fe3fb.json": {
+    "original_sha256": "eff894fe680f39c8c2c02c1bfd3c7f4d32c2eca70920351c73d17661824228d0",
+    "portable_sha256": "09830800157d114cda51afa9b3758874052640157e3d95e1d3173ed2b7512b77",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/snap/eval-f824820805c5624c355a.json": {
+    "original_sha256": "9bb5fa7e31eb39a2184245a3106b163b9b513ff8c1eb23fc3cedf59fb8cc5030",
+    "portable_sha256": "06b9de5304a219abcd0c8a3524fb461966cf8d92c4b49f14dad18f49acf38702",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/test/eval-0a30c8ed8874b548cc33.json": {
+    "original_sha256": "83c0e315337231fba12f52129ab8b6d708656559b574220fd96c525201560665",
+    "portable_sha256": "4a316a77949ba82f12f68a5017233ddef3905ff67658594a3877da1d2c9cd40b",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/test/eval-0bceda1e67f47cd50fab.json": {
+    "original_sha256": "9e89ee03199c47dd9f6ece31096a443172c73e8798fdb1fab8ff1c29c15dc717",
+    "portable_sha256": "b3ddb01d7756ebaf84572136de5fa977eaa678c53de751454b81b7ec1d8750f9",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/test/eval-13b29c6fa3e7aae2dd9f.json": {
+    "original_sha256": "48a6679ddb936f74cbf2c7856ee46bfed52b10a7b1cc5da6a65667328dc902e6",
+    "portable_sha256": "4f2c2d20d52f6ada6710c8fe44482ca84fad8dd52f70a7d455d2b0ea72b6d743",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/test/eval-15c7898646608210b4eb.json": {
+    "original_sha256": "c655c854d1d6f5277281a0e843e0da20a6c061a3d0ecb74f665acd50d98acdcf",
+    "portable_sha256": "1e7efa2f5b7a650dd8e6eee03ac2c6ae88b7570900fc4428d802f449934af944",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/test/eval-1995406b0a2ffb488852.json": {
+    "original_sha256": "b7710078c0932595f1f808532897663f822b0ae5e0cdfb3424b7f524c03102de",
+    "portable_sha256": "82e0a8f7153abf16e5d090f10983a5f0508c4619a8cfbce7d083db6e565835bd",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/test/eval-1f5749ac723c55d2d776.json": {
+    "original_sha256": "c84c94d1378a7b7d7e08fbb06e4cf3792420d00e2331628f4d26c0ff24c37e68",
+    "portable_sha256": "035a1bc0aaf2f984ebb26796e965155e35a2c136fb9d91dc5d6b6eb657327863",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/test/eval-2054e8bf8cf2fde157f5.json": {
+    "original_sha256": "7d6ab79c0cd7eb753d61db475ab0f69cfa041e2eccd9c28d37c0d85d9d8f86c1",
+    "portable_sha256": "9c7c5198ec54a630dc2cedb18fa3e52b5e1af1ff25117693afc55f157456ddf3",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/test/eval-29465ac33c68f3b660e7.json": {
+    "original_sha256": "c7713291bb36f068d42d7a178812cc1e6a4ab2aee9efd63ad56dad27b4a077a7",
+    "portable_sha256": "fd2d84b5e69b1e402e7a3b45cd5123340a743d7e18b9d5fe6a42b8e9882d1767",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/test/eval-2b82b336da5331a44701.json": {
+    "original_sha256": "f36f0d7a95f766d6ff7a0d096eb0c2f41ace204e23131e3f2d9671accda2c125",
+    "portable_sha256": "d6b1e3dd5d0d52f2384122c3bc2f19ed21665981f6a9b929783f64deef45c14d",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/test/eval-35030abcd1407184e183.json": {
+    "original_sha256": "29d19671afaec67b2b0dd6dd274ec8c1a28c9cf4712ce9564825a617e26f1628",
+    "portable_sha256": "6791ab18a439ade44cdfa35eb20d9c04cc9e16733f4208ae8836efbc52ebc2fe",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/test/eval-38860315632a85306cd2.json": {
+    "original_sha256": "204d5e4966b7a0add77542f6ab45415bb92f4ed06efcc6c4089ee7cd6247d04f",
+    "portable_sha256": "ef6155c2fb216c144a3cfa7222f7dd1cbd972367b21d5d87953695c6fb47a0a6",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/test/eval-44368be7510b8bfab42d.json": {
+    "original_sha256": "3164ea96a9f4fa13469ad237510cf922e51ded99e4c0bbdb2cb4c62367f5eac1",
+    "portable_sha256": "0a5d7abf8dbde775c5bcf7b3393ce21a2586cc257eb638220000b8c1093bb344",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/test/eval-515aaaf5d157ef700019.json": {
+    "original_sha256": "a0087689e6aedfcaadb6f7c5ea01c02e5b9d605a57e36d40ec2115a0f02233f6",
+    "portable_sha256": "ef1bbfb761702986f5aff3f6258d2422753e9812c8c96f0f4f2b03eb16f24e2f",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/test/eval-51b942674d46bf420e6c.json": {
+    "original_sha256": "e20083d572410af3069a88520436396f64a92c624ca289790d592b2239902194",
+    "portable_sha256": "d303b68c4687e919d7a1f4656eabb2f4af38da89ef440ee0950f60de57fcce1a",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/test/eval-54a445664df60cf6e96d.json": {
+    "original_sha256": "290a1465cf61d1b2a19026d5b6960d9e43e6aeee1b8c7e2573ac2f349a99c3e2",
+    "portable_sha256": "5a175a2a1ef86fb5d405daa2670ac9fc05bdce7f36e5df25d814aa09cf0c07b6",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/test/eval-5c6c0da9d6acfad73cfb.json": {
+    "original_sha256": "ebcb91a1ff1525bccec1a2d4d84ab5c34083645e6d5b8d4b9d9c0238062d848d",
+    "portable_sha256": "369198db6fb3dc9b4ac33a72090037ff86d73fdf52e66a23fe5a1f02a99fa894",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/test/eval-5ebac2cc7bfdbc503584.json": {
+    "original_sha256": "58874d1cfaf269c6f58db990e498affbed49c563c724b5d92dd98ef595f9a7bb",
+    "portable_sha256": "74d3a0f8d397c5ec7116f6fb1ab40959097848c0498c7b1cace36a6baa53f14a",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/test/eval-61435e976362e4e5f65e.json": {
+    "original_sha256": "c7d362a6aa697e765c1127e57c0ed9fe48f69108a8bc6a5316ec6cbddfac4940",
+    "portable_sha256": "f1ac8a308b7b243232f0ccacdd5b2eff2356f64fbb749a570b49aaf31cb789f4",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/test/eval-68943b464ebfd5b695aa.json": {
+    "original_sha256": "6880161e2f64a378e248fb9bdb789770c5ecc04bcf064dd060e73095accbaceb",
+    "portable_sha256": "fb9d2d12eee644c4fed11597746ccc925da998cd98126330376cb64c42044baf",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/test/eval-6af41534ddb2653f0487.json": {
+    "original_sha256": "5229163b490022aa50d827bbb199f5b1ed763beecb5a5746beac70811cf37d28",
+    "portable_sha256": "8c499325cd2a19507ce4049d59b51f7d6260340f9068f4b8c3862a48c5d66e9d",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/test/eval-6c6db2b880739334c158.json": {
+    "original_sha256": "f0b5c8bce83586e2f45b67394e96b97804f015ce9eedd3e0138858ed055bdd32",
+    "portable_sha256": "87da327aa9ae247af86d3470bf3c6df3ee38d4f4945493a601d25d5fb7dc0ca0",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/test/eval-70f696abcb4175881ef3.json": {
+    "original_sha256": "2b26c6e73f5955abf2fb578110cb850a929bd252481952b510496a9912399539",
+    "portable_sha256": "5c007c365d6cd255e230f914e4602eea743a5a7953053480cf891f6ddbbb6945",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/test/eval-79257b4e10ca958499ef.json": {
+    "original_sha256": "660ef5cd30246f49834127c7cb2319e9cac99163fd6d82ea1e488a8486ea2125",
+    "portable_sha256": "02fbf25f677f0b1d2b2cd015e177f517a8aa86f51bbf86b509893436964ce449",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/test/eval-818589e274b32d0509a2.json": {
+    "original_sha256": "80c9cc96c9f81f2298b65128c25ea67abb630d844b89eb6ab7a4d6b1c4ebae77",
+    "portable_sha256": "82c9b80e9ddf7457ea170574f47b7bbe5d3733faf25b7854bc978d7e573ba57f",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/test/eval-8470985feea7cb238201.json": {
+    "original_sha256": "662a8587a9b36d6f900ffb60e0fcee558359e9cb520a70375b72cf22f787cf0b",
+    "portable_sha256": "9494458933a70d6ece9704c1a149d6371d61dd19e01c5765639df8768bf66413",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/test/eval-86853b2db0ff6b7b270d.json": {
+    "original_sha256": "df4ce514dcc2a0acccc850bf1f8231259e34c3e98c24a820f09c80808a630516",
+    "portable_sha256": "a6a1d11522436565c4c64776e37b1bef8e938336ecfa3c31633885a88c44364b",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/test/eval-86a1622a500377491ed5.json": {
+    "original_sha256": "cf19e3ff26c9ed521747fb4a59cfde05defc224c5cb4a8c037d1f6ef7847ab77",
+    "portable_sha256": "2c2c3d61fc3e9c98f5e0a3c21ea35927cc61ed698987c4ec4b7ed3b8a4c84b60",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/test/eval-8d084cec8945fda5e313.json": {
+    "original_sha256": "e8dd789d448feaf0e5ea17a10cdebf2e19ab725f5404b7e6860fe04bfcce7a50",
+    "portable_sha256": "26f2b7f275fe626a92a4299e9adbc908b7437e6a0a6cff7b27704192a6454eeb",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/test/eval-9a6669477e1cc2d18217.json": {
+    "original_sha256": "b49dd4ca5323b8ba2131d344bd50c61827b635da5216ddad265360bd684330c0",
+    "portable_sha256": "9b1a86daa7de6304d17b663c3e7b4237876432c0f96a64c8aeb05a9c15befbf1",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/test/eval-9e22de5bebfcc02e66c7.json": {
+    "original_sha256": "6cd7cb454e095622c463c311c8c814dd6874c83acdc06e8e2091d74d18e72ab8",
+    "portable_sha256": "18a6d16b19181054c17e96cc7321c03ffc5c8485d4ceab1825cbe3905a0b390a",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/test/eval-a1f2660279f69a1c341f.json": {
+    "original_sha256": "85355ee7249dd1160cdbe03ea871803a289a72610220914d2ae7f2f22b4d35ed",
+    "portable_sha256": "915ff88b2d97b149bb4f567286f1b9b9b111c22a7eb036fa4be4b5646e7e2987",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/test/eval-a2993936550469483531.json": {
+    "original_sha256": "cad7bb837ddc9374122f590c82728656723ef27cf9a8b7d706ec916f4439ffb1",
+    "portable_sha256": "e02c6463535f8bded020a7a2943f0c02e6c10a8f355299474d89314309e92267",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/test/eval-a8587b7c996f2eeb5415.json": {
+    "original_sha256": "de3c9d052bc661432c90ef655c5fedfdf5cb89a4e7e9522f465a95ebd37a2180",
+    "portable_sha256": "ff08d68ed8c7a124e901254cbfc47c1ae1ee94af6bef2095822298561e02c962",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/test/eval-ab6b548f14ef281d1961.json": {
+    "original_sha256": "2465e3ab6729e7f62b4498622335f0c0c8daf69182086c3eb535d29efa170e7a",
+    "portable_sha256": "396080c726de9d0ab421e3abdba84df4c05f5674125297affdc6079b42162df6",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/test/eval-b8b5cc71f2082c1f5e1b.json": {
+    "original_sha256": "23fda3e024c449ea47c389c4aad4521585c5c77291e6b1c6e6872fab01f69ba6",
+    "portable_sha256": "07b9ff486c83fd9a601676b7c1c7b26151148e8bee4a02421549dcc567f78dc1",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/test/eval-c0a8eb414349bce753ed.json": {
+    "original_sha256": "c118bee9955a10342bee017ba24ee90998441feb09eceb014dfa70f601e1ae98",
+    "portable_sha256": "6daaf2a5cd866ef1942e181e0d384939dbc34b39efbbeeb931c1e8f8d65b89e7",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/test/eval-ca637f355e1cf339bb11.json": {
+    "original_sha256": "399ab36961572a045d93f1e972f0f9beaa37935ece66f48abfa3a1e944ab92bc",
+    "portable_sha256": "100e42e3cca27944d6ba99180f00afff0f3ba6e347eef6c6338705fa2f88fde5",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/test/eval-d1aed51b03968e434941.json": {
+    "original_sha256": "ce5136a0bbc1dde6207ab483a90d19f18a4fe8d8b813fbd57cdd4156e4a7d3b2",
+    "portable_sha256": "8a0159bd8bab110ed7b9d75f3f8462ea2f370068bee2e80af837d91f027be29e",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/test/eval-df50a94056475a53d261.json": {
+    "original_sha256": "5c0961f56aaf248d8cd467a978826953d23a702ded8cf1870191790163d58e0c",
+    "portable_sha256": "93db4c211a7bcf309bb786b73b02814194bf62f74c4993619dd3d00367b1c482",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/test/eval-e4086e37b5ebc5963064.json": {
+    "original_sha256": "38e6d9f19093fded5e9f9654ab676a32fe0a5e973e88fff0cfd5e13e99437022",
+    "portable_sha256": "4db47cfcdc7525e903c519d463ed5b6d847578b7c3b30e28545582b0549f9bbe",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/test/eval-e4460ae37ba710580886.json": {
+    "original_sha256": "1103701b9ca4774f40299787af96db73a00cb2d4bb4e76d94cede0dc3af166af",
+    "portable_sha256": "f46cfb1b9201ad9f723399a2b703ef7392a58e909c4b14f2df814ed093e95300",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/test/eval-e99f2fd82cd0fe50b8d8.json": {
+    "original_sha256": "8b5b7678418d261244ae9c030a39dfea353a92d34eae6773157e0c33919b8182",
+    "portable_sha256": "a9a99adb0d44a5008240f4294d2769a98d31c393403939b5d9afdecaf9cbb32f",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/test/eval-f470201e8ebefe5df4ff.json": {
+    "original_sha256": "873a7fc866178f46b42ffd016f642c5949a0a3233a3ab658713556d1392225ee",
+    "portable_sha256": "914e7b5a7a157d688615fa6af76065b302f0571e6d7cde7f724df8c5c3f2e321",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/test/eval-f5b6333b00a2653fe3fb.json": {
+    "original_sha256": "686b728d20b82be48a71c6d51128a1bfada7066bef700e5901ca24a3f6c336d2",
+    "portable_sha256": "1f4483dbd7085ad77c760de818ef2ea97abff59dd67e5c7cf517e4e4566818ab",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/test/eval-f824820805c5624c355a.json": {
+    "original_sha256": "10b2cf0a25152af994aaaac9bbbd1b96fad55bc5265957902f5db1e1fc68a492",
+    "portable_sha256": "8116cd9771b38e9c5b9edc66330dead9bda58acb0332d3d23318627dcaaab2ba",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/exact-results.csv": {
+    "original_sha256": "8cb6448b5d9da600cefff28e735cd3f7b355b7663af9030d5f0454fa34d87a7b",
+    "portable_sha256": "b9a235f17544e7c4f413b2064416646d9bd0b487b1a3e29048567cbd0f5b41c1",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/order-robustness-results.csv": {
+    "original_sha256": "04d6415585d1eadf2d36e0a80b1943c6c01ad49e12572d74a993a679cc1927db",
+    "portable_sha256": "329dcb7220526e85f926fbc076d2a69596977dd03f1f6a31cc10ed499c7a75cf",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/reward-sensitivity-results.csv": {
+    "original_sha256": "0644712656c399e618b73267a9aeeee11b060c5b927fe63ffff687a55794be63",
+    "portable_sha256": "8e9a3500dfbc47e373654476f3a035caef1ed93bb9ee8066e8d364eda82aeb85",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/size-generalization-results.csv": {
+    "original_sha256": "7f99da03d5a2abd89e17efb3d21ae65a6e857a430dc51486553c3b6118642bb3",
+    "portable_sha256": "c3472c115710407905addd6a6b488915ca20e5b07e46eac5e0179c7a5dacefb5",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/snap-results.csv": {
+    "original_sha256": "72ac1d965dd96d6806170228af5ed3c3689fb7412ba604f4a403c1b594eeaf00",
+    "portable_sha256": "3dcce15923bccb7bb9a29e7f93e656461b4a563f7a5ecd106de2a3b53f910965",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/test-results.csv": {
+    "original_sha256": "a1598ee7f2840095e40db99a340c6496e5f56d34f5214e4f7b95a8fac0828124",
+    "portable_sha256": "9d5491974ceb6f8b75795a6831015e53d07046ec4890ca6a7f5bab8badd318f2",
+    "transform": "Remove the original checkout prefix from recorded project artifact paths."
+  },
+  "results/phase5e/evaluation-groups/exact/eval-0a30c8ed8874b548cc33.json.sha256": {
+    "original_sha256": "5d63f50a0d1370560661b56563723d7230c479c6a79ce5e401e05ccd46f65a12",
+    "portable_sha256": "c8f466182a53a0d9ab43269177d4960b4e6064a140cfdf797fd39f4a62a56ab0",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/exact/eval-0bceda1e67f47cd50fab.json.sha256": {
+    "original_sha256": "d706c43ba8d9323e4b02e70fb14efe0415767f19195008925e0c73266917e59b",
+    "portable_sha256": "2348ad27ffc38cd9e4121cf2e6be926abe577556967c30c2da427f0f6bfe8b7e",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/exact/eval-13b29c6fa3e7aae2dd9f.json.sha256": {
+    "original_sha256": "2724cfc7d2e88485a0b0bf35caa056d55ca8dbd399c5884301f9f609e9f6b78a",
+    "portable_sha256": "9f066a27c4fa97ae278e6ee319bbfce77f1af224bce41813e2d17dbd4946c8cc",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/exact/eval-15c7898646608210b4eb.json.sha256": {
+    "original_sha256": "cb056036fc95315c4bfc4790a6f0bd2a73cda8700e2982aa1a99ed4132079c8e",
+    "portable_sha256": "ccfb6b1a9a4e201591d80bb0801648841dd7c9ee2cd7017adcdb56930a07c0e2",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/exact/eval-1995406b0a2ffb488852.json.sha256": {
+    "original_sha256": "df393869f5b23b424bc886de36f0601a81605c9da5831bc891c599222c576231",
+    "portable_sha256": "55f136f96cad2abae73c5f4707bb08235049af58a5ecff20d8df52cb792862be",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/exact/eval-1f5749ac723c55d2d776.json.sha256": {
+    "original_sha256": "691497e721dd77a3b5166749e2a50e463ab945e910e19714a188d4afb33d4ea0",
+    "portable_sha256": "92d40d34f480f5732ddf11abef1be8d63cc8b5dc7dfa01c5b5f13f02239029fb",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/exact/eval-2054e8bf8cf2fde157f5.json.sha256": {
+    "original_sha256": "2a26959e6d826163918ede322360e1d9e57d4d6cfaedb9e0a284fd0ece7e5cc6",
+    "portable_sha256": "508eeef0229308dba0161896ce5b86cfd7c009c616e9c8e8ab4abf57484c9b8e",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/exact/eval-29465ac33c68f3b660e7.json.sha256": {
+    "original_sha256": "054c1ff844b2cc6e4e15dfb66c8da801090ebcd045c0bf307d3c68648b39bc04",
+    "portable_sha256": "ade3367e4c313f9066c5fc0ced34bf2f560d86ff62e5eebb4aafbd6cd6161340",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/exact/eval-2b82b336da5331a44701.json.sha256": {
+    "original_sha256": "b915488cc8f6726903d8edc8629c3af8fd9b367d60758c065e56846a820ea0e6",
+    "portable_sha256": "e73ad70b4e62da009282c2a02acd303ddae2ac32d0ce1bace92b5af145ddf07a",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/exact/eval-35030abcd1407184e183.json.sha256": {
+    "original_sha256": "1ff387fe483b7808d6de802915030ab578d22905721d1dc0e4edb563973d32bb",
+    "portable_sha256": "4ac4fe08f9e1ac243c69efe2ef721a73d25fb69dcef1e24166b8e2117bfcdfa7",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/exact/eval-38860315632a85306cd2.json.sha256": {
+    "original_sha256": "57fbe99149a33d38a980af0fbaddfe0ca12a2ddb147d3330ae4dd22cde84df38",
+    "portable_sha256": "8893bbfbdcc4edbe32ecd520948216072faa4a859f19896460d048b3442ecba6",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/exact/eval-44368be7510b8bfab42d.json.sha256": {
+    "original_sha256": "e10371a6e0a5b4b3a5ed690095cebc71e12cdf78bef4033a120428f4fcded1ea",
+    "portable_sha256": "eeb42eebe1187c3dfa292dbb62a37fff180df40eaeb5854e61b1e5a6c0763758",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/exact/eval-515aaaf5d157ef700019.json.sha256": {
+    "original_sha256": "a29f67ef7ac47e3a966682a2b1390f52605ce92378b5d7f3342ba95aded69e3d",
+    "portable_sha256": "b2018abddf81a5c1770d50e3acd3fe2c68fd5c76ba362fc8863a0e53bfccdbfd",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/exact/eval-51b942674d46bf420e6c.json.sha256": {
+    "original_sha256": "0641d7b1ecf49a0f99335d92f0569509680a0bddb806913185f3a83f4902ccb6",
+    "portable_sha256": "60350cb380622f40f8cef47d4cf3231af26bfa012199297d0cbfd60763020f2d",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/exact/eval-54a445664df60cf6e96d.json.sha256": {
+    "original_sha256": "ae436b19e0dcd1b898b9ae3b16a47465f9216471c4c8ac830ea002bea7d3d592",
+    "portable_sha256": "f7471faccf214acc763f933dc13767b560c7dc0df14cf570d6e803a5ed99108b",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/exact/eval-5c6c0da9d6acfad73cfb.json.sha256": {
+    "original_sha256": "f3b7de632d91f561049e0b6ffb4f8ccea6162dcfa20dc7a4e904e1fd9d3e32ac",
+    "portable_sha256": "419a36006616b0a057c0bc3bfbd0eff59685cca4930f2a857ab6bc2c02a8130c",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/exact/eval-5ebac2cc7bfdbc503584.json.sha256": {
+    "original_sha256": "5ad49505da70f26633099a3a6f2498f69cd077334dfc54a0921fd12caebd47d7",
+    "portable_sha256": "2d01db1ee7f0c729cf76427a0cf596d1f2028ae713939af74aeaabacb0a399b9",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/exact/eval-61435e976362e4e5f65e.json.sha256": {
+    "original_sha256": "bafe80d304adfeb909433b2cd25df3a6ea81a1c2e9da558230ab907586f95a70",
+    "portable_sha256": "eab18f84ab4fcd04f2468aa2916236457ebe7cf70634d68d10264d09ff6eb826",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/exact/eval-68943b464ebfd5b695aa.json.sha256": {
+    "original_sha256": "4fd1e8037963d2c4f9d236fd3ae93f821b4aeb2bcb08760d4d505a19f8c79f2c",
+    "portable_sha256": "7521ea0324cecf9ae2c100d135c438fdd7827e6164ecb2f66d7f6bed03912438",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/exact/eval-6af41534ddb2653f0487.json.sha256": {
+    "original_sha256": "739263e02c5a58a63ac74be2abdc8d551661d5c94b4846aa6b68221a17619612",
+    "portable_sha256": "1c949a8d08ea7b0d72cee919dde339a0b253b0c23782adfc80193ab8639fcb58",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/exact/eval-6c6db2b880739334c158.json.sha256": {
+    "original_sha256": "da17f1792b770246809e09c28d8d929410f610c77dc19a17849d2ed0235e7509",
+    "portable_sha256": "fb2fac0eeb0221a05a3ef21581a5f2e515c181bcf1bf6fd4cd14dd1bc97b8362",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/exact/eval-70f696abcb4175881ef3.json.sha256": {
+    "original_sha256": "f6aa392773650d02b6e1bab04030ab99e3e2367281002744388e2b62ea95f239",
+    "portable_sha256": "18fb8cdf55b42e21b1f48b2c9bfa9c10cdf1ea83540777ce38c336c6cc5b8d6e",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/exact/eval-79257b4e10ca958499ef.json.sha256": {
+    "original_sha256": "5f73e72a51fc4ba984409d5afa60b3b367cc3640338015919f41da58f794cec9",
+    "portable_sha256": "cab94d6a74940e3a7113891c045dfb324b64ae1677694c55e8204dfe567efaee",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/exact/eval-818589e274b32d0509a2.json.sha256": {
+    "original_sha256": "72c564cef65d7f7b9ab301a44046a388d87ac927458793bae20dc12bb8b37293",
+    "portable_sha256": "a88885e212a5ade92d6271f50102e17226d95bb613482e6cb4aef3b9e3fd7279",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/exact/eval-8470985feea7cb238201.json.sha256": {
+    "original_sha256": "29f6b8befcdf068e1cac1a1a67ddfa2faa9e835ddb56db89c0e7fe37db878188",
+    "portable_sha256": "4cdd3b7bb1bc76c2b559a6c62426902e32dc14c3e93d7f4b92af9108fffcb0db",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/exact/eval-86853b2db0ff6b7b270d.json.sha256": {
+    "original_sha256": "6c44724e33f0718cff69bda666eeb071c7dece895dc4576d5dfbf1a150c2272a",
+    "portable_sha256": "75a3b95954a856f0164c7ccdc71aa9e18d164a583cb8be80cd93391a0ba3240c",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/exact/eval-86a1622a500377491ed5.json.sha256": {
+    "original_sha256": "02b19857d0a26db0a80aec0eab683d2d6ed4fdb7414ca89d3ca526173aba8a4c",
+    "portable_sha256": "492ab1dfba68c64f8987f72a08affcc1df0f8c726e4ec740fc5b8b89a5c95d1d",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/exact/eval-8d084cec8945fda5e313.json.sha256": {
+    "original_sha256": "8bbb2ace9942da1d53f9c1bc9ca8f1bf5a5d73445e5d5dad2754a1ea7035b370",
+    "portable_sha256": "a774db0b9dd4e6e2a24bbeeecb0cadd367986f07d4f3c7b692917b34e7af8db5",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/exact/eval-9a6669477e1cc2d18217.json.sha256": {
+    "original_sha256": "74152da42c669dc7a0029359634e7e9820cdbc48b239f50b81488fc884642cc8",
+    "portable_sha256": "fc2f286cdee3329f9fbf990a76b732a51e838fddf8c10fa51fca5f3aafce6f31",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/exact/eval-9e22de5bebfcc02e66c7.json.sha256": {
+    "original_sha256": "a5991ed8d942728a0605884d5cca25df1a33c0f8709f8bd5b34722f32101aa93",
+    "portable_sha256": "28aacc34698ff1687175b3f744318a502a512d2ad32a0c3880a3226a0832558b",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/exact/eval-a1f2660279f69a1c341f.json.sha256": {
+    "original_sha256": "76aed856481ddcc4e7798394ea7d41651b66916252aee75e059e6414c56985e3",
+    "portable_sha256": "8459049260b647124754d51a96394fa788b975d3f5708fc8ecabc73077ccc249",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/exact/eval-a2993936550469483531.json.sha256": {
+    "original_sha256": "510772623e7afd91d072ce5c24920dfa764a34ee624425d92c2f3610c5c92888",
+    "portable_sha256": "efe2d8b3ae756480ff0c681c84a12e7b84c9ec5577b631bdad672e5e131c9ebd",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/exact/eval-a8587b7c996f2eeb5415.json.sha256": {
+    "original_sha256": "b0935286306612476d407485fbf039d84f892790a97d7a178efa44b5b77e72f0",
+    "portable_sha256": "3baf0882a5a7c13d65d284031c3ecf5239e46aa7cc044f90a6ac4b0df1c03fc9",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/exact/eval-ab6b548f14ef281d1961.json.sha256": {
+    "original_sha256": "9b470a1650c61b361d2db5a45af2ad65516a33a4ed5fcc64d511620f018621fe",
+    "portable_sha256": "8dabf93126e4e2f158ccb9a3100194e5e95e2b16cb4995a1ade84ed267289a45",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/exact/eval-b8b5cc71f2082c1f5e1b.json.sha256": {
+    "original_sha256": "4d1a83797722ccb1f23a371b4715cb187e25f29cfe6e7dc59b19061dc7f84432",
+    "portable_sha256": "e4defba9dd8861e32d6d903406194f8a9335d137fb4b2901be23830fd1649b08",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/exact/eval-c0a8eb414349bce753ed.json.sha256": {
+    "original_sha256": "d74925f190314b511e94df1c7e6af12047c6248e37619def465bc49f3982a026",
+    "portable_sha256": "104f1962c20d971cde4daf8016343a9f9a57fb6fcbd45cb6b1eac0b8eb8d8d5a",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/exact/eval-ca637f355e1cf339bb11.json.sha256": {
+    "original_sha256": "16854533260e05981c2e07fbde009c650243499999356a0dc0c223d8e0b83365",
+    "portable_sha256": "6bfee1d23ffe3116179f320e7efabc4ad8261d48e0a05b73138c86d37fc44989",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/exact/eval-d1aed51b03968e434941.json.sha256": {
+    "original_sha256": "25b294358dbd5350067e9a15dee9b45e033acd499484ed462cf76cf8a53838c1",
+    "portable_sha256": "0cbf35d6f5241efe9115d298398e05e6f69371c8b3c40ba5c3e3581a86a3bbff",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/exact/eval-df50a94056475a53d261.json.sha256": {
+    "original_sha256": "609fd4f36b8f0bb8660d8be0e3d31b564d337686f6ce6a2d2f3a6645558cffbe",
+    "portable_sha256": "eba81b26229c8732e993f897aaa6e1c4d0d0f1f3d0386cd327cc4042f06a72b2",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/exact/eval-e4086e37b5ebc5963064.json.sha256": {
+    "original_sha256": "ef4e0f1d96432bcb8c02df2785c536c27dad969d1a39c7a9c610f3408f708eb9",
+    "portable_sha256": "9174a7afc5c5fc59dc69c4c35630882377e0bb1615846702202baee77f8076dc",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/exact/eval-e4460ae37ba710580886.json.sha256": {
+    "original_sha256": "308b8e0ded07ec3d9e6eae8b2eac004a23ed8c937c9269224585f03ddbe3bf5f",
+    "portable_sha256": "bd7dadf4bca3910e5793f6b4bccd556425ea5b5a8634a3d2decf8cb98c9fd13f",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/exact/eval-e99f2fd82cd0fe50b8d8.json.sha256": {
+    "original_sha256": "fab35e74f7d70b5f5839e257bb5a3152805d14e71e0080d2bf32bd585804a7f0",
+    "portable_sha256": "42f7be1ac36bc034d58d4626497c7623f2e3699a03a182419fa3973fc7540f4b",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/exact/eval-f470201e8ebefe5df4ff.json.sha256": {
+    "original_sha256": "4b1b0c31a1d6898fb7f23602a152b50868ada8d1eaf50788f743b7a1423fe197",
+    "portable_sha256": "dc254d062a0793f8860a196f0ad1680fa32e9d109aa3bee82d4e0a8c6347e5b3",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/exact/eval-f5b6333b00a2653fe3fb.json.sha256": {
+    "original_sha256": "53a98c846a2152356470da960bc83fb35078b76e1da6eca1f731e8669900aa37",
+    "portable_sha256": "3565f73a53fc345d0ea428ebdf58585a36eed28602fc4f144e02b7b0b7026eeb",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/exact/eval-f824820805c5624c355a.json.sha256": {
+    "original_sha256": "61a7f81945f19196d6fdf6e36cd39b8b6ad435030e977315d6173aa4a88c4b25",
+    "portable_sha256": "410a9af1de5ce6dab2a432dfa9647497856c6a8cd4749d1bccfa10154e069cb8",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/order-shuffled/eval-15c7898646608210b4eb-shuffled.json.sha256": {
+    "original_sha256": "014aa9898c7f2ef0e87fc87dfb298f5cc8b20ad7dc8e316526d8086f75ec3f29",
+    "portable_sha256": "e58e9e7477eaff7a2894830c9df0a695be24cbdb8615c519700323e4ecae4ed0",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/order-shuffled/eval-1f5749ac723c55d2d776-shuffled.json.sha256": {
+    "original_sha256": "6d5124fef45e5d187d7f19f9bde770c26aafc01d50d566937fc2ae1a25aa8dbd",
+    "portable_sha256": "551d837d4d51d7f5f8f8957b37289eebf375d54106f429d780a0f24522cc328c",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/order-shuffled/eval-2054e8bf8cf2fde157f5-shuffled.json.sha256": {
+    "original_sha256": "4925b4a6ae60156b9d63868211f666f3f6f7c545427d5e4c776ff88c870c2224",
+    "portable_sha256": "4d3d948cec4b91d88eb0885505ecdbdeb9371c60388c4599671930ad3f16fdd1",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/order-shuffled/eval-29465ac33c68f3b660e7-shuffled.json.sha256": {
+    "original_sha256": "c7e101082fd9d0908a8e1a95370c20e84cb3568d4d827cbe3a26271d3922e5fd",
+    "portable_sha256": "81138e4276c9c1afdc78bd80d5136487d88dc11e0fc2c6088850736c322581f3",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/order-shuffled/eval-38860315632a85306cd2-shuffled.json.sha256": {
+    "original_sha256": "87198f82864c7564b08ce386d89e7136db2489af958ec5fa050401df778fd506",
+    "portable_sha256": "bdafc9230014d87e94e919f2b9bbe8bce6d355fd66d74bcc360583d495200a9b",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/order-shuffled/eval-54a445664df60cf6e96d-shuffled.json.sha256": {
+    "original_sha256": "f1553079f36894452acc3e10ba4a160ad0484c5327a1264850d1fd9aea66e14c",
+    "portable_sha256": "4185af450cb6521929881261771d89191344b0eea5bedde11d3ab250b0ef48cf",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/order-shuffled/eval-5ebac2cc7bfdbc503584-shuffled.json.sha256": {
+    "original_sha256": "20427caf3bf7a3da52fafd1381d6cd58382cc495d500e930c6c0f3712cad5a70",
+    "portable_sha256": "2274e625db928fcdfab483efb44798e661046b533098fc62a7f152f378d9d416",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/order-shuffled/eval-68943b464ebfd5b695aa-shuffled.json.sha256": {
+    "original_sha256": "ea5ff92319a8e49d1164a952343948555d17b7559e28e4848dd0f31204ba8775",
+    "portable_sha256": "e5488b88aebd41e92aabde532d73793c2696811a960ccaec1a424c4cc2261211",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/order-shuffled/eval-6af41534ddb2653f0487-shuffled.json.sha256": {
+    "original_sha256": "f1e0b3f50328ae16e7363f7a228f32826e989e7a8ede5bbb31122d0c61d18870",
+    "portable_sha256": "2faa8827c07cb356b6e795e6d4cd12f80f4ffee30f6a000306cf19527975740b",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/order-shuffled/eval-818589e274b32d0509a2-shuffled.json.sha256": {
+    "original_sha256": "9252440a675e5443b57aec4d94660f811b7cb27c94b03693bf278367a5b2ae4c",
+    "portable_sha256": "e3397f25c6e9b4ccacc9cf476a0392e0e350fb8e56de5ab8a599398a0ea86ddf",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/order-shuffled/eval-86a1622a500377491ed5-shuffled.json.sha256": {
+    "original_sha256": "bbae859c73b4c4114d1746acae4a866429a87446daf7ff4141a5b2a11a61bd6d",
+    "portable_sha256": "4362d9f082d6fd0ae94a0b66ecfb52678d3192658a0ad7b2a392619adba551ae",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/order-shuffled/eval-8d084cec8945fda5e313-shuffled.json.sha256": {
+    "original_sha256": "5e2183f6e5f9731ab5aef68cd77ca90807a1b312654a0f3a709211d5da97ca2c",
+    "portable_sha256": "26184c528c64cab86687374052e54e4fd34889879d058a36e47730a86f7f4750",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/order-shuffled/eval-a2993936550469483531-shuffled.json.sha256": {
+    "original_sha256": "0b595df340e6d0c0d8a5d1df22d9c8b30c2c2ce7aa057b8f23f96f699da1e9a0",
+    "portable_sha256": "a565af6023ac49a22405795bc9cefee053d25e8bcf1bdf2f23ebc2623aa79286",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/order-shuffled/eval-ab6b548f14ef281d1961-shuffled.json.sha256": {
+    "original_sha256": "9efc5bf7ec2e4356c280b4e596e8aa14d451525a28aadad3522132214912311b",
+    "portable_sha256": "7818cdd5c0659c60d511148e61c8277a2160d54a0779bc8a6a6dd0f022bc2a79",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/order-shuffled/eval-e4460ae37ba710580886-shuffled.json.sha256": {
+    "original_sha256": "90d96f92ce70db71db6e2b6182613a90037c2c568a21c43ab6437437d1ac0997",
+    "portable_sha256": "c7a0bc177b885ce4d0ffe5b78e07becd99b89da3a85a9b28af16d929e37848e4",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/size_generalization/eval-0a30c8ed8874b548cc33.json.sha256": {
+    "original_sha256": "554fe92ac62da32fb0437f1b3474167c133b451c91cd372fb543502f701f573e",
+    "portable_sha256": "6e58824572a5aff7b31de1d945d0da88b3a7832f78c2ca9eccd90efecba4e219",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/size_generalization/eval-0bceda1e67f47cd50fab.json.sha256": {
+    "original_sha256": "6cf44a9fab96dee8ac3bea4dcb409f4dda4270fe174492d4ce29a4d6009ba836",
+    "portable_sha256": "080901be09131eafeb7fe16e7b3f35476f3242092afebe040b8c8a3c9c919aa7",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/size_generalization/eval-13b29c6fa3e7aae2dd9f.json.sha256": {
+    "original_sha256": "b54611c39aafbeaf5977732ed42b79d0845a013c96375ede5041913bf77d7fde",
+    "portable_sha256": "d163e13115eaf8309c0eb9230de21663047cba0e11c433dd7f8a2b8dd38ced15",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/size_generalization/eval-15c7898646608210b4eb.json.sha256": {
+    "original_sha256": "0c9874ae19b8672d8b67eeb5129123d43bf84424d9a4741dc289395b87a4d5eb",
+    "portable_sha256": "214a470b0e9680a38d1bf7ba762b15caa5e8f4f7a3218c5204b1d916dad7bf9a",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/size_generalization/eval-1995406b0a2ffb488852.json.sha256": {
+    "original_sha256": "650728f05107cc873fe2f3183abb32b02b20eb2c78f06c97c80bf39bcddf12e7",
+    "portable_sha256": "e96734645c37617f61602dd9853c75d0ff507e2fc6fb57a8578c784ff11207f2",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/size_generalization/eval-1f5749ac723c55d2d776.json.sha256": {
+    "original_sha256": "94451af9ab37548586c4aa3b05388885dad947487982c112d786c08ff16f2ab6",
+    "portable_sha256": "b990fd342c2f4b99c686ff2459135bb99cf537bad95ead0480b1bcf7433b4cfd",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/size_generalization/eval-2054e8bf8cf2fde157f5.json.sha256": {
+    "original_sha256": "aa457241c5f3e0c8937fbb97dd71d9cb613b6c19d1a8efa12fd2b742d6b7cf2c",
+    "portable_sha256": "d409b0cbd6b143751285c6ab01dac6cf289e971881ca3043f3853c1a104ccf53",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/size_generalization/eval-29465ac33c68f3b660e7.json.sha256": {
+    "original_sha256": "3e90d95a9546eeed1344d1b45df79d201d0f82a0257b49529774f98c32212674",
+    "portable_sha256": "1d49f64cca276feafe15b7f7bb52c41375e23c1401387fe7b3dbef34882930e2",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/size_generalization/eval-2b82b336da5331a44701.json.sha256": {
+    "original_sha256": "0dc108c6d6b9e528679a3e546d8538a0cdddedac7bf97b03b855f2118987351a",
+    "portable_sha256": "1dd380d535a66c3049cc02b805f712e252350e2d3ad788decafce38134d9bd1c",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/size_generalization/eval-35030abcd1407184e183.json.sha256": {
+    "original_sha256": "ca476adef63c7f2e9489155269c46b5e88d91f9e00743fed8c1207e5128693fb",
+    "portable_sha256": "b7ac3b96a5746febe55edb39a8bb99c17ab37a723a7ba2bbb772285532093c45",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/size_generalization/eval-38860315632a85306cd2.json.sha256": {
+    "original_sha256": "c6dc37a5bf6beda700000051f14f39e775a3861bcc1bd9574f701d4fced0d13c",
+    "portable_sha256": "f7cc53a3e5d204a20f898b7988a0efb6658700520e950b7be1f5fcd3e93a06a9",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/size_generalization/eval-44368be7510b8bfab42d.json.sha256": {
+    "original_sha256": "a78a5404b231e8e09b4f14e0247752411851863ada58de7322ff691236a08878",
+    "portable_sha256": "2a942a24d7b4191008c72679c8aaa95aaf0ad2731ad88faa0f93ba4c1e575c51",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/size_generalization/eval-515aaaf5d157ef700019.json.sha256": {
+    "original_sha256": "9ddc9f2adfcbbfc8e32be85165e24effd3d928b8e1057ece58572be447d7a8d4",
+    "portable_sha256": "621296ae16e9d9552049bc4d8e70626e4de2aa8594dee4929c0dde8765b013ef",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/size_generalization/eval-51b942674d46bf420e6c.json.sha256": {
+    "original_sha256": "a58eab99c6e070bc271a51cc7fec0912346fe07506a152dea040e6580124965b",
+    "portable_sha256": "4830a7b5a51932506bb514cd16e27244a59527f7f2decf378a570ffa5e64849c",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/size_generalization/eval-54a445664df60cf6e96d.json.sha256": {
+    "original_sha256": "bcb2056e656d430e01ce0158fcfb4c48639064dab40f14091885f83980b00908",
+    "portable_sha256": "161648abe8e87c799be43f6820444311767bd53cee77715c3f88b2a1e72f65c5",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/size_generalization/eval-5c6c0da9d6acfad73cfb.json.sha256": {
+    "original_sha256": "ac3eb9d4b074f72ddd427a94944cc7b0e5b6db1aca288c98ed38c0661ba70de2",
+    "portable_sha256": "87d8cb28652c0aed824e2c132d8b8b132a3cde3a0794bc32758f468f12c99c11",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/size_generalization/eval-5ebac2cc7bfdbc503584.json.sha256": {
+    "original_sha256": "82a95666c8582e083cf7d532518df86b90a82b18d901e500f1a9be32adea8a80",
+    "portable_sha256": "71acf5f4b62c4ab7cd69d3c0c4d0a47b22813a1fa4d487f80c48fbf176bcd4bb",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/size_generalization/eval-61435e976362e4e5f65e.json.sha256": {
+    "original_sha256": "dcdb7723a722cc6f52583834ae680c1bf5f3f0efca3c9e877c78982632bad3e3",
+    "portable_sha256": "04648e8af67337960dec40d94454da9ff50dc7d811150b8cbd3741a1f19880a3",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/size_generalization/eval-68943b464ebfd5b695aa.json.sha256": {
+    "original_sha256": "de57f74a535540ce2dc1f4c6be8ad341ef2cfefc79c65dfe84cb79dc5cb770c4",
+    "portable_sha256": "0dcbdd63c53c4a3ea1bb49555070d53f43cca1042b82776e58f967a56a986e9a",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/size_generalization/eval-6af41534ddb2653f0487.json.sha256": {
+    "original_sha256": "6eccaae9af63e2a39cbd6fb63449b2f4d51033e78d3f1490971029a39547a2fb",
+    "portable_sha256": "e758cc86b028735b0f7f89883d4eaca7deadcf9898d7970c37e35fbce77792b0",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/size_generalization/eval-6c6db2b880739334c158.json.sha256": {
+    "original_sha256": "89e87032715f5b806670ddddfd1004be7b4707d61d57387d502dd01094d881d9",
+    "portable_sha256": "e9de6ac75977070d7f935c19dabba4379101909ddbf1b1b5597de05fd0eee979",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/size_generalization/eval-70f696abcb4175881ef3.json.sha256": {
+    "original_sha256": "1070eabeef21e785784797c82483f1ac7100db6a3bfeab6cb9b1ee9d335ac02d",
+    "portable_sha256": "f5d5d67c5abeffc878c4636496af9539a3217cc26e5a509d3848e1be3ef6b331",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/size_generalization/eval-79257b4e10ca958499ef.json.sha256": {
+    "original_sha256": "25874735730eaa2d16665e96358ba78fd634348806a8697854043556a194ed42",
+    "portable_sha256": "8a41ce9003e3296193ec75428ebfc64a3330b28138f65456c77671a957f8f9fb",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/size_generalization/eval-818589e274b32d0509a2.json.sha256": {
+    "original_sha256": "69ab88c2a1522817474b3d565ed2e7aebe11cdfe6bade087b7ada83d74aa7981",
+    "portable_sha256": "9f7d52f93ca02d772c23c27806fff2fd2667fb9b0d37ce7ec9758391010b2cac",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/size_generalization/eval-8470985feea7cb238201.json.sha256": {
+    "original_sha256": "8c97a2512b6805e16e88eeb4b05ce8ece1a587b6ee0c6dc258c94e5b5edd20d2",
+    "portable_sha256": "e8b6821c33d07e1f7378e8ffb1b89368d44489faa698ed47efa37578fa8a5e2b",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/size_generalization/eval-86853b2db0ff6b7b270d.json.sha256": {
+    "original_sha256": "3728b94234e78fd68ff94632651d62312928cd591ff2269f24d7e342536e38ed",
+    "portable_sha256": "1853735f8b699e825445cb6aa0db15f11139cf69ee867c652ede3e94668d2fae",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/size_generalization/eval-86a1622a500377491ed5.json.sha256": {
+    "original_sha256": "2d70b6e1838da014fcc96abe4d3684948e88df1e099d46d52e4e5d54db67af09",
+    "portable_sha256": "4a2fec44ea2c4656d183f503fe4f056d025cf3bbb78d766a761d7d6532c4529e",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/size_generalization/eval-8d084cec8945fda5e313.json.sha256": {
+    "original_sha256": "db89062088e91258ea5d42e76f8356392132c3abb22610fa1ad67c5a092234ae",
+    "portable_sha256": "553acb3798c0816854769187574ab696c0cc07641dc60a8729b11a52f845559a",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/size_generalization/eval-9a6669477e1cc2d18217.json.sha256": {
+    "original_sha256": "a4ad23c6f82cec4471c7ec94e8ec885f215583c4a29b1b2d5f5aaeb35b6b89ef",
+    "portable_sha256": "973e267e9597b5fb0dbc6e731c150ef7cd475d15f3cbc4f3c761fabb82ca25e2",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/size_generalization/eval-9e22de5bebfcc02e66c7.json.sha256": {
+    "original_sha256": "ed6082204e9064116d99665838f583898b0c45a4c159aedb0b31564db9545d87",
+    "portable_sha256": "e860b7660000781797eb32b974d07767d6f4150970f99887f01cafb3bdb06531",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/size_generalization/eval-a1f2660279f69a1c341f.json.sha256": {
+    "original_sha256": "60d06eafa1bf8dfc4c62017996d9ffed5d38ff557ab0464252b061539e5275c8",
+    "portable_sha256": "352117ed99d0ce2aed2d0e0a69dad8d44381643a72d1db527e923772d4c69370",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/size_generalization/eval-a2993936550469483531.json.sha256": {
+    "original_sha256": "e808e5b680c87d6820584447060acef8825cb56bda1644385b549472ae1e28b8",
+    "portable_sha256": "589b6c1c85f9d3bccf2a2b3eae1b859faf4e9be7c01b689b9a8d78dadcde5a92",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/size_generalization/eval-a8587b7c996f2eeb5415.json.sha256": {
+    "original_sha256": "1f47d1a1dc36249828d9b4e5192991896cb621815e35f999fe792afb64b58aa7",
+    "portable_sha256": "04fa61d204c62db83aba5a56bb773658cdef40c16cdf602abcbceb2ce35b8b87",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/size_generalization/eval-ab6b548f14ef281d1961.json.sha256": {
+    "original_sha256": "3729e0a7b690e30b56908edf73f15c45645eed4d078f1717d62b35bcface60ee",
+    "portable_sha256": "17bb54e777b84836d1e00054126e292030208f0a27fee085831839cb25ca4312",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/size_generalization/eval-b8b5cc71f2082c1f5e1b.json.sha256": {
+    "original_sha256": "d3aea37bcafa7377019c5819ab9c9bf070004ab6155629a9da07675bdf29755a",
+    "portable_sha256": "e26b125cf53bcf96addc372f0d5ad65080e602ee5eb865fecfad2fa8033b6552",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/size_generalization/eval-c0a8eb414349bce753ed.json.sha256": {
+    "original_sha256": "674a42468f0a8f705260971ed682e77ac539e043c39e9cf4851f162b935b1000",
+    "portable_sha256": "4698276e8a9b79f5e48d61dd7d2bba3acc880f851f21bdaf9870b7abf50b5b30",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/size_generalization/eval-ca637f355e1cf339bb11.json.sha256": {
+    "original_sha256": "1b93c68027c39345397efd5a83b5a418ede7508cd1c8bf3912ace10d784b2e41",
+    "portable_sha256": "fec480b84e52b17e834cf2f005769490a69a12be4842439bcc4dd0b0890f2698",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/size_generalization/eval-d1aed51b03968e434941.json.sha256": {
+    "original_sha256": "47249fb9f2cf175f91f6a05f4f25549a38811104b92d4ff2e2dfd55bfdcb2cfe",
+    "portable_sha256": "82094b8689bb7d5c363051c42738dac0aa0d2612cc894ef7b5f07429fc5dea7e",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/size_generalization/eval-df50a94056475a53d261.json.sha256": {
+    "original_sha256": "eb928619757197f0f6c80431d96a58b7d253453c886d5a424faca1beb95afdeb",
+    "portable_sha256": "fd10a5ec0407e77738b37c4d24eac783273bf5f879656a8f8a10656f115166ae",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/size_generalization/eval-e4086e37b5ebc5963064.json.sha256": {
+    "original_sha256": "0679b8ef55afc8e8788d7e5b95a95ea0bfdf448e6a5215e802abb724cb6a9b3f",
+    "portable_sha256": "8ed7c355b4a7c91b3b99465cf6067f3f9f06035171af761fa68eec079796f165",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/size_generalization/eval-e4460ae37ba710580886.json.sha256": {
+    "original_sha256": "dad2dc39955163862d3d6aaf66d0ceca097c36a741aaef3da1922f4805d22153",
+    "portable_sha256": "b075614ba125e26a1b6dec0beee647369fdab06a41a1c93d6ac07892bfe6db30",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/size_generalization/eval-e99f2fd82cd0fe50b8d8.json.sha256": {
+    "original_sha256": "ae8e647f19c6d3d1f0561b38c8db4d75433be2788736007661a068fa1ae3c35d",
+    "portable_sha256": "f51c00c3de52b2cb3da79a9e01610991fb589fbc381b0c00a12c00afabf4b9a6",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/size_generalization/eval-f470201e8ebefe5df4ff.json.sha256": {
+    "original_sha256": "cf395ec640982ffcdda7f6a9fcf05ffd1742a82b085c6f7dede48fc30059fee0",
+    "portable_sha256": "6f44e8194ec7d6b080dda53e6a106c3544e72f70582513aafb4a05b461c1361f",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/size_generalization/eval-f5b6333b00a2653fe3fb.json.sha256": {
+    "original_sha256": "f7a4b07d93476750d1088b294463941591f3f4f5d03fc8262b4075370ba59b5f",
+    "portable_sha256": "55c56955c79871d3dd31faec75ff98e6321ac2f634fb3b471e82a593e7ad76ca",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/size_generalization/eval-f824820805c5624c355a.json.sha256": {
+    "original_sha256": "bbe12d4d92fe37158a61c7e3e48e927bc957142ee4032ad81517c7df4d817dfd",
+    "portable_sha256": "0d418561c64debfdbdc588173b89b03ff2f36e7e02434b3374ed351321616145",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/snap/eval-0a30c8ed8874b548cc33.json.sha256": {
+    "original_sha256": "ff6f1f48d90012b8f3f1d189984c4ad0d8a795d826658c85aa939eda845797b2",
+    "portable_sha256": "c7ce47c30c7a4eddaab783d2ed4d3f0aedab7baab5e264bdecfa7b3a9c0b1b9b",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/snap/eval-0bceda1e67f47cd50fab.json.sha256": {
+    "original_sha256": "cc8a5979e72b664f36c153e6d1c207d3f17f315a58d71e9b1860cfc616badcad",
+    "portable_sha256": "f26891037dac62004d9ae8f8df3d7387ee623c9a6495cb29644e16d3c2d4618f",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/snap/eval-13b29c6fa3e7aae2dd9f.json.sha256": {
+    "original_sha256": "b6534658c9c935d4c239580658056fd1ff26c7aedb3daf11ab153929c2501209",
+    "portable_sha256": "f2724b4252b84c96ab2ad45688c89105c935a475837083983c58bb1d32346fe9",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/snap/eval-15c7898646608210b4eb.json.sha256": {
+    "original_sha256": "d4d91c6effbbf21e6a23de65788ecaa97f9ab0ad724761e3bb6b50c3154cce4a",
+    "portable_sha256": "999a870031812376a0ca63a9a10bf7efeb64f31e3bf744b880d3352d8e8b535c",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/snap/eval-1995406b0a2ffb488852.json.sha256": {
+    "original_sha256": "df127837f87caab18f0eee15c6091d35e7c67a82a4096e216ee0d72bed6c6685",
+    "portable_sha256": "54dc112e56f955fdbf9a37e86c4578801439b6a8c5c933e889a9c59d94f062aa",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/snap/eval-1f5749ac723c55d2d776.json.sha256": {
+    "original_sha256": "aee03d837f3d835e019806856159f289cf93f715a3a4cba8d2a96e07a26f44e9",
+    "portable_sha256": "579675db90158d8ec66ee0356f5b8c9c041840975883b770c5a32f300bae3ea8",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/snap/eval-2054e8bf8cf2fde157f5.json.sha256": {
+    "original_sha256": "7d68fdae053ffe3270a3ed859106071a7e90b330588fac5fd52611671a4d5085",
+    "portable_sha256": "465f598c51d6bf22a0745855be12de477a453c604bc2dcdd355c3c32ae343370",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/snap/eval-29465ac33c68f3b660e7.json.sha256": {
+    "original_sha256": "88f895893f334d3055893757be256c7513a10cfe399a3f208e70921c2fb5be1f",
+    "portable_sha256": "d09ef1d938e33d90a40cea23d77d6f2486181067f49e49fa7ec8a34f2803c191",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/snap/eval-2b82b336da5331a44701.json.sha256": {
+    "original_sha256": "63c2f3ae9e6a7d6afc09aea00f5181e85593a4d6fafee17770e302eff5667cea",
+    "portable_sha256": "f1c394ddffa5849778d6f5dc0063983a1a3c8d83eadb91dce45da0cd2f21c9a9",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/snap/eval-35030abcd1407184e183.json.sha256": {
+    "original_sha256": "ba7319d25cad049b28d5305d248cb29d387ce8c3774f58d94d00a7dfa3a4652e",
+    "portable_sha256": "976e261448013693f697b30eac86d9afe4aa59613dcb0efb8974ddd5d558efd5",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/snap/eval-38860315632a85306cd2.json.sha256": {
+    "original_sha256": "29cb1025996adeabe9ec7270a6e3c55d7dbf26e7e693d26e4d5fc9fdc2674f93",
+    "portable_sha256": "31198fad2d5380ac3b1bd9662ae9c18b8d36d3aebd04a1c35a48e43220bedaee",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/snap/eval-44368be7510b8bfab42d.json.sha256": {
+    "original_sha256": "b40cf4f6303976f46681260e650b27a08b67c1c091c7592bc2de7f6bbff3617c",
+    "portable_sha256": "d8a192551652f1b675c4b4321cbc5d85ced646ee94c2c374260b7a5704a9f2a4",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/snap/eval-515aaaf5d157ef700019.json.sha256": {
+    "original_sha256": "eb965737e7f502702d8fc66a6ddafee4368f3c2d4be8c0e51c58d6b6b241c1fd",
+    "portable_sha256": "ce2ce4de2e41cd57014ec77c2658e80c7c0327e8f0edd7d046839977b9e1a50a",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/snap/eval-51b942674d46bf420e6c.json.sha256": {
+    "original_sha256": "3f8e279dd2ecbe7b3e6c0dc17d1d9f5c5f0229bb7061bb6bedf36cf1f6576c9e",
+    "portable_sha256": "1a4f5285d30210f2d5bec10d21f8181adc18098ad387f4ef745b78dc15aa1887",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/snap/eval-54a445664df60cf6e96d.json.sha256": {
+    "original_sha256": "f36749ab18d0030a66c50609910734ec104887f589a65ed7981a49f6b254e23e",
+    "portable_sha256": "18a00f3645ef2e0e31346c087450d17e4c7dd0799c652999fd8e3d1e84c71153",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/snap/eval-5c6c0da9d6acfad73cfb.json.sha256": {
+    "original_sha256": "32bce2a751ce0ae12d2ac213f5db0faee06904f230ce2d00cc75ec01115d0b58",
+    "portable_sha256": "136fa7e8ddcb078591a31922404545810fa6f7d70ae2e7d1c3ecba8c8c3a104d",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/snap/eval-5ebac2cc7bfdbc503584.json.sha256": {
+    "original_sha256": "71dbdf69973fc01fe23ed7ce117a84dca75f5d494d4a39c4ad35a4784d806d6b",
+    "portable_sha256": "87baeb505c5aee895e8191bd54dd82a4dc9a8d3666c33ba3047928e17b77b869",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/snap/eval-61435e976362e4e5f65e.json.sha256": {
+    "original_sha256": "15f1fe111058a1ece6c8d0b38099110a195017e3096e29ffb0506a6337c0bd36",
+    "portable_sha256": "77a465419e9c5efa0cf1ea8dbaaa030c3e902fb98cc25b697048ebfd91a68198",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/snap/eval-68943b464ebfd5b695aa.json.sha256": {
+    "original_sha256": "6fd49f2f39b6f8b3ecad72cd8df69c33c64651022059675192d66563f181952c",
+    "portable_sha256": "86c4787c66b6ea31f550835b0ef13ba31acd5f0f35f5abdbb2d3d8e7a3e9fbbd",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/snap/eval-6af41534ddb2653f0487.json.sha256": {
+    "original_sha256": "3903406717a5fa94d6991dc85a76c46916e77ba76430635bffd5069671a7c5e5",
+    "portable_sha256": "65c0ef33b7c3ca7ad6a489e37e1fa3d6e07a543376716a7d2a0086bd8ebbdbd1",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/snap/eval-6c6db2b880739334c158.json.sha256": {
+    "original_sha256": "b26ca26c43dc5287b36ae6b9bf70b9b39681accc0e847c3e89eefb5fa72a6a01",
+    "portable_sha256": "54ac15ae9848be2a3b2d428cb4c14232daf3cc6895de84b9cd33ae4c143d1ec0",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/snap/eval-70f696abcb4175881ef3.json.sha256": {
+    "original_sha256": "f542da50c9335ec201d31bf68e4e94fa025c20252e8c9aae09bb321070570bcc",
+    "portable_sha256": "a929b0eb72f5fe01c1c11591ffb1ff9125e68436f398e5ad29ac1cf5db1f2aa8",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/snap/eval-79257b4e10ca958499ef.json.sha256": {
+    "original_sha256": "7054e7bfe5f73eeb1d903ef39856e8cabbffaf9a7d3a16ad7466735fa4378e78",
+    "portable_sha256": "bd08b75e79dc4df8544551045e04672a753c6b9d6acad1cfc30154175f52ef7f",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/snap/eval-818589e274b32d0509a2.json.sha256": {
+    "original_sha256": "d112435132a3d9352b921d0ea123c8c64a1483bbf75efee13d6dd470de73dfa3",
+    "portable_sha256": "3d234b8c93c507ea6b8517f5cacea358fcd873e1600b629a717fe7ef898a016d",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/snap/eval-8470985feea7cb238201.json.sha256": {
+    "original_sha256": "4c65df79af971fc4eee34cfa1321e79b54aee81dff0d6e783b60697f009585af",
+    "portable_sha256": "c7605667077ea6e868ad36884a8335e61d15cb6d48dd7379aae2c5ab66b75b80",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/snap/eval-86853b2db0ff6b7b270d.json.sha256": {
+    "original_sha256": "26d117ad920fa2709f3514d4b0206b61ca9e8df52dc0d313351d85887dcc971e",
+    "portable_sha256": "bf7c007b4b54851e088b67506004f6de983715ff2d55af73f9c2fc1eac320441",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/snap/eval-86a1622a500377491ed5.json.sha256": {
+    "original_sha256": "83fd29fbcb47ae967191e87c55d13078696972999ffe4447217a7603ae58582d",
+    "portable_sha256": "e4f71452f8fd405994bc66fd75c9e7f8a9342085fabd87c5707923f8206c073e",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/snap/eval-8d084cec8945fda5e313.json.sha256": {
+    "original_sha256": "1d2ce0c5fa7bdc2c85d6fb995c2a1d1327fa1e3f6893ebbf839883deaca8d266",
+    "portable_sha256": "1a738a884ee1baa7dee7dbc167a07f86a2ac21a4b909a911b6fb4b014830e943",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/snap/eval-9a6669477e1cc2d18217.json.sha256": {
+    "original_sha256": "3947f4eda579b77916b2cff2d8f35cc5d0ce1989c3cea5d7860fe947d8b7d0ca",
+    "portable_sha256": "5500b5cc4444ca2642f87c42876e40671b87aa5032263b07a2885ed7b04f6880",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/snap/eval-9e22de5bebfcc02e66c7.json.sha256": {
+    "original_sha256": "db73e6a6ad157e8e266eae32ddbfee646550888f60838eb78749ed141d832c81",
+    "portable_sha256": "0bdd134103674dff0e097047aa0a489fccfefb36287660fb97d87173cfc4aec1",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/snap/eval-a1f2660279f69a1c341f.json.sha256": {
+    "original_sha256": "f8646df2d6f9da41b84e57fd6d9e29b642283b120ea078fc4e66fd62c7671484",
+    "portable_sha256": "1688f37459ffcf0272d1e5472037019cd7e98c0d3634b789f81231559f55e457",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/snap/eval-a2993936550469483531.json.sha256": {
+    "original_sha256": "c0b15fafbf4a168ae1d84818e6bbaf30f02d457bfcbaefa3b173dbd4e1b581a6",
+    "portable_sha256": "3f6574f4d42b5cd9924d3e80f06a60c5cf62dc68f7b280824cb79081392910db",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/snap/eval-a8587b7c996f2eeb5415.json.sha256": {
+    "original_sha256": "5332a06e62d2bb440bc8e11abc754965f8c6ef2c1fc060069de89c16d64b790d",
+    "portable_sha256": "199789790a21b9b49cf7b88d23903620803b99686046bcfdfc74c06c9d47640a",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/snap/eval-ab6b548f14ef281d1961.json.sha256": {
+    "original_sha256": "a4e51d2a2ee3493bde27398c9992d274dc83ec270029f1c4fb4a50c2d5bbc3d8",
+    "portable_sha256": "b76ea5bc737758c396730221c244930966792082059c23f73c2a006f2af914fd",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/snap/eval-b8b5cc71f2082c1f5e1b.json.sha256": {
+    "original_sha256": "a5f1eb1a17ebf601f8017013c949826f14b4ccf88156920d51250da990fdbbfa",
+    "portable_sha256": "ca84ff6a90ca3d783aef3b982f470323bdaebca47f375b89ea0995e4585feabb",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/snap/eval-c0a8eb414349bce753ed.json.sha256": {
+    "original_sha256": "868647ab193f64214c0056c6dce52c4ef3e2386cf135d2eb83cadd475f846bdc",
+    "portable_sha256": "781e227f5d8a250735c9bb049a9cf2ad98fe1493625cd305e6d7945acd7f49ef",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/snap/eval-ca637f355e1cf339bb11.json.sha256": {
+    "original_sha256": "6cc515e893b7449798c4a2f1540c090ef3111e872e59f7b471871b84f6bb1135",
+    "portable_sha256": "bf2513a249d997b675a70f4f1c8b5d8c4fd6ec05fe58e198b3c3c193649197b3",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/snap/eval-d1aed51b03968e434941.json.sha256": {
+    "original_sha256": "76cadc3004e050d56fab3565e758ff18ef5092b18f2b48fb686641a9ed0005c5",
+    "portable_sha256": "ef9b99f376eea35e8f699d646d5023ddc01517b926730ecd5de13b38f9c251cd",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/snap/eval-df50a94056475a53d261.json.sha256": {
+    "original_sha256": "fb9cccf4585493f6493529ccb6b761b9aa6e83b9068a9a0b740b288cac38774a",
+    "portable_sha256": "90eefe02fd55ae27f6301191c2a53c26a00f36448ebaf259dc117fc72ee27e2e",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/snap/eval-e4086e37b5ebc5963064.json.sha256": {
+    "original_sha256": "d3548bd53bb86403354f0f4aeb915cc0358edbc9a4acf9a715f8a0d2731be395",
+    "portable_sha256": "ea56a6a3fb61e5438c7a52e79ecb018702c1f0b91fefe765af441be9199ab091",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/snap/eval-e4460ae37ba710580886.json.sha256": {
+    "original_sha256": "4a1db245d0878469999f937269aca09b8f1879e90ca2086123dff70091b2b6da",
+    "portable_sha256": "c7b030d9a3331792c9a67c20ecce4ca76d6b8ea453124b2f2f5f3e6f760357eb",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/snap/eval-e99f2fd82cd0fe50b8d8.json.sha256": {
+    "original_sha256": "9fa883c4ae6df674ce373aa8ee693567e6dcc3105f66118b561153629d25484e",
+    "portable_sha256": "b5053ed988ac25eb46782b7624f81babe92316508dd3bdab3758fb4a5a23a15f",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/snap/eval-f470201e8ebefe5df4ff.json.sha256": {
+    "original_sha256": "646fb5852addf725fc6ba60d3f061af0b9425dc26ee470d14c1a6bdcf49f2979",
+    "portable_sha256": "bc8782f6883ad07b9d30f83518c26f06334f4114d18a8462b9b2b60775253e85",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/snap/eval-f5b6333b00a2653fe3fb.json.sha256": {
+    "original_sha256": "fd1057b2ffcb93ff9becc77ee6609bca1810c996aec1591971d1024a458ee69f",
+    "portable_sha256": "6a93d15e9f5665d9075377d708528e306f4625100e74648be6e512b18f4b9486",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/snap/eval-f824820805c5624c355a.json.sha256": {
+    "original_sha256": "9a03a709a51447222dfd6f2fe201bcaaa15d18e386b5576a3ce994c3de4bf975",
+    "portable_sha256": "e96fe6eb6172a7fa972dbb9ed24fd30e91ed8a90b292d6f916ca8efe07a202ec",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/test/eval-0a30c8ed8874b548cc33.json.sha256": {
+    "original_sha256": "e1a382c80af393e7c895a43ca337a5ada07e8bcb3ddf2621bd644bfd5356fda0",
+    "portable_sha256": "754cf1f4045f6999a72b083381e16db91de819041cc1340bfdb81046384a316c",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/test/eval-0bceda1e67f47cd50fab.json.sha256": {
+    "original_sha256": "605db019553f8041f0c39f8d7fcb587e321757d63da81412f19d2f91300fc3fe",
+    "portable_sha256": "c037782922fe1b53669a1c73dcaacb232ba69fcf8581a7ae080d7278880a8834",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/test/eval-13b29c6fa3e7aae2dd9f.json.sha256": {
+    "original_sha256": "82c67f774987847ab2ae1fab5208c0271eb0d6b9f4af2ddf7f7ebb78c1299fb2",
+    "portable_sha256": "678513fdeb5e2f38d081ef0ee8841d1b906e994302425862a3ef2e6ef1d9a9d7",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/test/eval-15c7898646608210b4eb.json.sha256": {
+    "original_sha256": "94dea257a5b626e4a3131d595c316341e1b823e2c9bbb2a5b3a383aae9270afa",
+    "portable_sha256": "c2d4741a2e40f0cc9df2d69c775848a960c0114b4a3417b2953a10dead28670e",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/test/eval-1995406b0a2ffb488852.json.sha256": {
+    "original_sha256": "54ebf8e9998fce4172c75c7988506a8f418e040d7fa76789f291278905438aab",
+    "portable_sha256": "5c9c121d6e1d9e96c7ef0f259f930b2a87b2a0e26318360fd979d3d31aab63e5",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/test/eval-1f5749ac723c55d2d776.json.sha256": {
+    "original_sha256": "9ea8bcd8f496f26d72d5cfba430bf892b3985d4efd7acf610c5fac7298b9e2f1",
+    "portable_sha256": "d2414f8ec261129edf87daab7ecf5c622aa2cd0d3970522257c3aa284f69d82f",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/test/eval-2054e8bf8cf2fde157f5.json.sha256": {
+    "original_sha256": "36a33bf73343133dd5a9530ea9ca2e1a1b2d91da95e9e7c3b6ed52b6508f4f59",
+    "portable_sha256": "91d5ec768511f06c29ab05bcc925f7d752562e4cef90e12b3d5169b604aa2268",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/test/eval-29465ac33c68f3b660e7.json.sha256": {
+    "original_sha256": "adbccf38052d5ff603e8b568b9d3dca34e467484fba94a91f21eec0a8dc6fae4",
+    "portable_sha256": "c2dbcd0ce42f583abc10f6257ce3c233862207292c5120ff42473074600f0690",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/test/eval-2b82b336da5331a44701.json.sha256": {
+    "original_sha256": "ded7b8455afd883ab69a7c47049d5e85f248d34495880fc8f5e9f2dbca76df12",
+    "portable_sha256": "228183e289d127e02c342a79430d721cf3b5883b19734d167f76f6ba7532dd12",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/test/eval-35030abcd1407184e183.json.sha256": {
+    "original_sha256": "f0dbdd523670c57bd5a3597d78c2347dbbe18bebb00325dd465d4ebe98cffea5",
+    "portable_sha256": "420e57bc6bc1b261361a6e463a4e935b8b6ad2274f0eea0a453c93fc84f0b0d0",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/test/eval-38860315632a85306cd2.json.sha256": {
+    "original_sha256": "7fbc94cf3922106fe3baf71fb768046465c91a11762677848d061aebacacd3c3",
+    "portable_sha256": "cbb35e1c6816a47c575bfba064e6894aaad6461a7feac8b675c9d8339af5b824",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/test/eval-44368be7510b8bfab42d.json.sha256": {
+    "original_sha256": "2966774a471c939a12ffe2b9ac5fdedc3713c8c6e7d47c30a376155eb491bb29",
+    "portable_sha256": "3f9a75391436a5547f2d585ecd8408e2c4be1b3c2fc05743f0063ea26252fed2",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/test/eval-515aaaf5d157ef700019.json.sha256": {
+    "original_sha256": "610744ecb4a36183a5528fa8e149a683934c16ef6aa62579063baea560485d24",
+    "portable_sha256": "0cc2979df70acd7ce33230fd1602f9b88a386b01b345c35b1d3c29c360c32b23",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/test/eval-51b942674d46bf420e6c.json.sha256": {
+    "original_sha256": "a6713a28c765eb57480c5b94e9200392622c3a89a5015c4b190fd3a1dffb1ae8",
+    "portable_sha256": "f768cf1b92acc047598473d47f9ef0e9292c8b3f9cb68038b64e4c857f139921",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/test/eval-54a445664df60cf6e96d.json.sha256": {
+    "original_sha256": "500f66daec284a764884b2a274f2abe1acc5bcc081e047c6bf56002e83e952f3",
+    "portable_sha256": "56a0aa63d76d7d339cbc5818f07aba25f624fa50679dbd539d23f36e7b298c90",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/test/eval-5c6c0da9d6acfad73cfb.json.sha256": {
+    "original_sha256": "45cfb9e62f160d4dce8ab6e9e34c2e41f4a8cc5589a1ff4d006830d1ecdfbba3",
+    "portable_sha256": "d0259e0997e86348d03375b96161fd6074cfe55580f0b8780ee13a3f2420d6b1",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/test/eval-5ebac2cc7bfdbc503584.json.sha256": {
+    "original_sha256": "123d35f93780cf825c95fd80fa244ad3e93cfffc28c71719905c0e24334d0e32",
+    "portable_sha256": "63aa51d9b6a3dd658dfe468fd9d6b09ccd9bc4cb0c0f681a707a0bd2dd058d7d",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/test/eval-61435e976362e4e5f65e.json.sha256": {
+    "original_sha256": "90def0027c18581ad477f713ff4de743cc7cac7e0e08be6c22176d40581ab0e5",
+    "portable_sha256": "70285213fd2f6ba0a61c4bb26d470c6539240c1498def14097527a2a25433d2c",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/test/eval-68943b464ebfd5b695aa.json.sha256": {
+    "original_sha256": "d552d6d31a70be9f8d6e586742cf81f0f63fac99be5672d108bf4cfd0efa2ca1",
+    "portable_sha256": "38bed7cadc0af9ef9001bf581695cc599ad88eef5e03e497784dc8982a33d566",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/test/eval-6af41534ddb2653f0487.json.sha256": {
+    "original_sha256": "ddb237f5fe889db7e9f690f27ed59a8cf3d2b31012353edba43b2a44d2032702",
+    "portable_sha256": "c58c2938bc563500041f8acf2d16de1e8da877df62991f41e11c25ced6eab0b6",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/test/eval-6c6db2b880739334c158.json.sha256": {
+    "original_sha256": "800485afac9c6abcda7d6601eb863696f98830f37f18a0f49730302e9717166c",
+    "portable_sha256": "4bdf80e9eba674e2102489866dd45d5bbef6bd208fcf398f71a6dbe88bc575cc",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/test/eval-70f696abcb4175881ef3.json.sha256": {
+    "original_sha256": "220f428d4a8275f29ff327183bc1dc5598766fe4837b6265a758b6972363c84e",
+    "portable_sha256": "173fa4e76c5a7b9b3142a689adf2fc387ed62ac4551bb712e07fa0d834bfe2ee",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/test/eval-79257b4e10ca958499ef.json.sha256": {
+    "original_sha256": "4c4b955269a7903c83cd14e1c7d162201aa5c94b8b9d05e694356b3fee866d60",
+    "portable_sha256": "9ae986debd93c2ef4050c31820b71137a3fe831e7e5cac54ec5dc8196e290b08",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/test/eval-818589e274b32d0509a2.json.sha256": {
+    "original_sha256": "d5e368093970f89584018d5f5dda4337cd51892c02ded81789ba955354d4dd25",
+    "portable_sha256": "9e8a7a1089aea4c882a966b761774e49f45a6c820e3d87b343f17159c0d92737",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/test/eval-8470985feea7cb238201.json.sha256": {
+    "original_sha256": "000cf581c29e60fe68466d006321b33cf93277f87972a56623669bd421d5ac39",
+    "portable_sha256": "489cbfa2677389cf74a0e3b653bad64800b6f6e9dc26c0ce88bd2b1e8a48c99b",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/test/eval-86853b2db0ff6b7b270d.json.sha256": {
+    "original_sha256": "272d1902cdd66610ba5e4c2ec02822f55d9d32fe6c69a83d42f5c012871f5ff9",
+    "portable_sha256": "b28649841161a464866bbf03802189f5b72be39f109946dd9f43e8f4946af878",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/test/eval-86a1622a500377491ed5.json.sha256": {
+    "original_sha256": "83c2854832b4f23c224a9d3595f21d18e65fba4b435479beb227d61c23af6170",
+    "portable_sha256": "08e4ee59e8b21f33b63f7c2f522f9086ce12668f9b5a0edd51a80e996cd42406",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/test/eval-8d084cec8945fda5e313.json.sha256": {
+    "original_sha256": "c54acef9535859665206091205e6efed5a7bfbc97ff53f20de1b2aa8b70c2323",
+    "portable_sha256": "6346b4dd3e58e67046dcf165986c5de5922b267740256bbe2c30568907e7d41e",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/test/eval-9a6669477e1cc2d18217.json.sha256": {
+    "original_sha256": "0b1428c1728bd4792162da88680383195c4d8d3ffb4daf6221aee64fc6beae30",
+    "portable_sha256": "8a4c12d33e949cb235a77dc5b9fa391cdbfa293ea8c3f69147a557ee0ea41034",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/test/eval-9e22de5bebfcc02e66c7.json.sha256": {
+    "original_sha256": "e49eb65c59fd07491b755dd725b8569acfeded92d5de66c08462eaf40de07124",
+    "portable_sha256": "fbd3ed3e0d3d16a15c01f6a6629246bf70e429af8405c87f8ebc5ceff10b0807",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/test/eval-a1f2660279f69a1c341f.json.sha256": {
+    "original_sha256": "e15cde7d59743a2806600d5c602306b757b487ab258ca59634be346d0df2e6ad",
+    "portable_sha256": "415b9e190a94d86046f38a68aca59f6c6507ffe98c64a9def38e5d736ab7c3ab",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/test/eval-a2993936550469483531.json.sha256": {
+    "original_sha256": "6b8cbdc1ed0351b47864d82f279b92f5ca311e3f28e9e11e0dd4b16eb09c3a1d",
+    "portable_sha256": "98950d0549dd2111f934e5ab989571eb11142dce5401e5a77004da3405801aac",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/test/eval-a8587b7c996f2eeb5415.json.sha256": {
+    "original_sha256": "c118c74e24ed1bb0ea4b0a1aa93626b7efb4f025c443f30c3ee568b226d9d64f",
+    "portable_sha256": "7aad5ee605fc8e47c475dc57bc2d979e74c2d57ef4ce5a6d7d35214bcbdaddea",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/test/eval-ab6b548f14ef281d1961.json.sha256": {
+    "original_sha256": "2af30dc583e2443f4fe3398df55a0cd5934770dfc3781b2e1d6cba97217442de",
+    "portable_sha256": "6423b316b84d0ace170f59aa20848d034bdc1439e043f360984a7d68708638ce",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/test/eval-b8b5cc71f2082c1f5e1b.json.sha256": {
+    "original_sha256": "644ac6fc877385da95aba69d35251e026ffcc2ce42df7eef69dc13848a1fd7a8",
+    "portable_sha256": "ea93dd12dc2c882c267de763d818ab85ff5587c4ef7ca8ebd8757d78ad277b05",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/test/eval-c0a8eb414349bce753ed.json.sha256": {
+    "original_sha256": "16dbd377642a00989250ce0739d580d4bf638f5dc007025c91eedee032a7328e",
+    "portable_sha256": "e6497106435ec78ae1d334f2131005dd5208823bf5974ddbd854d178429251d8",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/test/eval-ca637f355e1cf339bb11.json.sha256": {
+    "original_sha256": "c950ae6506d759043f3f39e79b3e0c47793ca2d4b9f3a0d3452dd54112151100",
+    "portable_sha256": "4f9624f654343f9ceaa96e8dfeb0f3b4f669c3d2b839b579fa2b1a79e0a45f50",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/test/eval-d1aed51b03968e434941.json.sha256": {
+    "original_sha256": "372fc58117dd29339715ac528f67efef4c222868b717ecc565ba399d82b8208a",
+    "portable_sha256": "88c1166532ecde57287648963bd05c5021a35c114b54e3dbf41c75991770fe04",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/test/eval-df50a94056475a53d261.json.sha256": {
+    "original_sha256": "19c2b5bde6e7af3cca56c90a3146ea59ca188e0388f8a36a4aa96fb80388f0eb",
+    "portable_sha256": "f9a1bcb227a77f914646e5feb312204b1e00c46e2c006651171f105884f292eb",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/test/eval-e4086e37b5ebc5963064.json.sha256": {
+    "original_sha256": "cf44fde10202e8999888228f7d769c87be137f95a784c7339682831dc2a88fd9",
+    "portable_sha256": "d95a5631d4b0143192848b38a62d5597239e873a2e550359a3074e8b7dcb3429",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/test/eval-e4460ae37ba710580886.json.sha256": {
+    "original_sha256": "680930fa71b7d5fe2305aefd51cf6c2833bc21f7c11e0e7f3ab4266b1b95f20c",
+    "portable_sha256": "1cb9a23ed44823d1293bd3925b172b63734507b121455aa7eed11ffada0d5bbd",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/test/eval-e99f2fd82cd0fe50b8d8.json.sha256": {
+    "original_sha256": "9c9418be70f2b3435998bfb20a0a918de9123b17b00a506310323340a8175907",
+    "portable_sha256": "d550f687de96c059580c8181e3646978de522a436318a909840fd3ffbcdc934a",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/test/eval-f470201e8ebefe5df4ff.json.sha256": {
+    "original_sha256": "c516bac3c6521c68abc7ef539294dc1665dfbb35255e613c8b23e500bd3e09f0",
+    "portable_sha256": "05d6cb3d71ac50d0afc5dfbb4a5ff5c7f577230289a63960feb188f560ffa448",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/test/eval-f5b6333b00a2653fe3fb.json.sha256": {
+    "original_sha256": "9fd849219020af08b2d49a34f5d75cd8a8c1cd7aa42c63b3fe1fe6c46098a32d",
+    "portable_sha256": "50021f0fa16031134846a8ec40e332ce36be1a4fa5b425a6bd6bc01ea3bf69e4",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  },
+  "results/phase5e/evaluation-groups/test/eval-f824820805c5624c355a.json.sha256": {
+    "original_sha256": "a9eb164e3bec7d57f3fe4b2791af713706e21299a6d68bf01da7f828714828ed",
+    "portable_sha256": "6c8151e15459d25d8fd7733e927e140b32c39a5f4a901d9ce11727ba7df9feb9",
+    "transform": "Update the sidecar for the portable group; see original and portable group digests."
+  }
+}

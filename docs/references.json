@@ -1,0 +1,14 @@
+[
+  ["F. Scarselli, M. Gori, A. C. Tsoi, M. Hagenbuchner, and G. Monfardini, “The graph neural network model,” IEEE Transactions on Neural Networks, vol. 20, no. 1, pp. 61–80, 2009.","https://doi.org/10.1109/TNN.2008.2005605"],
+  ["W. L. Hamilton, R. Ying, and J. Leskovec, “Inductive representation learning on large graphs,” Advances in Neural Information Processing Systems 30, 2017.","https://arxiv.org/abs/1706.02216"],
+  ["V. Mnih et al., “Human-level control through deep reinforcement learning,” Nature, vol. 518, pp. 529–533, 2015.","https://doi.org/10.1038/nature14236"],
+  ["H. van Hasselt, A. Guez, and D. Silver, “Deep reinforcement learning with double Q-learning,” Proceedings of the AAAI Conference on Artificial Intelligence, vol. 30, no. 1, 2016.","https://doi.org/10.1609/aaai.v30i1.10295"],
+  ["E. B. Khalil, H. Dai, Y. Zhang, B. Dilkina, and L. Song, “Learning combinatorial optimization algorithms over graphs,” Advances in Neural Information Processing Systems 30, 2017.","https://proceedings.neurips.cc/paper/2017/hash/d9896106ca98d3d05b8cbdf4fd8b13a1-Abstract.html"],
+  ["B. W. Kernighan and S. Lin, “An efficient heuristic procedure for partitioning graphs,” Bell System Technical Journal, vol. 49, no. 2, pp. 291–307, 1970.","https://doi.org/10.1002/j.1538-7305.1970.tb01770.x"],
+  ["G. Karypis and V. Kumar, “A fast and high quality multilevel scheme for partitioning irregular graphs,” SIAM Journal on Scientific Computing, vol. 20, no. 1, pp. 359–392, 1998.","https://doi.org/10.1137/S1064827595287997"],
+  ["P. Erdős and A. Rényi, “On random graphs. I,” Publicationes Mathematicae Debrecen, vol. 6, pp. 290–297, 1959.","https://doi.org/10.5486/PMD.1959.6.3-4.12"],
+  ["A.-L. Barabási and R. Albert, “Emergence of scaling in random networks,” Science, vol. 286, no. 5439, pp. 509–512, 1999.","https://doi.org/10.1126/science.286.5439.509"],
+  ["P. W. Holland, K. B. Laskey, and S. Leinhardt, “Stochastic blockmodels: First steps,” Social Networks, vol. 5, no. 2, pp. 109–137, 1983.","https://doi.org/10.1016/0378-8733(83)90021-7"],
+  ["H. Yin, A. R. Benson, J. Leskovec, and D. F. Gleich, “Local higher-order graph clustering,” Proceedings of the 23rd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining, pp. 555–564, 2017.","https://doi.org/10.1145/3097983.3098069"],
+  ["Stanford Network Analysis Project, “email-Eu-core network,” SNAP Datasets.","https://snap.stanford.edu/data/email-Eu-core.html"]
+]

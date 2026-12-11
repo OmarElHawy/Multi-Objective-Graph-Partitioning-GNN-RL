@@ -1,0 +1,68 @@
+phase: phase5e
+scope: frozen_held_out_evaluation_only
+runtime:
+  python: 3.12.2
+  torch: 2.5.1+cu121
+  pyg: 2.7.0
+  device: cpu
+  cpu_threads: 2
+seeds:
+  training: [11, 22, 33, 44, 55]
+  evaluation: 60000
+  shuffled_order: 61000
+cohorts:
+  test: {split: test, expected_graphs: 225, graphs_per_family_size: 25}
+  exact: {split: exact, expected_graphs: 90, graphs_per_family_size: 10, sizes: [8, 12, 16]}
+  size_generalization: {split: size_generalization, expected_graphs: 150, graphs_per_family_size: 25, sizes: [150, 200]}
+  snap: {split: external, expected_graphs: 1, graph_id: external-snap-email-eu-core}
+  validation: {split: validation, expected_graphs: 180}
+partitioning:
+  partitions: 2
+  unit_node_load: 1
+  unit_edge_weight: 1
+  capacity_tolerance: 0.05
+  enforce_nonempty: true
+  common_objective: {lambda_cut: 0.5, lambda_balance: 0.5, lambda_violation: 10.0}
+  node_order: descending_degree_then_node_id
+evaluation:
+  synthetic_timeout_seconds: 60
+  snap_timeout_seconds: 600
+  exact_objective_equality_tolerance: 1.0e-9
+  method_loading: worker_local_checkpoint_hash_cache
+  inference_mode: deterministic_greedy_eval_inference_mode
+baselines:
+  methods: [random_feasible, greedy, kernighan_lin, metis]
+  random_feasible_seeds: [60000, 60001, 60002]
+  greedy_seeds: [60000]
+  kernighan_lin_seeds: [60000, 60001, 60002]
+  metis_seed: 60000
+  greedy: {coefficient: 0.05}
+  kernighan_lin: {restarts: 3, max_iter: 10}
+  metis: {ncuts: 1, niter: 10}
+learned_checkpoint_sources:
+  - {phase: phase5b, registry: results/phase5b/checkpoint-registry.json, selection: validation_selected}
+  - {phase: phase5c, registry: results/phase5c/checkpoint-registry.json, selection: validation_selected_exploratory}
+  - {phase: phase5d, registry: results/phase5d/checkpoint-registry.json, selection: primary_and_sensitivity_secondary}
+selection:
+  primary_validation_rule: [feasibility_rate_desc, mean_common_objective_asc, earliest_checkpoint]
+  phase5d_sensitivity_secondary_rule: [feasibility_rate_desc, mean_training_objective_asc, earliest_checkpoint]
+  held_out_selection_permitted: false
+aliases:
+  no_graphsage: mlp_dqn
+  sensitivity_05: phase5b_graphsage_dqn
+  sensitivity_05_separate_inference: false
+node_order_robustness:
+  test_graph_count: 225
+  shuffled_orders_per_graph: 1
+  generator: numpy.default_rng
+  iteration: sorted_graph_id_order
+  compare: [graphsage_dqn, mlp_dqn, imitation, greedy, random_feasible]
+optional_variable_load:
+  authorized: true
+  node_load_range: [1, 5]
+  status: deferred_until_required_cohorts_complete
+  change_frozen_checkpoints: false
+outputs:
+  experiments: experiments/phase5e
+  results: results/phase5e
+  handoff: PHASE5E_HANDOFF.md

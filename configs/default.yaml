@@ -1,0 +1,20 @@
+problem:
+  partitions: 2
+  directed: false
+  unit_node_load: 1
+  unit_edge_weight: 1
+  capacity_tolerance: 0.05
+
+objective:
+  lambda_cut: 0.5
+  lambda_balance: 0.5
+  lambda_violation: 10.0
+
+environment:
+  node_order: descending_degree_then_node_id
+  mask_overload: true
+  enforce_nonempty: true
+
+runtime:
+  device: cpu
+  setup_seed: 11

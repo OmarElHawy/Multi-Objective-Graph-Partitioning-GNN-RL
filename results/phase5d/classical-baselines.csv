@@ -1,0 +1,5 @@
+aggregation_level,attempted,completed_feasible,completed_infeasible,errors,expected_graphs,feasibility_rate_over_expected,infeasible_backend_or_solver_status,mean_common_objective,mean_cut_ratio,mean_imbalance,mean_normalized_violation,method,successful_evaluations,timeouts,unavailable
+single fixed validation-graph cohort,180,180,0,0,180,1.0,0,0.26830330367503635,0.509939940683406,0.02666666666666667,0.0,random_feasible,180,0,0
+single fixed validation-graph cohort,180,180,0,0,180,1.0,0,0.16376070492461103,0.3121880765158887,0.015333333333333334,0.0,greedy,180,0,0
+single fixed validation-graph cohort,180,180,0,0,180,1.0,0,0.11257030410052143,0.22514060820104287,0.0,0.0,kernighan_lin,180,0,0
+single fixed validation-graph cohort,180,0,0,0,180,0.0,0,,,,,metis,0,0,180

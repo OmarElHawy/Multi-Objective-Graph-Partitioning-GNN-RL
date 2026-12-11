@@ -1,0 +1,15 @@
+{"assignment":[0,0,0,1,1,1],"graph_id":"dev-exact-er-n6-90000"}
+{"assignment":[0,0,0,1,0,1,1,1],"graph_id":"dev-exact-er-n8-90001"}
+{"assignment":[0,1,0,1,1,1,0,1,0,0],"graph_id":"dev-exact-er-n10-90002"}
+{"assignment":[0,0,0,1,1,0,1,1,0,0,1,1],"graph_id":"dev-exact-er-n12-90003"}
+{"assignment":[0,0,1,1,0,0,1,0,1,1,1,0,0,1,1,0],"graph_id":"dev-exact-er-n16-90004"}
+{"assignment":[0,0,1,0,1,1],"graph_id":"dev-exact-ba-n6-90005"}
+{"assignment":[0,1,0,1,1,1,0,0],"graph_id":"dev-exact-ba-n8-90006"}
+{"assignment":[0,0,1,1,1,0,0,0,1,1],"graph_id":"dev-exact-ba-n10-90007"}
+{"assignment":[0,0,0,1,0,1,0,1,1,0,1,1],"graph_id":"dev-exact-ba-n12-90008"}
+{"assignment":[0,0,0,0,1,0,0,1,1,0,1,0,1,1,1,1],"graph_id":"dev-exact-ba-n16-90009"}
+{"assignment":[0,0,1,1,0,1],"graph_id":"dev-exact-sbm-n6-90010"}
+{"assignment":[0,0,1,1,0,0,1,1],"graph_id":"dev-exact-sbm-n8-90011"}
+{"assignment":[0,1,0,1,1,1,0,1,0,0],"graph_id":"dev-exact-sbm-n10-90012"}
+{"assignment":[0,0,0,0,0,1,1,1,0,1,1,1],"graph_id":"dev-exact-sbm-n12-90013"}
+{"assignment":[0,0,0,0,1,1,1,1,0,0,0,0,1,1,1,1],"graph_id":"dev-exact-sbm-n16-90014"}

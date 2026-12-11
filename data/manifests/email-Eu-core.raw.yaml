@@ -1,0 +1,15 @@
+dataset: SNAP Email-Eu-core
+dataset_url: https://snap.stanford.edu/data/email-Eu-core.html
+download_url: https://snap.stanford.edu/data/email-Eu-core.txt.gz
+raw_path: data/raw/email-Eu-core.txt.gz
+media_format: gzip-compressed ASCII edge list
+edge_list_format: whitespace-separated directed integer endpoint pairs
+original_retrieval_date: null
+upstream_byte_match_verified_on: "2026-12-03"
+compressed_bytes: 79754
+compressed_sha256: 4b47acdb80197b085fe63c819c357ae488131ee904ed93d1b219a68b0f9e245f
+observed_uncompressed_bytes: 192698
+observed_edge_rows: 25571
+upstream_reported_nodes: 1005
+usage: external_evaluation_only
+preprocessing_status: pending_phase_1

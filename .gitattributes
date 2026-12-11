@@ -1,0 +1,2 @@
+# Keep the measured artifacts, source inventory and text manifests byte reproducible.
+* -text

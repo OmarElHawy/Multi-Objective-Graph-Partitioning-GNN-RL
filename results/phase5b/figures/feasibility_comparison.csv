@@ -1,0 +1,7 @@
+mean,method,metric,sample_sd,seed_count
+1.0,graphsage_dqn,feasibility_rate,0.0,5
+1.0,mlp_dqn,feasibility_rate,0.0,5
+1.0,imitation,feasibility_rate,0.0,5
+1.0,random_feasible,feasibility_rate,,0
+1.0,greedy,feasibility_rate,,0
+1.0,kernighan_lin,feasibility_rate,,0

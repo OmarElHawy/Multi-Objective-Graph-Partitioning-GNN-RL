@@ -1,0 +1,14 @@
+subset_seed: 500511
+monitor_graphs_per_family_size: 1
+monitor_interval_steps: 2500
+cpu_threads: 2
+imitation:
+  optimizer_updates: 640
+  monitor_interval_updates: 160
+benchmark:
+  environment_steps: 1400
+  normal_repetitions: 2
+  detailed_repetitions: 1
+diagnostic:
+  near_tie_threshold: 0.001
+  trajectories_per_family_size: 2

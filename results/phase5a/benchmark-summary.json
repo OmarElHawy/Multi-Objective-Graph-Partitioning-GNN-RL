@@ -1,0 +1,258 @@
+{
+  "cpu_threads": 2,
+  "detailed": [
+    {
+      "device": "cpu",
+      "operations": {
+        "action_forward": {
+          "calls": 575,
+          "seconds": 0.3667791003244929
+        },
+        "backward": {
+          "calls": 100,
+          "seconds": 0.6290946000663098
+        },
+        "checkpoint": {
+          "calls": 3,
+          "seconds": 0.03669010000885464
+        },
+        "device_transfer": {
+          "calls": 775,
+          "seconds": 0.025179800199111924
+        },
+        "environment": {
+          "calls": 1421,
+          "seconds": 0.18288729959749617
+        },
+        "feature_construction": {
+          "calls": 775,
+          "seconds": 0.45469439987209626
+        },
+        "learner_forward": {
+          "calls": 100,
+          "seconds": 0.6261130997445434
+        },
+        "logging": {
+          "calls": 1423,
+          "seconds": 0.6266058002365753
+        },
+        "optimizer": {
+          "calls": 100,
+          "seconds": 0.07827679999172688
+        },
+        "pyg_batching": {
+          "calls": 775,
+          "seconds": 0.43632749989046715
+        },
+        "replay_sampling": {
+          "calls": 100,
+          "seconds": 0.005079599766759202
+        },
+        "target_forward": {
+          "calls": 100,
+          "seconds": 0.5227434002445079
+        },
+        "validation_inference": {
+          "calls": 2,
+          "seconds": 0.3951944000145886
+        }
+      },
+      "peak_cuda_allocated_bytes": null,
+      "peak_cuda_reserved_bytes": null,
+      "peak_process_ram_mib": 1239.890625,
+      "wall_seconds": 4.750589800009038
+    },
+    {
+      "device": "cuda",
+      "operations": {
+        "action_forward": {
+          "calls": 573,
+          "seconds": 0.8160229007189628
+        },
+        "backward": {
+          "calls": 100,
+          "seconds": 0.4531900998263154
+        },
+        "checkpoint": {
+          "calls": 3,
+          "seconds": 0.036169799976050854
+        },
+        "device_transfer": {
+          "calls": 773,
+          "seconds": 0.6877944998268504
+        },
+        "environment": {
+          "calls": 1421,
+          "seconds": 0.1726288000063505
+        },
+        "feature_construction": {
+          "calls": 773,
+          "seconds": 0.39579159970162436
+        },
+        "learner_forward": {
+          "calls": 100,
+          "seconds": 0.29299650018219836
+        },
+        "logging": {
+          "calls": 1423,
+          "seconds": 0.5871113003813662
+        },
+        "optimizer": {
+          "calls": 100,
+          "seconds": 0.0563947000191547
+        },
+        "pyg_batching": {
+          "calls": 773,
+          "seconds": 0.3652705999847967
+        },
+        "replay_sampling": {
+          "calls": 100,
+          "seconds": 0.004698600008850917
+        },
+        "target_forward": {
+          "calls": 100,
+          "seconds": 0.25922190013807267
+        },
+        "validation_inference": {
+          "calls": 2,
+          "seconds": 0.38764400003128685
+        }
+      },
+      "peak_cuda_allocated_bytes": 43534336,
+      "peak_cuda_reserved_bytes": 48234496,
+      "peak_process_ram_mib": 1240.38671875,
+      "wall_seconds": 5.153545600012876
+    }
+  ],
+  "device_policy": "cpu",
+  "gpu": {
+    "driver": "617.42",
+    "free_vram_mib_at_finalize": 5902,
+    "name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+    "total_vram_mib": 6144
+  },
+  "normal": [
+    {
+      "device": "cpu",
+      "peak_cuda_allocated_bytes": 0,
+      "peak_cuda_reserved_bytes": 0,
+      "process_ram_mib": [
+        589.3984375,
+        1239.37890625
+      ],
+      "repetitions": 2,
+      "total_seconds": [
+        4.530382700002519,
+        4.8972585999872535
+      ],
+      "warm_steps_per_second": [
+        135.50534856428447,
+        117.70297119746789
+      ],
+      "warm_updates_per_second": [
+        33.87633714107112,
+        29.425742799366972
+      ]
+    },
+    {
+      "device": "cuda",
+      "peak_cuda_allocated_bytes": 43534336,
+      "peak_cuda_reserved_bytes": 48234496,
+      "process_ram_mib": [
+        1236.75390625,
+        1239.5390625
+      ],
+      "repetitions": 2,
+      "total_seconds": [
+        5.075011100008851,
+        5.125041699997382
+      ],
+      "warm_steps_per_second": [
+        132.14791805439884,
+        132.39653078758823
+      ],
+      "warm_updates_per_second": [
+        33.03697951359971,
+        33.09913269689706
+      ]
+    }
+  ],
+  "stack": {
+    "cuda_runtime": "12.1",
+    "packages": {
+      "aiohappyeyeballs": "2.7.1",
+      "aiohttp": "3.14.5",
+      "aiosignal": "1.4.0",
+      "altair": "6.3.0",
+      "attrs": "26.1.0",
+      "blinker": "1.9.0",
+      "cachetools": "6.2.6",
+      "certifi": "2026.11.20",
+      "charset-normalizer": "3.5.3",
+      "click": "8.5.1",
+      "cloudpickle": "3.1.3",
+      "colorama": "0.4.6",
+      "contourpy": "1.3.3",
+      "cycler": "0.12.1",
+      "farama-notifications": "0.0.6",
+      "filelock": "4.3.2",
+      "fonttools": "4.69.1",
+      "frozenlist": "1.8.0",
+      "fsspec": "2026.9.0",
+      "gitdb": "4.0.12",
+      "gitpython": "3.2.1",
+      "graph-partitioning-gnn-rl": "0.1.0",
+      "gymnasium": "1.2.2",
+      "idna": "3.20",
+      "iniconfig": "2.3.1",
+      "jinja2": "3.1.6",
+      "jsonschema": "4.26.0",
+      "jsonschema-specifications": "2025.9.1",
+      "kiwisolver": "1.5.1",
+      "markupsafe": "3.0.4",
+      "matplotlib": "3.10.8",
+      "mpmath": "1.3.0",
+      "multidict": "7.2.1",
+      "narwhals": "2.30.0",
+      "networkx": "3.5",
+      "numpy": "2.3.5",
+      "packaging": "26.4",
+      "pandas": "2.3.3",
+      "pillow": "12.3.0",
+      "pluggy": "1.7.0",
+      "propcache": "0.5.4",
+      "protobuf": "6.33.6",
+      "psutil": "7.2.2",
+      "pyarrow": "26.0.1",
+      "pydeck": "0.9.3",
+      "pygments": "2.21.0",
+      "pyparsing": "3.3.3",
+      "pytest": "9.0.2",
+      "python-dateutil": "4.0.0",
+      "pytz": "2026.6",
+      "pyyaml": "6.0.3",
+      "referencing": "0.37.0",
+      "requests": "2.34.2",
+      "rpds-py": "2026.9.1",
+      "setuptools": "80.9.0",
+      "smmap": "5.0.3",
+      "streamlit": "1.52.2",
+      "sympy": "1.13.1",
+      "tenacity": "9.2.1",
+      "toml": "0.10.2",
+      "torch": "2.5.1+cu121",
+      "torch-geometric": "2.7.0",
+      "tornado": "6.6.2",
+      "tqdm": "4.70.1",
+      "typing_extensions": "4.16.0",
+      "tzdata": "2026.6",
+      "urllib3": "2.8.0",
+      "watchdog": "6.0.0",
+      "xxhash": "4.1.0",
+      "yarl": "1.25.1"
+    },
+    "python": "3.12.2",
+    "torch": "2.5.1+cu121"
+  },
+  "warm_measurement": "400 steps and 100 updates after 1,000-step warmup, boundary CUDA synchronization only"
+}

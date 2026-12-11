@@ -1,0 +1,11 @@
+{
+  "method": "mlp_dqn",
+  "source_checkpoint": "experiments/phase4/mlp_dqn-smoke-full-s11-cpu-e0cc80a9b9/checkpoints/002500.pt",
+  "sha256": "7b759c37310b1c04705bbd508b2a41b1f5e3b084e355a82a2224f3ef3dc191bb",
+  "start_steps": 2500,
+  "start_updates": 375,
+  "end_steps": 5000,
+  "end_updates": 751,
+  "first_resumed_update_step": 3500,
+  "resumed_seconds": 2.8580105000000913
+}

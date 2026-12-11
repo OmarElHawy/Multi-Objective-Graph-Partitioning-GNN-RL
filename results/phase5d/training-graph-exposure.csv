@@ -1,0 +1,21 @@
+completed_episodes,environment_steps,episode_exposure_by_family,episode_exposure_by_size,graph_sampling_sequence_sha256,incomplete_episode_steps,learner_updates,repeated_episode_visits,seed,status,training_graph_pool_size,unique_training_graphs_visited,variant
+552,30000,"{'ba': 177, 'sbm': 176, 'er': 199}","{50: 177, 100: 170, 20: 205}",b33d47250ef3b09d1b6e2116b39247fb9fb6c89a0d67333334289be14f201f37,50,7250,140,11,completed,900,413,no_overload_mask
+518,30000,"{'er': 190, 'sbm': 156, 'ba': 172}","{50: 172, 100: 181, 20: 165}",f57cce745fce2334299adbbd6b2c137ac8346118be86d92a566d7931cbfa7737,0,7250,126,22,completed,900,392,no_overload_mask
+531,30000,"{'ba': 178, 'er': 171, 'sbm': 182}","{100: 183, 50: 157, 20: 191}",cf324640ae2f5d322737750525fe21442f61881f3f4e26284a3d48fd9ff3cf3f,30,7250,128,33,completed,900,404,no_overload_mask
+544,30000,"{'ba': 178, 'sbm': 169, 'er': 197}","{50: 180, 100: 171, 20: 193}",0556c69bef8f25bc4ead464fa552613574bd5ee3dc6c4966b879ef834cd8d125,40,7250,138,44,completed,900,407,no_overload_mask
+532,30000,"{'er': 171, 'sbm': 178, 'ba': 183}","{20: 186, 100: 178, 50: 168}",fc7cdecba73287c16aa248c66176f2bb57432c369eb853aa6b0e3b6f35e06cb6,80,7250,121,55,completed,900,412,no_overload_mask
+552,30000,"{'ba': 177, 'sbm': 176, 'er': 199}","{50: 177, 100: 170, 20: 205}",b33d47250ef3b09d1b6e2116b39247fb9fb6c89a0d67333334289be14f201f37,50,7250,140,11,completed,900,413,no_balance_reward
+518,30000,"{'er': 190, 'sbm': 156, 'ba': 172}","{50: 172, 100: 181, 20: 165}",f57cce745fce2334299adbbd6b2c137ac8346118be86d92a566d7931cbfa7737,0,7250,126,22,completed,900,392,no_balance_reward
+531,30000,"{'ba': 178, 'er': 171, 'sbm': 182}","{100: 183, 50: 157, 20: 191}",cf324640ae2f5d322737750525fe21442f61881f3f4e26284a3d48fd9ff3cf3f,30,7250,128,33,completed,900,404,no_balance_reward
+544,30000,"{'ba': 178, 'sbm': 169, 'er': 197}","{50: 180, 100: 171, 20: 193}",0556c69bef8f25bc4ead464fa552613574bd5ee3dc6c4966b879ef834cd8d125,40,7250,138,44,completed,900,407,no_balance_reward
+532,30000,"{'er': 171, 'sbm': 178, 'ba': 183}","{20: 186, 100: 178, 50: 168}",fc7cdecba73287c16aa248c66176f2bb57432c369eb853aa6b0e3b6f35e06cb6,80,7250,121,55,completed,900,412,no_balance_reward
+552,30000,"{'ba': 177, 'sbm': 176, 'er': 199}","{50: 177, 100: 170, 20: 205}",b33d47250ef3b09d1b6e2116b39247fb9fb6c89a0d67333334289be14f201f37,50,7250,140,11,completed,900,413,sensitivity_02
+518,30000,"{'er': 190, 'sbm': 156, 'ba': 172}","{50: 172, 100: 181, 20: 165}",f57cce745fce2334299adbbd6b2c137ac8346118be86d92a566d7931cbfa7737,0,7250,126,22,completed,900,392,sensitivity_02
+531,30000,"{'ba': 178, 'er': 171, 'sbm': 182}","{100: 183, 50: 157, 20: 191}",cf324640ae2f5d322737750525fe21442f61881f3f4e26284a3d48fd9ff3cf3f,30,7250,128,33,completed,900,404,sensitivity_02
+544,30000,"{'ba': 178, 'sbm': 169, 'er': 197}","{50: 180, 100: 171, 20: 193}",0556c69bef8f25bc4ead464fa552613574bd5ee3dc6c4966b879ef834cd8d125,40,7250,138,44,completed,900,407,sensitivity_02
+532,30000,"{'er': 171, 'sbm': 178, 'ba': 183}","{20: 186, 100: 178, 50: 168}",fc7cdecba73287c16aa248c66176f2bb57432c369eb853aa6b0e3b6f35e06cb6,80,7250,121,55,completed,900,412,sensitivity_02
+552,30000,"{'ba': 177, 'sbm': 176, 'er': 199}","{50: 177, 100: 170, 20: 205}",b33d47250ef3b09d1b6e2116b39247fb9fb6c89a0d67333334289be14f201f37,50,7250,140,11,completed,900,413,sensitivity_08
+518,30000,"{'er': 190, 'sbm': 156, 'ba': 172}","{50: 172, 100: 181, 20: 165}",f57cce745fce2334299adbbd6b2c137ac8346118be86d92a566d7931cbfa7737,0,7250,126,22,completed,900,392,sensitivity_08
+531,30000,"{'ba': 178, 'er': 171, 'sbm': 182}","{100: 183, 50: 157, 20: 191}",cf324640ae2f5d322737750525fe21442f61881f3f4e26284a3d48fd9ff3cf3f,30,7250,128,33,completed,900,404,sensitivity_08
+544,30000,"{'ba': 178, 'sbm': 169, 'er': 197}","{50: 180, 100: 171, 20: 193}",0556c69bef8f25bc4ead464fa552613574bd5ee3dc6c4966b879ef834cd8d125,40,7250,138,44,completed,900,407,sensitivity_08
+532,30000,"{'er': 171, 'sbm': 178, 'ba': 183}","{20: 186, 100: 178, 50: 168}",fc7cdecba73287c16aa248c66176f2bb57432c369eb853aa6b0e3b6f35e06cb6,80,7250,121,55,completed,900,412,sensitivity_08
